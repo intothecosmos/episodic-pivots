@@ -338,6 +338,13 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     663.51 — QQQ back above SMA10 but SMA10 still < SMA20, VIX 23.81, up4 609 / down4 31 of 3,837, up4_ratio_10d 0.439, 47.0%
     above SMA20/SMA50, highs 134 / lows 12, 24 hits) · committed `auto: v2.1 nightly data 2026-11-27` (106 files).
     Disable/email not re-attempted (per 11-15).
+  - 2026-11-28 21:01 ET run 30 (Saturday) · housekeeping only (prompt still unchanged — `list_triggers` `updated_at`
+    2026-10-30, task `enabled: true`, next fire 11-29 21:00; Gmail listed on the task but 0 tools after RefreshMcpTools,
+    `add_repo` absent; repo arrived as detached HEAD at origin/main's tip with local `main` 13 behind, `checkout main &&
+    merge --ff-only origin/main` clean) · `intraday.py --update` 0 events touched (live 417/417, 204 complete, 402×1m/15×5m;
+    pre14 415/417; hist 2350/2476 unchanged; archive 27.9 MB / 5,524 files) · `market.py --today` re-ran the 11-24→11-27
+    rows and changed no data cell (only `computed_at`) — timestamp-only diff reverted as on 11-21/11-26, `market.csv` last
+    date stays 2026-11-27 (418 rows), no `nightly data` commit tonight. Disable/email not re-attempted (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`
   commit after step 2 (10-31 01:08 UTC) and this log had no entry after run 1; `market.csv` ended 10-30 and
