@@ -1,0 +1,235 @@
+{
+ "SLGL": {
+  "ticker": "SLGL",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-11-30",
+    "form": "6-K",
+    "items": "",
+    "title": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005420/zk2636509.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-11-27",
+    "form": "6-K",
+    "items": "",
+    "title": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005400/zk2636500.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Nov 29, 2026",
+    "title": "Sol-Gel (SLGL) Surges 53% Overnight Ahead Of Phase 3 Gorlin Syndrome Results ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/sol-gel-slgl-surges-53-overnight-ahead-phase-3-gorlin-syndrome-results"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 07:00AM",
+    "title": "Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 (Patidegib Gel, 2%) in Gorlin Syndrome",
+    "url": "https://finviz.com/news/427751/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-27-26 01:30PM",
+    "title": "Sol-Gel Technologies to Host Conference Call to Discuss Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 in Gorlin Syndrome",
+    "url": "https://finviz.com/news/427632/sol-gel-technologies-to-host-conference-call-to-discuss-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-in-gorlin-syndrome"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "phase 3 .*(met|positive|success)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "AEHL": {
+  "ticker": "AEHL",
+  "filings": [],
+  "headlines": [],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "LAES": {
+  "ticker": "LAES",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "GoogleNews",
+    "date": "Sat, 28 Nov 2026 11:49:46 GMT",
+    "title": "SEALSQ Corp (LAES) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SVXExTThuQmJJaG1BUVlYVWwzX1A4dVV0dmNWYjJUbUFxbERwOVdobEl1cGNsOEFfcV80ZUdBUWFXTnlDVHZiaGh3amdLYUVDY3c?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 12:05:36 GMT",
+    "title": "12 Information Technology Stocks Moving In Monday's Pre-Market Session - Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb0Jwd3dMNG5ncGJrWmNHcE8tUlpSaXhqR245R1hfYmNEc1F1WXp1Q25uelFFZXN1Mk1IZU55MHRQOGk4dE1XQXpfaWN5TkxQSExXR0MtcWFnS0FYVnJiUTBOaTJsZmtaV0N5Vmp6YXFibG9FZUVCcGxCSEpSdUZmbk9IUFk5blJpUjJSb2tTazlneGtpX2tsTWFlREhOOVgwZmtmcUhVOGYxMDA2anRMd3dERy1PbkJDRE4xek9jVzlVNjlsdUpn?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 27 Nov 2026 21:05:48 GMT",
+    "title": "12 Information Technology Stocks Moving In Friday's After-Market Session - Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV2RnSE9jTHVlTmcxZ2l2RlRYbHlYa3RqalFIaXV6NHViTU9ULXhleFFuOGxLVnN0ZEU0QlBJakowUDhLcG5PdC1YY2pRbzdEN25qekJ4eVVLbTAxMmhMbVhWRUV6N2pnOWNQeWwtQTNGckdEWFgwcGw4RkE2d01sNVZWM3d4TmhqQlowU2ZHLU1MYmRzQXU5N08yYm04QXNwdW5oTXUxN25ZU3A3SjRGUWRwVG9BT0hHSjlQNzJHSURLa0tSeWJLTWpn?oc=5"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "SHAZ": {
+  "ticker": "SHAZ",
+  "filings": [],
+  "headlines": [],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "PHAT": {
+  "ticker": "PHAT",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-11-30",
+    "form": "8-K",
+    "items": "8.01",
+    "title": "8-K 8.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 07:00AM",
+    "title": "Phathom Pharmaceuticals Announces Positive Phase 2 Topline Results Showing VOQUEZNA (vonoprazan) Met Both Primary and Key Secondary Endpoints in Adults with Eosinophilic Esophagitis (EoE)",
+    "url": "https://finviz.com/news/427760/phathom-pharmaceuticals-announces-positive-phase-2-topline-results-showing-voquezna-vonoprazan-met-both-primary-and-key-secondary-endpoints-in-adults-with-eosinophilic-esophagitis-eoe"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 12:11:04 GMT",
+    "title": "PHAT: Phathom Pharmaceuticals Inc. filed SEC Form 8-K: Other Events - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjh3ejluQXBYYlRNU08yMi1qUHRaRkVEakxLNm0yM0ZVcFFlMmoyQ3VoNGxENTRWY2lVUWlmeERMVU40Ym55cmRNRjNQRG9KUk5hc3I5YlIxTFdBdENMSXFHR1pfZXNjU21YUGtXNkE5c29tQWF1ZjdSZllqSlA5cDJza2dUR3FEVkhZNl94cnNFNERtTDFiTnZtQVZZMTg?oc=5"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "topline .*(met|positive)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "ARQQ": {
+  "ticker": "ARQQ",
+  "filings": [],
+  "headlines": [],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "GILT": {
+  "ticker": "GILT",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-11-30",
+    "form": "6-K",
+    "items": "",
+    "title": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/897322/000117891326005416/zk2636513.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Nov 30, 2026",
+    "title": "Gilat Consortium Selected for $303 Million Satellite-Based Tsunami Warning Project in Chile",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/gilat-consortium-selected-303-million-satellite-based-tsunami-warning-project-chile"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Nov 27, 2026",
+    "title": "Gilat Cuts Its 2026 Revenue Outlook: Can Growth Rebound in 2027?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/gilat-cuts-its-2026-revenue-outlook-can-growth-rebound-2027"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 07:09AM",
+    "title": "Gilat Consortium Selected for $303 Million Satellite-Based Tsunami Warning Project in Chile",
+    "url": "https://finviz.com/news/427779/gilat-consortium-selected-for-303-million-satellite-based-tsunami-warning-project-in-chile"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "revenue"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "STX": {
+  "ticker": "STX",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Nov-27-26 04:31PM",
+    "title": "Seagate Technology Holdings PLC stock outperforms competitors on strong trading day",
+    "url": "https://www.marketwatch.com/data-news/seagate-technology-holdings-plc-stock-outperforms-competitors-on-strong-trading-day-d927bc09-1a296eaa29f1?mod=mw_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-27-26 08:19AM",
+    "title": "SNDK, MU, WDC, Other Memory Stocks Rally As Investors Return To Beaten-Down AI Names",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sndk-mu-wdc-other-memory-131921683.html"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 27 Nov 2026 21:31:00 GMT",
+    "title": "Seagate Technology Holdings PLC stock outperforms competitors on strong trading day - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUnA4YmlSOGlOMlJWT2ppSEt2UW44UE80ajcyOEdKTVRLX1RMZ0ptckEwMEt2QTlVVzU2OGxFYWNkYlpkSjl6RjVESm5lWjF3LTVGT21fd2hfSFp3WWwwNE55ZXdwbVdHWkJvMU9iS2dpSm1Bd1RaYS00TU5mbUZaemRuU19QYXBBd0twajN2bHBKYVdsVDBlazRzbUNGVFdhM0FEeTlMbTVsLTVERjFLU3FhTUoySWIxb2laZmtNUTYtMW01N3MwTTdXV1hEMWN2ZVVKQS1hNGlkVU0?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 01:44:08 GMT",
+    "title": "STX Dec 2026 360.000 call (STX261204C00360000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubENkNHZTZWhjLXNLUFR6amFVVVIyUG4wOGw3ZllpRTVyeGlxb0swV2V0S2ZTOEEyQVVfeWtEcGRFbERGbGpCeVAtT1drR2xhamtYczdrNnM5dWRnLUdrMW1hLTg?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 00:41:13 GMT",
+    "title": "STX Eas.Eu. 300 Energy I (20OW.Z) interactive stock chart - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QbW1iRjR5R0hVVVc1WEZGSjhYTWgzalhqc2tDM05JV0lRSTFqSm5lU09DNnJrdGNQblppYndXbkZ0cmI4MVh3Qi1GUzcxMHFkRDhpWGsxdjhhRnlL?oc=5"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "SIDU": {
+  "ticker": "SIDU",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 27 Nov 2026 22:26:01 GMT",
+    "title": "Sidus Space Stock Price Forecast. Should You Buy SIDU? - StockInvest.us",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBcXdXZWd0bm56THExNUFVdllYN1lZYzNBLWQtazYyTHU3ZksydE93c3FGcXNTZmJ1dHc3ZXZsamJ5c21peVFGUw?oc=5"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ }
+}

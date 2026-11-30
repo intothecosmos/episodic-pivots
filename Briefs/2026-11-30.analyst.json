@@ -1,0 +1,7 @@
+{
+  "SLGL": {"tier": "A", "grade": 4, "verdict": "WATCH", "why": "Pivotal Phase 3 SGT-610 in Gorlin syndrome met primary endpoint (53% fewer new facial BCCs, p=0.0135; NDA Q2 2027). Gap 219% but volume 3.1x ADV / record ratio 0.8 — fails the ≥40%-gap overlay (needs Tier A + strong volume); 1.3M float, OR will dwarf 1.0x ADR stop; regime red"},
+  "LAES": {"tier": "Unknown", "grade": 2, "verdict": "WATCH", "why": "No company news two sessions running (Yahoo Nov 27: 'up 22% without company news'; nothing today). 5.5x ADV but $1.83 stock −61% 6m with 94% overhead; quantum/space sympathy squeeze, not an EP. Recheck at v2 if a PR lands; regime red"},
+  "AEHL": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "No filing/PR; active $100M ATM (Oct 1) and $19M placement (Aug 31) overhang; 0.3x ADV; chart fail (collapsed serial spiker, −95% from 52w high); regime red"},
+  "SHAZ": {"tier": "Unknown", "grade": 2, "verdict": "NO TRADE", "why": "AI-infra sympathy bounce after Q3 revenue miss (Nov 16) and PT cuts; 0.08x ADV; chart fail (−78% 6m, 92% overhead); regime red"},
+  "STX":  {"tier": "C", "grade": 2, "verdict": "NO TRADE", "why": "Memory-sector rebound (SNDK/MU/WDC); no Seagate news since Oct 28 print; 0.01x ADV premarket; $117B cap mega-cap beta, not an EP; regime red"}
+}
