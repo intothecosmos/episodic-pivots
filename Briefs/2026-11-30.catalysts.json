@@ -29,6 +29,12 @@
    },
    {
     "src": "finviz",
+    "date": "Nov-30-26 08:43AM",
+    "title": "Sol-Gel Technologies Shares Surge 202% After Phase 3 Trial Meets Primary Endpoint in Gorlin Syndrome",
+    "url": "https://finviz.com/news/427910/sol-gel-technologies-shares-surge-202-after-phase-3-trial-meets-primary-endpoint-in-gorlin-syndrome"
+   },
+   {
+    "src": "finviz",
     "date": "Nov-30-26 07:00AM",
     "title": "Sol-Gel Technologies Announces Positive Top-Line Results from Pivotal Phase 3 Clinical Trial of SGT-610 (Patidegib Gel, 2%) in Gorlin Syndrome",
     "url": "https://finviz.com/news/427751/sol-gel-technologies-announces-positive-top-line-results-from-pivotal-phase-3-clinical-trial-of-sgt-610-patidegib-gel-2-in-gorlin-syndrome"
@@ -47,10 +53,66 @@
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
+ "SMMT": {
+  "ticker": "SMMT",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 08:59AM",
+    "title": "This biotech's stock rocketed 68% after lung-cancer drug outperforms Merck's Keytruda",
+    "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 08:45AM",
+    "title": "Summit Therapeutics Shares Surge 80.6% After Ivonescimab Meets Primary Endpoint in Global Phase III Lung Cancer Trial",
+    "url": "https://finviz.com/news/427914/summit-therapeutics-shares-surge-806-after-ivonescimab-meets-primary-endpoint-in-global-phase-iii-lung-cancer-trial"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 06:00AM",
+    "title": "Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Disease Progression or Death by 30% & Improving Median PFS by 4.0 Months",
+    "url": "https://finviz.com/news/427774/ivonescimab-plus-chemo-demonstrates-statistically-significant-clinically-meaningful-pfs-improvement-compared-to-pembrolizumab-plus-chemo-in-1l-squamous-nsclc-reducing-risk-of-disease-progression-or-death-by-30-improving-median-pfs-by-40-months"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
  "AEHL": {
   "ticker": "AEHL",
   "filings": [],
   "headlines": [],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "CBIO": {
+  "ticker": "CBIO",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 09:19:54 GMT",
+    "title": "CBIO Jan 2027 12.500 put (CBIO270115P00012500) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nQ1RSbU5lSEZReWZiN055Zmk5bUZMOFFzUDNtVWJPQy01di1tQ3hJZ0hIRzNwNnZPdnFwV0V3MFVxaUg5SV9WRU14NVhndkJNM2JIemJkNlByXzF0TkpIaWtKTHFDWTlIWkpaMzh6aEk?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 06:50:39 GMT",
+    "title": "CBIO Dec 2026 17.500 put (CBIO261218P00017500) Interactive Stock Chart - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SVG9uak5iWHhfdVdxV2VxYUNYWl9wR0tOb1M0SUUzSjUwc2pSbW8zZE5pd25JOUtrSHljYnlTWGEwWnRfbzlWMHcyTllwUTU1RnU0SS1JdFpvMEhyaElRcHBIQ2tmYVh5a0V6RzFR?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Sun, 29 Nov 2026 20:22:54 GMT",
+    "title": "CBIO Jan 2027 22.500 put (CBIO270115P00022500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWcno3a3JDN1Q3SDdTYjNaTlV5c25FM2hRY3RmbWFKRm1KOUhBeTFtd1ZGQlQwdXl2elItVWIyc1VTbjJEWVd1aVJ1bDRPV0tCUHNPMDJCTEZxaExvdENiMllvdHQ2dw?oc=5"
+   }
+  ],
   "pre_tier": "unknown",
   "pre_tier_hits": [],
   "sec_status": "ok",
@@ -61,10 +123,28 @@
   "filings": [],
   "headlines": [
    {
+    "src": "finviz",
+    "date": "Nov-30-26 08:30AM",
+    "title": "SEALSQ to Participate in Maxim Group's Emerging Quantum Technology Conference on December 1, 2026",
+    "url": "https://finviz.com/news/427893/sealsq-to-participate-in-maxim-groups-emerging-quantum-technology-conference-on-december-1-2026"
+   },
+   {
     "src": "GoogleNews",
     "date": "Sat, 28 Nov 2026 11:49:46 GMT",
     "title": "SEALSQ Corp (LAES) Stock Price, News, Quote & History - Yahoo! Finance Canada",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SVXExTThuQmJJaG1BUVlYVWwzX1A4dVV0dmNWYjJUbUFxbERwOVdobEl1cGNsOEFfcV80ZUdBUWFXTnlDVHZiaGh3amdLYUVDY3c?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 12:51:52 GMT",
+    "title": "Why SEALSQ Shares Are Surging On Monday? - Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdm9BWmctZGdiQ3VISnBMdkllUWRaZEl1SXpFaGNBNTZWcDRxUkFTdWt1TW9uLVBfTmRVS0oyNDUxRUxOMjY3NmVFMlJEWEdtVzg2V3NqQmRQWC1QN0VnQ2VabFo0T3dWd04tdFRkVk9uYUNzelhVellQVlU5SE1ReFZsUEN6UENFSzZqc2QxWDNtRWhCVHl2bjhtNkpUeW9uS2c?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 27 Nov 2026 08:00:00 GMT",
+    "title": "SEALSQ Corp Stock | Price | Dividend | News (A3EGAN, VGG794831062) - extraETF",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kd3I2b3dhMHlXejZHUm9jcFJvcGhGeEhhU01BT1lNaUw0a1dRaFhFVEI0ZWhQWndDcGZfc3g5UV8ySmM3TE1CRjByM3F5OHBCcnRublg3QnBBdVZ3ZVlZ?oc=5"
    },
    {
     "src": "GoogleNews",
@@ -74,9 +154,109 @@
    },
    {
     "src": "GoogleNews",
+    "date": "Sun, 29 Nov 2026 22:46:02 GMT",
+    "title": "LAES Dec 2026 1.000 call (LAES261218C00001000) stock historical prices and data - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NZ0RVOHlxS3BJRVVfcmhZZkdnVmd1Q25fWDNhcTJmcjFKdWdCNmliTjlyazJzaWlTWlU3Q3VSUGZUdVhTQ0plSWE1c3h2MnRVOUV1ZnllZjl2YVROd3prMndqNHVQWXZHVlNYU2VKUzg?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Sat, 28 Nov 2026 15:01:09 GMT",
+    "title": "LAES Dec 2026 2.500 put (LAES261231P00002500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lN2hPNF9sQ3RYQWw2STJkci1TTUlaY0dBcHFpeGtBZ2RzMElCQjhMejlTQ0t2cmtDOGlHaW4talVmSVFObHRTQnFVeF9lOWQzLUEtYzFMaFJFeFM0c1JRcnd5TUlJUQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
     "date": "Fri, 27 Nov 2026 21:05:48 GMT",
     "title": "12 Information Technology Stocks Moving In Friday's After-Market Session - Benzinga",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNV2RnSE9jTHVlTmcxZ2l2RlRYbHlYa3RqalFIaXV6NHViTU9ULXhleFFuOGxLVnN0ZEU0QlBJakowUDhLcG5PdC1YY2pRbzdEN25qekJ4eVVLbTAxMmhMbVhWRUV6N2pnOWNQeWwtQTNGckdEWFgwcGw4RkE2d01sNVZWM3d4TmhqQlowU2ZHLU1MYmRzQXU5N08yYm04QXNwdW5oTXUxN25ZU3A3SjRGUWRwVG9BT0hHSjlQNzJHSURLa0tSeWJLTWpn?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 27 Nov 2026 09:50:53 GMT",
+    "title": "LAES Nov 2026 4.500 call (LAES261127C00004500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94a251czNtWWRHM2pOYVlFUnNqTjM0Zi1hdVlVQjVpekJPRzhUUGtIX2ctRWFMaXcyNWFhYm90OEktVnFRWGpOTkptRy1oUERackJDUWs3azJtU1oxMzJ1SURwTzBpdw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 27 Nov 2026 03:42:34 GMT",
+    "title": "LAES Dec 2026 2.000 call (LAES261231C00002000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96NWJmR1dHc3FYNGxXZ0F5eEEweXZkZUR6SENMNEVJLVk1RXdtclJWa0c3eGhYY1R4SnVIUFpKN3JYR25HMmpaUEp3UE1pY1l3RVpNWklDUldkMlJnYXBCQ2NSZnZGQQ?oc=5"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "LIND": {
+  "ticker": "LIND",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-11-30",
+    "form": "8-K",
+    "items": "1.01,7.01,9.01",
+    "title": "8-K 1.01,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/tm2630824d1_8k.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 09:00AM",
+    "title": "Lindblad Expeditions stock surges on $41-per-share buyout by Advance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/lindblad-expeditions-stock-surges-41-140009228.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 07:00AM",
+    "title": "Lindblad Expeditions Announces Agreement to be Acquired by Advance",
+    "url": "https://finviz.com/news/427739/lindblad-expeditions-announces-agreement-to-be-acquired-by-advance"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 06:00AM",
+    "title": "Conde Nast Owner Near $2.7 Billion Deal for Cruise Operator Lindblad",
+    "url": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?mod=wsj_FV"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "to be acquired"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "TARA": {
+  "ticker": "TARA",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-11-30",
+    "form": "8-K",
+    "items": "5.02,7.01,9.01",
+    "title": "8-K 5.02,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124694/ea0313847-8k_protara.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 08:00AM",
+    "title": "Protara Therapeutics Appoints Biopharma Industry Veteran, Barry Flannelly, Pharm.D., as CEO to Advance the Company's Transition to Commercialization",
+    "url": "https://finviz.com/news/427821/protara-therapeutics-appoints-biopharma-industry-veteran-barry-flannelly-pharmd-as-ceo-to-advance-the-companys-transition-to-commercialization"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 08:00AM",
+    "title": "Protara Reports Updated Interim ADVANCED-2 Results: TARA-002 Demonstrates a Landmark 43% Complete Response Rate at 12 Months in BCG-Unresponsive NMIBC",
+    "url": "https://finviz.com/news/427823/protara-reports-updated-interim-advanced-2-results-tara-002-demonstrates-a-landmark-43-complete-response-rate-at-12-months-in-bcg-unresponsive-nmibc"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 08:00AM",
+    "title": "100% of Evaluable Patients Achieved Clinical Success in Interim Analysis of the STARBORN-1 Trial of TARA-002 in Lymphatic Malformations",
+    "url": "https://finviz.com/news/427822/100-of-evaluable-patients-achieved-clinical-success-in-interim-analysis-of-the-starborn-1-trial-of-tara-002-in-lymphatic-malformations"
    }
   ],
   "pre_tier": "unknown",
@@ -87,148 +267,46 @@
  "SHAZ": {
   "ticker": "SHAZ",
   "filings": [],
-  "headlines": [],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "PHAT": {
-  "ticker": "PHAT",
-  "filings": [
-   {
-    "src": "SEC",
-    "date": "2026-11-30",
-    "form": "8-K",
-    "items": "8.01",
-    "title": "8-K 8.01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/d195830d8k.htm"
-   }
-  ],
   "headlines": [
    {
-    "src": "finviz",
-    "date": "Nov-30-26 07:00AM",
-    "title": "Phathom Pharmaceuticals Announces Positive Phase 2 Topline Results Showing VOQUEZNA (vonoprazan) Met Both Primary and Key Secondary Endpoints in Adults with Eosinophilic Esophagitis (EoE)",
-    "url": "https://finviz.com/news/427760/phathom-pharmaceuticals-announces-positive-phase-2-topline-results-showing-voquezna-vonoprazan-met-both-primary-and-key-secondary-endpoints-in-adults-with-eosinophilic-esophagitis-eoe"
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 00:58:31 GMT",
+    "title": "SHAZ Jan 2029 5.000 call (SHAZ290119C00005000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PR3dfREdocERlamtvZ1Nob2RzYXFDUUg3UkhoekU2dkhwT0ZnQWt6R3hQRGhwZHhSMDlheGo5LTVucW5ySks5R3hEWjVWZG1KT290VWx1UGVJZ1FJd2xiWUZlMGF3UQ?oc=5"
    },
    {
     "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 12:11:04 GMT",
-    "title": "PHAT: Phathom Pharmaceuticals Inc. filed SEC Form 8-K: Other Events - Quantisnow",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjh3ejluQXBYYlRNU08yMi1qUHRaRkVEakxLNm0yM0ZVcFFlMmoyQ3VoNGxENTRWY2lVUWlmeERMVU40Ym55cmRNRjNQRG9KUk5hc3I5YlIxTFdBdENMSXFHR1pfZXNjU21YUGtXNkE5c29tQWF1ZjdSZllqSlA5cDJza2dUR3FEVkhZNl94cnNFNERtTDFiTnZtQVZZMTg?oc=5"
+    "date": "Mon, 30 Nov 2026 00:53:41 GMT",
+    "title": "SHAZ Mar 2027 5.000 put (SHAZ270319P00005000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sTkpDWGg1YlZZcDdpM0JfeTZuQjRIaGVsSzZOeGZsMF8yQXhlQ2VxODMzNkFPZnU4dlBxYXJOdWtzZFNnSV8xNmdZYW5zRVRZb2QzOHlicmRDbU1tdGZYTGhKOFpIZw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 27 Nov 2026 14:45:25 GMT",
+    "title": "SHAZ Dec 2026 11.000 call (SHAZ261218C00011000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1raklRbnUxSmxHanp0eFhSMnc4QjJTWkpEcXVfRGhRWXlVMU9ubk9jOHU1NFY3ZFY1ZnlSdGhqdnVBenZKcmNndjNfQWdPUkdMWGxvNlllXzBjQ0lMR1o4VGFUNkE4XzFHVS1XcXpB?oc=5"
    }
   ],
-  "pre_tier": "A?",
-  "pre_tier_hits": [
-   "topline .*(met|positive)"
-  ],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "ARQQ": {
-  "ticker": "ARQQ",
-  "filings": [],
-  "headlines": [],
   "pre_tier": "unknown",
   "pre_tier_hits": [],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
- "GILT": {
-  "ticker": "GILT",
-  "filings": [
-   {
-    "src": "SEC",
-    "date": "2026-11-30",
-    "form": "6-K",
-    "items": "",
-    "title": "6-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/897322/000117891326005416/zk2636513.htm"
-   }
-  ],
+ "BRAI": {
+  "ticker": "BRAI",
+  "filings": [],
   "headlines": [
    {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Gilat Consortium Selected for $303 Million Satellite-Based Tsunami Warning Project in Chile",
-    "publisher": "Fintel",
-    "url": "https://www.nasdaq.com/articles/gilat-consortium-selected-303-million-satellite-based-tsunami-warning-project-chile"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 27, 2026",
-    "title": "Gilat Cuts Its 2026 Revenue Outlook: Can Growth Rebound in 2027?",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/gilat-cuts-its-2026-revenue-outlook-can-growth-rebound-2027"
-   },
-   {
     "src": "finviz",
-    "date": "Nov-30-26 07:09AM",
-    "title": "Gilat Consortium Selected for $303 Million Satellite-Based Tsunami Warning Project in Chile",
-    "url": "https://finviz.com/news/427779/gilat-consortium-selected-for-303-million-satellite-based-tsunami-warning-project-in-chile"
+    "date": "Nov-30-26 07:45AM",
+    "title": "Braiin Enters US$6.5 Billion Global Market Through Strategic Partnership with MK Tech to Introduce Rental IQ into the US, UK and Canada",
+    "url": "https://finviz.com/news/427802/braiin-enters-us65-billion-global-market-through-strategic-partnership-with-mk-tech-to-introduce-rental-iq-into-the-us-uk-and-canada"
    }
   ],
   "pre_tier": "B?",
   "pre_tier_hits": [
-   "revenue"
+   "partnership"
   ],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "STX": {
-  "ticker": "STX",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "finviz",
-    "date": "Nov-27-26 04:31PM",
-    "title": "Seagate Technology Holdings PLC stock outperforms competitors on strong trading day",
-    "url": "https://www.marketwatch.com/data-news/seagate-technology-holdings-plc-stock-outperforms-competitors-on-strong-trading-day-d927bc09-1a296eaa29f1?mod=mw_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-27-26 08:19AM",
-    "title": "SNDK, MU, WDC, Other Memory Stocks Rally As Investors Return To Beaten-Down AI Names",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/sndk-mu-wdc-other-memory-131921683.html"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Fri, 27 Nov 2026 21:31:00 GMT",
-    "title": "Seagate Technology Holdings PLC stock outperforms competitors on strong trading day - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUnA4YmlSOGlOMlJWT2ppSEt2UW44UE80ajcyOEdKTVRLX1RMZ0ptckEwMEt2QTlVVzU2OGxFYWNkYlpkSjl6RjVESm5lWjF3LTVGT21fd2hfSFp3WWwwNE55ZXdwbVdHWkJvMU9iS2dpSm1Bd1RaYS00TU5mbUZaemRuU19QYXBBd0twajN2bHBKYVdsVDBlazRzbUNGVFdhM0FEeTlMbTVsLTVERjFLU3FhTUoySWIxb2laZmtNUTYtMW01N3MwTTdXV1hEMWN2ZVVKQS1hNGlkVU0?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 01:44:08 GMT",
-    "title": "STX Dec 2026 360.000 call (STX261204C00360000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubENkNHZTZWhjLXNLUFR6amFVVVIyUG4wOGw3ZllpRTVyeGlxb0swV2V0S2ZTOEEyQVVfeWtEcGRFbERGbGpCeVAtT1drR2xhamtYczdrNnM5dWRnLUdrMW1hLTg?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 00:41:13 GMT",
-    "title": "STX Eas.Eu. 300 Energy I (20OW.Z) interactive stock chart - Yahoo Finance UK",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QbW1iRjR5R0hVVVc1WEZGSjhYTWgzalhqc2tDM05JV0lRSTFqSm5lU09DNnJrdGNQblppYndXbkZ0cmI4MVh3Qi1GUzcxMHFkRDhpWGsxdjhhRnlL?oc=5"
-   }
-  ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "SIDU": {
-  "ticker": "SIDU",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "GoogleNews",
-    "date": "Fri, 27 Nov 2026 22:26:01 GMT",
-    "title": "Sidus Space Stock Price Forecast. Should You Buy SIDU? - StockInvest.us",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBcXdXZWd0bm56THExNUFVdllYN1lZYzNBLWQtazYyTHU3ZksydE93c3FGcXNTZmJ1dHc3ZXZsamJ5c21peVFGUw?oc=5"
-   }
-  ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  }

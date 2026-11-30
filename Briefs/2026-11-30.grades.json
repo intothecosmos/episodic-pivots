@@ -1,14 +1,13 @@
 {
  "SLGL": {
   "tier": "A",
-  "grade": 4,
-  "verdict": "WATCH (40%+ gap, needs Tier A + strong volume)",
+  "grade": 5,
+  "verdict": "TRADE",
   "why": [
-   "gap \u226540%: historically the worst band",
    "regime red \u2014 half size or skip"
   ],
-  "snapshot_et": "2026-11-30 07:47",
-  "label": "v1"
+  "snapshot_et": "2026-11-30 09:14",
+  "label": "v2"
  },
  "LAES": {
   "tier": "unknown",
@@ -18,8 +17,31 @@
    "catalyst unknown \u2014 capped 3\u2605, recheck",
    "regime red \u2014 half size or skip"
   ],
-  "snapshot_et": "2026-11-30 07:47",
-  "label": "v1"
+  "snapshot_et": "2026-11-30 09:14",
+  "label": "v2"
+ },
+ "CBIO": {
+  "tier": "unknown",
+  "grade": 3,
+  "verdict": "TRADE small / WATCH",
+  "why": [
+   "catalyst unknown \u2014 capped 3\u2605, recheck",
+   "regime red \u2014 half size or skip"
+  ],
+  "snapshot_et": "2026-11-30 09:14",
+  "label": "v2"
+ },
+ "SMMT": {
+  "tier": "unknown",
+  "grade": 3,
+  "verdict": "WATCH (40%+ gap, needs Tier A + strong volume)",
+  "why": [
+   "catalyst unknown \u2014 capped 3\u2605, recheck",
+   "gap \u226540%: historically the worst band",
+   "regime red \u2014 half size or skip"
+  ],
+  "snapshot_et": "2026-11-30 09:14",
+  "label": "v2"
  },
  "AEHL": {
   "tier": "unknown",
@@ -27,11 +49,20 @@
   "verdict": "NO TRADE",
   "why": [
    "chart fail: neglect 54.0 (extended/collapsed pre-gap)",
-   "volume: 0.3x ADV (premarket)",
    "catalyst unknown \u2014 capped 3\u2605, recheck"
   ],
-  "snapshot_et": "2026-11-30 07:47",
-  "label": "v1"
+  "snapshot_et": "2026-11-30 09:14",
+  "label": "v2"
+ },
+ "LIND": {
+  "tier": "A",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.42x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-11-30 09:14",
+  "label": "v2"
  },
  "SHAZ": {
   "tier": "unknown",
@@ -39,61 +70,30 @@
   "verdict": "NO TRADE",
   "why": [
    "chart fail: neglect 46.0 (extended/collapsed pre-gap)",
-   "volume: 0.08x ADV (premarket)",
+   "volume: 0.12x ADV (premarket)",
    "catalyst unknown \u2014 capped 3\u2605, recheck"
   ],
-  "snapshot_et": "2026-11-30 07:47",
-  "label": "v1"
+  "snapshot_et": "2026-11-30 09:14",
+  "label": "v2"
  },
- "STX": {
-  "tier": "unknown",
-  "grade": 2,
-  "verdict": "NO TRADE",
-  "why": [
-   "volume: 0.01x ADV (premarket)",
-   "catalyst unknown \u2014 capped 3\u2605, recheck"
-  ],
-  "snapshot_et": "2026-11-30 07:47",
-  "label": "v1"
- },
- "ARQQ": {
+ "TARA": {
   "tier": "unknown",
   "grade": 1,
   "verdict": "NO TRADE",
   "why": [
    "Gate 4 fail (dollar-vol<10M(proj))"
   ],
-  "snapshot_et": "2026-11-30 07:47",
-  "label": "v1"
+  "snapshot_et": "2026-11-30 09:14",
+  "label": "v2"
  },
- "GILT": {
+ "BRAI": {
   "tier": "B",
   "grade": 1,
   "verdict": "NO TRADE",
   "why": [
    "Gate 4 fail (dollar-vol<10M(proj))"
   ],
-  "snapshot_et": "2026-11-30 07:47",
-  "label": "v1"
- },
- "SIDU": {
-  "tier": "unknown",
-  "grade": 1,
-  "verdict": "NO TRADE",
-  "why": [
-   "Gate 4 fail (dollar-vol<10M(proj))"
-  ],
-  "snapshot_et": "2026-11-30 07:47",
-  "label": "v1"
- },
- "PHAT": {
-  "tier": "A",
-  "grade": 1,
-  "verdict": "NO TRADE",
-  "why": [
-   "Gate 4 fail (dollar-vol<10M(proj))"
-  ],
-  "snapshot_et": "2026-11-30 07:47",
-  "label": "v1"
+  "snapshot_et": "2026-11-30 09:14",
+  "label": "v2"
  }
 }
