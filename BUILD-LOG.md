@@ -345,6 +345,13 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     pre14 415/417; hist 2350/2476 unchanged; archive 27.9 MB / 5,524 files) · `market.py --today` re-ran the 11-24→11-27
     rows and changed no data cell (only `computed_at`) — timestamp-only diff reverted as on 11-21/11-26, `market.csv` last
     date stays 2026-11-27 (418 rows), no `nightly data` commit tonight. Disable/email not re-attempted (per 11-15).
+  - 2026-11-29 21:01 ET run 31 (Sunday) · housekeeping only (prompt still unchanged — `list_triggers` `updated_at`
+    2026-10-30, task `enabled: true`, next fire 11-30 21:00; Gmail listed on the task but no send tool found by ToolSearch,
+    `add_repo` absent; repo arrived as detached HEAD at origin/main's tip with local `main` behind, `checkout main && pull
+    --rebase` clean) · `intraday.py --update` 0 events touched (live 417/417, 204 complete, 402×1m/15×5m; pre14 415/417;
+    hist 2350/2476 unchanged; archive 27.9 MB / 5,524 files) · `market.py --today` re-ran the 11-24→11-27 rows, last date
+    stays 2026-11-27 (418 rows), but the 11-27 `ep10_gap_held_pct` gauge moved 90.1→92.0 (outcomes rows gained sessions since
+    Friday's run) — a data cell, so committed `auto: v2.1 nightly data 2026-11-29`. Disable/email not re-attempted (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`
   commit after step 2 (10-31 01:08 UTC) and this log had no entry after run 1; `market.csv` ended 10-30 and
