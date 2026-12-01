@@ -352,6 +352,15 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     hist 2350/2476 unchanged; archive 27.9 MB / 5,524 files) · `market.py --today` re-ran the 11-24→11-27 rows, last date
     stays 2026-11-27 (418 rows), but the 11-27 `ep10_gap_held_pct` gauge moved 90.1→92.0 (outcomes rows gained sessions since
     Friday's run) — a data cell, so committed `auto: v2.1 nightly data 2026-11-29`. Disable/email not re-attempted (per 11-15).
+  - 2026-11-30 21:01 ET run 32 · housekeeping only (prompt still unchanged — `list_triggers` `updated_at` 2026-10-30, task
+    `enabled: true`, next fire 12-01 21:00; Gmail listed on the task but no send tool found by ToolSearch, `add_repo` absent;
+    repo arrived on `main` at origin's tip, pull clean) · `intraday.py --update` 93 events touched — 14 new live events
+    archived for 2026-11-30 (1/6 sessions each, = the day's 14 hits) and the 11-19→11-27 cohorts refetched (live 431/431,
+    204 complete, 416×1m/15×5m; pre14 429/431; hist 2350/2476 unchanged; archive 28.7 MB / 5,552 files) · `market.csv` last
+    date 2026-11-30 (419 rows; gate0 red, 32nd red session, QQQ 658.15 / SMA10 646.39 / SMA20 661.90 — QQQ above SMA10 for a
+    2nd session but SMA10 still < SMA20, VIX 21.96, up4 398 / down4 174 of 3,845, up4_ratio_10d 0.466, 46.9% above SMA20,
+    45.6% above SMA50, highs 146 / lows 36, 14 hits) · committed `auto: v2.1 nightly data 2026-11-30` (109 files).
+    Disable/email not re-attempted (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`
   commit after step 2 (10-31 01:08 UTC) and this log had no entry after run 1; `market.csv` ended 10-30 and
