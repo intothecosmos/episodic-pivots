@@ -19,6 +19,24 @@
    },
    {
     "src": "finviz",
+    "date": "Dec-01-26 08:33AM",
+    "title": "Cerebras Shares Rise Nearly 22% After Announcing Multiyear AI Inference Collaboration with Nvidia",
+    "url": "https://finviz.com/news/428516/cerebras-shares-rise-nearly-22-after-announcing-multiyear-ai-inference-collaboration-with-nvidia"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 08:13AM",
+    "title": "Cerebras stock soars 20% on news of team-up with Nvidia",
+    "url": "https://finance.yahoo.com/technology/article/cerebras-stock-soars-20-on-news-of-team-up-with-nvidia-131325797.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 07:44AM",
+    "title": "Cerebras Stock Jumps 22% After Shock Nvidia Announcement",
+    "url": "https://www.barrons.com/articles/cerebras-stock-price-nvidia-df5b9e09?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
     "date": "Dec-01-26 07:34AM",
     "title": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers",
     "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-011f23e6?mod=bar_FV"
@@ -46,95 +64,12 @@
     "date": "Dec-01-26 05:00AM",
     "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
     "url": "https://finviz.com/news/428219/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 11:15AM",
-    "title": "CEO of $21 billion Cerebras says its minted 1,000 employees into millionairesbut warns that drastic changes in fortunes can be really stressful",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/ceo-21-billion-cerebras-says-161525759.html"
-   }
-  ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "CYPH": {
-  "ticker": "CYPH",
-  "filings": [
-   {
-    "src": "SEC",
-    "date": "2026-12-01",
-    "form": "8-K",
-    "items": "1.01,7.01,9.01",
-    "title": "8-K 1.01,7.01,9.01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926133058/tm2630943d1_8k.htm"
-   }
-  ],
-  "headlines": [
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 07:00AM",
-    "title": "Cypherpunk Technologies Acquires 15 MW Data Center, Vertically Integrating and Expanding its Zcash Mining Operations",
-    "url": "https://finviz.com/news/428301/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-expanding-its-zcash-mining-operations"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Tue, 01 Dec 2026 12:00:00 GMT",
-    "title": "A crypto miner now owns the Tennessee data center where it already mines. - Stock Titan",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFoxa191WlVIUlNDMHhneGQtd3BGS3RPNXRaYTJUWHBpLTNuT0NpZmstLVBOUVdrdElHTk1LQkN4MTNXWmJ1TVotQTlhek1VSGlpUUhYOEpoOVNaaTFyZUxjTF9Bc3ZwNWlJVjh3Z0QxUWQzRTc4UzFzQ0dmUjJlREJ1LUJlZXZNWTFjOUh5aUg0MmkzQWtYVm4xc2dhVkVYSXBBSW93dEhsXzEtWDV4RE50UVR5Nm8?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 16:20:51 GMT",
-    "title": "Cypherpunk Technologies' Zcash Mining Spread Has Potential (NASDAQ:CYPH) - Seeking Alpha",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOckFLMmdaZzhWU2pZbUJVWk9hVy1NYmdXamFPNVBWdzdRQjVvQzZ3cXEwRC1lR0c4Qk84ZHczMkRZb2FuUUpwTFp4UkNaUnVFdnNzU0tXTGxpelBJdERrWW1jOHkzeDV4R2JvR0VKUHVsZDlnNTAtNHFSR1lZcG1FQktRR01zMDZHTFF3aTkzbFo2RWpBZzBBeUdTNUo0OVk?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Sun, 29 Nov 2026 15:36:15 GMT",
-    "title": "CYPH Dec 2026 1.500 call (CYPH261211C00001500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmTldyOEs3ZWctUHJKdjZDeWVXajN4WlhVZUZ1UEU5U3Zodk41cWFFX09US2Y3Y215aDlvQVV3Zl9Ya3pldzVJSldCTnZlUkdxTVZoVFdVR0FJbzlTemNIeGRQVmYxcUNZXzJwLWZn?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Tue, 01 Dec 2026 12:05:52 GMT",
-    "title": "Cypherpunk acquires 15 MW Tennessee data center - Stock Titan",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUN0OG9sRldnZjlCSHpFRjUxS3lUZHFBWWJoLVlfM3RLbHd4Yk0wSHRHLVNpS3B4WElPUGwzWEFUWjdKLVBzR2pXWVN5QXNEZkotVWlwLW1Zbko1NUY5MkJBSWRuYXRtYlU4dzhESXVISTdnWWhBWDBYMERZRDVrZkJDOHctbWROcktfSWNqM1lva3FkUzl3VlhPY0lZd0hrNnJzMlhHRnhFSUlHbVFDNzVMeW1CSUE?oc=5"
    }
   ],
   "pre_tier": "B?",
   "pre_tier_hits": [
-   "8-K item 1.01 (material agreement)"
+   "collaboration"
   ],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "INFQ": {
-  "ticker": "INFQ",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 06:53AM",
-    "title": "Infleqtion to Install Neutral Atom Quantum Computer at Nvidia Research Centre to Advance Fault-Tolerant Quantum Computing",
-    "url": "https://finviz.com/news/428297/infleqtion-to-install-neutral-atom-quantum-computer-at-nvidia-research-centre-to-advance-fault-tolerant-quantum-computing"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 04:00AM",
-    "title": "Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center to Advance Quantum Supercomputing",
-    "url": "https://finviz.com/news/428229/infleqtion-to-install-first-neutral-atom-quantum-computer-at-nvidia-accelerated-quantum-research-center-to-advance-quantum-supercomputing"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 05:30AM",
-    "title": "Quantum Computing Has a Manufacturing Problem. Inside Washington's Push to Fix It.",
-    "url": "https://www.barrons.com/articles/quantum-computing-manufacturing-44cd36ef?mod=bar_FV"
-   }
-  ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
@@ -174,89 +109,27 @@
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
- "BE": {
-  "ticker": "BE",
+ "INFQ": {
+  "ticker": "INFQ",
   "filings": [],
   "headlines": [
    {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next.",
-    "publisher": "The Motley Fool",
-    "url": "https://www.nasdaq.com/articles/bloom-energy-stock-has-dropped-least-10-4-last-5-decembers-history-says-what-came-next"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Why Bloom Energy Stock Popped Today",
-    "publisher": "The Motley Fool",
-    "url": "https://www.nasdaq.com/articles/why-bloom-energy-stock-popped-today-0"
+    "src": "finviz",
+    "date": "Dec-01-26 06:53AM",
+    "title": "Infleqtion to Install Neutral Atom Quantum Computer at Nvidia Research Centre to Advance Fault-Tolerant Quantum Computing",
+    "url": "https://finviz.com/news/428297/infleqtion-to-install-neutral-atom-quantum-computer-at-nvidia-research-centre-to-advance-fault-tolerant-quantum-computing"
    },
    {
     "src": "finviz",
-    "date": "Dec-01-26 07:09AM",
-    "title": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today's Market",
-    "url": "https://www.barrons.com/articles/stock-movers-e0a41580?mod=bar_FV"
+    "date": "Dec-01-26 04:00AM",
+    "title": "Infleqtion to Install First Neutral Atom Quantum Computer at NVIDIA Accelerated Quantum Research Center to Advance Quantum Supercomputing",
+    "url": "https://finviz.com/news/428229/infleqtion-to-install-first-neutral-atom-quantum-computer-at-nvidia-accelerated-quantum-research-center-to-advance-quantum-supercomputing"
    },
    {
     "src": "finviz",
-    "date": "Dec-01-26 05:33AM",
-    "title": "Stock Futures Tick Higher After Novembers Choppy AI Trade  NVDA, MRVL, RBRK, NLST In Focus",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-tick-higher-november-103317382.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 08:34PM",
-    "title": "Bloom Energy Retail Bulls Smell More Deals After SpaceX Buzz: We Got Conviction",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-retail-bulls-smell-013400875.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 05:19PM",
-    "title": "Cheniere, Astera, Rocket, Atlassian Could Be Next to Join S&P 500",
-    "url": "https://www.barrons.com/articles/cheniere-astera-rocket-atlassian-stocks-1921c0bd?mod=bar_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 05:17PM",
-    "title": "BE Stock Leaps As SpaceX Reportedly Chooses Bloom Systems To Power Starbase AI Campus",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-leaps-spacex-reportedly-chooses-221741161.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 04:34PM",
-    "title": "Bloom Energy soars 18% as SpaceX emerges as potential major customer",
-    "url": "https://finance.yahoo.com/energy/articles/bloom-energy-soars-18-spacex-213446380.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 04:28PM",
-    "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
-    "url": "https://www.investors.com/news/bloom-energy-stock-rockets-spacex-ai-data-center-order-sp-500?mod=IBD_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 01:27PM",
-    "title": "Morgan Stanley Says 'It's Go Time'",
-    "url": "https://www.barrons.com/livecoverage/stock-market-news-today-113026/card/morgan-stanley-says-it-s-go-time--EN4ybGmQTYB9DDBOTuzC?mod=bar_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 01:24PM",
-    "title": "Bloom Energy's stock could more than double from here, this analyst says",
-    "url": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 07:45AM",
-    "title": "Bloom Energy Stock Is on Sale After Plunging 53% From Record High. Wall Street Is Ready to Pounce.",
-    "url": "https://www.barrons.com/articles/bloom-energy-stock-buy-cf81a60f?mod=bar_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 06:10AM",
-    "title": "Sandisk, Coherent, Anthropic, Tesla, SpaceX, and More Stocks That Explain Today's Market",
-    "url": "https://www.barrons.com/articles/stock-movers-25c333ef?mod=bar_FV"
+    "date": "Nov-30-26 05:30AM",
+    "title": "Quantum Computing Has a Manufacturing Problem. Inside Washington's Push to Fix It.",
+    "url": "https://www.barrons.com/articles/quantum-computing-manufacturing-44cd36ef?mod=bar_FV"
    }
   ],
   "pre_tier": "unknown",
@@ -264,58 +137,189 @@
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
- "ASST": {
-  "ticker": "ASST",
+ "CYPH": {
+  "ticker": "CYPH",
   "filings": [
    {
     "src": "SEC",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "form": "8-K",
-    "items": "5.02,8.01",
-    "title": "8-K 5.02,8.01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/asst-20261130.htm"
+    "items": "1.01,7.01,9.01",
+    "title": "8-K 1.01,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926133058/tm2630943d1_8k.htm"
    }
   ],
   "headlines": [
    {
     "src": "finviz",
-    "date": "Nov-30-26 02:51PM",
-    "title": "Strive CEO Would Rather Sell Bitcoin Than Issue Shares: Why Is He Still Buying?",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/strive-ceo-rather-sell-bitcoin-195154081.html"
+    "date": "Dec-01-26 07:59AM",
+    "title": "Cypherpunk Technologies Buys 15 MW Data Center to Expand Zcash Mining",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/cypherpunk-technologies-buys-15-mw-125900561.html"
    },
    {
     "src": "finviz",
-    "date": "Nov-30-26 10:00AM",
-    "title": "Strive Adds 48 Bitcoin, Shrinks Its Board as Marketing Chief Gives Up His Seat",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/strive-adds-48-bitcoin-shrinks-150035654.html"
+    "date": "Dec-01-26 07:00AM",
+    "title": "Cypherpunk Technologies Acquires 15 MW Data Center, Vertically Integrating and Expanding its Zcash Mining Operations",
+    "url": "https://finviz.com/news/428301/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-expanding-its-zcash-mining-operations"
    },
    {
-    "src": "finviz",
-    "date": "Nov-30-26 09:24AM",
-    "title": "MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylors Strategy Adds Bitcoin Amid $14B Paper Loss",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/mstr-stock-drops-ahead-msci-142442125.html"
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 12:00:00 GMT",
+    "title": "A crypto miner now owns the Tennessee data center where it already mines. - Stock Titan",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFoxa191WlVIUlNDMHhneGQtd3BGS3RPNXRaYTJUWHBpLTNuT0NpZmstLVBOUVdrdElHTk1LQkN4MTNXWmJ1TVotQTlhek1VSGlpUUhYOEpoOVNaaTFyZUxjTF9Bc3ZwNWlJVjh3Z0QxUWQzRTc4UzFzQ0dmUjJlREJ1LUJlZXZNWTFjOUh5aUg0MmkzQWtYVm4xc2dhVkVYSXBBSW93dEhsXzEtWDV4RE50UVR5Nm8?oc=5"
    },
    {
-    "src": "finviz",
-    "date": "Nov-30-26 06:36AM",
-    "title": "5 Critical Insights About the Crypto Market Before Christmas 2026",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/5-critical-insights-crypto-market-113651848.html"
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 16:20:51 GMT",
+    "title": "Cypherpunk Technologies' Zcash Mining Spread Has Potential (NASDAQ:CYPH) - Seeking Alpha",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOckFLMmdaZzhWU2pZbUJVWk9hVy1NYmdXamFPNVBWdzdRQjVvQzZ3cXEwRC1lR0c4Qk84ZHczMkRZb2FuUUpwTFp4UkNaUnVFdnNzU0tXTGxpelBJdERrWW1jOHkzeDV4R2JvR0VKUHVsZDlnNTAtNHFSR1lZcG1FQktRR01zMDZHTFF3aTkzbFo2RWpBZzBBeUdTNUo0OVk?oc=5"
    },
    {
-    "src": "finviz",
-    "date": "Nov-30-26 04:02AM",
-    "title": "Strive Executive Says Bitcoins Fixed Supply Makes It Irreplaceable: Predicts 2030s Bewilderment Over Todays Prices",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/strive-executive-says-bitcoin-fixed-090251701.html"
+    "src": "GoogleNews",
+    "date": "Sun, 29 Nov 2026 15:36:15 GMT",
+    "title": "CYPH Dec 2026 1.500 call (CYPH261211C00001500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmTldyOEs3ZWctUHJKdjZDeWVXajN4WlhVZUZ1UEU5U3Zodk41cWFFX09US2Y3Y215aDlvQVV3Zl9Ya3pldzVJSldCTnZlUkdxTVZoVFdVR0FJbzlTemNIeGRQVmYxcUNZXzJwLWZn?oc=5"
    },
    {
-    "src": "finviz",
-    "date": "Nov-30-26 11:36PM",
-    "title": "Bitcoin Reclaims $60,000: Micha\u00ebl Van De Poppe Eyes Great First Quarter Of 2027, While Cathie Wood Trims Crypto Exposure",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-60-000-micha-043604172.html"
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 12:05:52 GMT",
+    "title": "Cypherpunk acquires 15 MW Tennessee data center - Stock Titan",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZUN0OG9sRldnZjlCSHpFRjUxS3lUZHFBWWJoLVlfM3RLbHd4Yk0wSHRHLVNpS3B4WElPUGwzWEFUWjdKLVBzR2pXWVN5QXNEZkotVWlwLW1Zbko1NUY5MkJBSWRuYXRtYlU4dzhESXVISTdnWWhBWDBYMERZRDVrZkJDOHctbWROcktfSWNqM1lva3FkUzl3VlhPY0lZd0hrNnJzMlhHRnhFSUlHbVFDNzVMeW1CSUE?oc=5"
    }
   ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "8-K item 1.01 (material agreement)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "ABTC": {
+  "ticker": "ABTC",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-01",
+    "form": "8-K",
+    "items": "1.01,1.02,7.01,9.01",
+    "title": "8-K 1.01,1.02,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 08:17AM",
+    "title": "HUT Stock Jumps On $7.2B AI Deal, Trump Brothers-Backed ABTC Also Rallies On $460M Payout",
+    "url": "https://finance.yahoo.com/technology/ai/articles/hut-stock-jumps-7-2b-131748917.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 06:30AM",
+    "title": "American Bitcoin Announces up to ~$460M Transaction to Monetize Site Interests, Retain Its Mining Fleet and Gain Operating Autonomy",
+    "url": "https://finviz.com/news/428263/american-bitcoin-announces-up-to-460m-transaction-to-monetize-site-interests-retain-its-mining-fleet-and-gain-operating-autonomy"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 13:17:48 GMT",
+    "title": "HUT Stock Jumps On $7.2B AI Deal, Trump Brothers-Backed ABTC Also Rallies On $460M Payout - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLV8wRXVlUmtHTE12M1FiX2pMNkpGSE94S0JuMzQ4anoyVlZwS3JGU3k1TDVHQXN0WklwZ2QwanVtek9MY1VSX25ucElRdlgxWUt2bUpEUWY0a0dBbnpPZnpmMHpVaElKQ1d6OWlPaXhUZ2tTekIyY1RYUFNVbExoUG5IZE1fNlFtX3hXNXpFc1gxbXBwUlk3ZWZwYnNGYjRYUG54TzVlR3Y4YzRqUjNvMGoxWXJZbmtqdUQyQVJWM1VpQVZQcllHcEc3X3RHbTBlMm5iMENqcDFHaWpvdzN4SA?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 11:36:43 GMT",
+    "title": "ABTC: American Bitcoin Corp. filed SEC Form 8-K: Entry into a... - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3V2UHczNEw3c1k0UVpZTlhhVDdFeEU0eHU1cl9pcUtIY2dGSlpIWUtWNjVfblBkeS1jMjJpLUt6Vm13cTMtc19KWFZWVEdSRXdVZGRZeXVJcnJTZVZadThIdDBpemhJZHRzRHdhbGg2YUpaZXduVF9tX0Y5Z3hQbEtZalQ4bHVlR2k4cEl2NTRhcXpvMlZOenNhd0c?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 11:36:43 GMT",
+    "title": "American Bitcoin Announces up to ~$460M Transaction to Monetize... - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3kyblp2ZmF1UloyRTMwRE5ITjByMVZVU0UyVnNMVnFGZUNBOFdMLWZ4dFd0RmJXYi04d2FULVRZMDQxc1Z3XzdKQmFBUzVES0pwSlRocTdiWHppaEZ5UUpKNTBDRkNNVXhTZE5PcVUzc1VZbjk4bzdmMFdLZWhTSjE2MkoxWmdWeVJyMWpuS09wUmNiTU5neDdBLURSSmdOaGJ4eWlxM1VMd0g3emc?oc=5"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "8-K item 1.01 (material agreement)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "AEHR": {
+  "ticker": "AEHR",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 06:30AM",
+    "title": "Aehr Test Systems Receives First FOX-XP Production Wafer-Level Burn-In Order from OpenLight Photonics",
+    "url": "https://finviz.com/news/428365/aehr-test-systems-receives-first-fox-xp-production-wafer-level-burn-in-order-from-openlight-photonics"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 14:13:01 GMT",
+    "title": "Aehr Test Systems surges premarket on first OpenLight Photonics order - Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUk1jeDhObzZ2YVh5YWxLbXN1VnVHaTVZeGoxNTRhZmZWTFFhcWFSWmMtaDhQSDlISUFBSklLX1QxWnBWdUtsYXNPQ0c5d3htWkxwbDJvd2I4QzNPWTlHdXhwbi1BUTNRLUNRN18tNVJaZzlNbHBIV29nWGFQcnBySldpVEFEclRqZmNRMUZDa1RjTWxCS200d091QUh6Y0szc0s0aUx1bk5ZQmJvYzVmSzZIYjRjNmJ5azJKYXhaX25TZlV0?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 13:13:24 GMT",
+    "title": "Aehr Test Systems Receives First Production Order From OpenLight Photonics; Shares Surge 12% Pre-Bell - marketscreener.com",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaklVMlRLanhVSTN6aUFEcFlDbU5vVDNFNmxoNFNiQTltZUF2VzJKYm13S1MteUx2bUlxMjhsUGc2Z0wzSnZFVHNmd3lEeWxxeTJ0aG4wenBzbEd2bGU0N2pWQ0Y2WUVteGE5YUt0XzA0WnJDdWM2RHM1bEEzLWtlN3N2UXNTOXBlZDZRTnpSMzhBZVliUkxhbTZGS0Y3ZVh4eXFsUXZTREF4b0FodkNLeUtwYWZhQU8xOG5fMGVsS3lJQVNjZXRqdWdsUzkwWkxMbXhPbmJFNHRGRXNmTEVCc1g4Rm1zZw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 03:52:57 GMT",
+    "title": "AEHR Dec 2026 49.000 call (AEHR261204C00049000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPQ2NSZm8wVWYyVVNJaFgtM1VxZUpqQ0hOWVlxRzhwRDlaWmVHcW9tREJvWVNTUzNIc21WbnF3bmFRMGpzVjZsN2RPSG5XczFkcWw2b3JrRk1VRnVHQjlpWmxTd0dSQWdNY240NUJB?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 12:30:00 GMT",
+    "title": "A system checks up to nine silicon wafers at once before devices become optical modules. - Stock Titan",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV2gxd0ZpU2JnNXI3SkoxOGhSaXFXN3RZNDBnb0l4WEprX252NTZzcDQtMEVPLUtQNnFuUmliUEFQZXk0LS1GWENQQWx5S3RTRkRCMGZIZm1zWDN6czUtYy0tSjJrdlNTYnh0QXdTeVp3VzQ5emhHUUp5M1BMTlMxVm1Bd3VReHI3bFd3QzN1ajVCOTFnNDN6bzRlR0Z4LW9xRDR2VzVBQWdFbDB4Q3NLMDlTQUtRMXBuWmFxMDVyTQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 13:30:39 GMT",
+    "title": "Aehr Test Systems: The Stock Has Dropped While Outlook Improves (Rating Upgrade) - Seeking Alpha",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcVAtQUJzTTR2ZEtWVk9mZHBfS3VlbDAybmJhNmY5bWZDQTlYYmdIUkN4VHFseUc0SXBhR1hOOE1ycU1PRlVIbDI1dXRaU3c3ckRNNjVRN2V3OWU2UG0tUmh2bG9BY0s0OGNMeE5sT3c3VUVSOFNxUGZ1ajQzNVR2U3NhdHQ0cW5ndEpjSkZhOUJLd2Fjakh5d202SHFva2hWeTlycFpxUXlFT21NZ1ZF?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 21:34:14 GMT",
+    "title": "AEHR Nov 2026 45.000 call (AEHR261127C00045000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IV0sxWG0xa2hFNE14RXlIU3VwNlRVVzNxel9nclkwV0dBd3FObmROYTdVelExcU1vSE05VHhjYUoyeExUMkY2c1lzbFBhTFpnRTRwLWlZNzNZUDdPa2hHX3l4dGo3SlIyUlRmZ003bVU?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 17:06:50 GMT",
+    "title": "AEHR Dec 2026 38.000 call (AEHR261231C00038000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EV1duWk1SVGExV1Ztdmlza1M4OS1KX29rRlZfWXYxbF9xTzFNb0FrSno2T2JmLW42VndONmR0RXhhQmZXamNHajdKaUdWMjhRZEVKSGtzOEpxei03WEFvSEZON2RPb05jcHowQXFR?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 17:56:58 GMT",
+    "title": "AEHR Dec 2026 57.000 call (AEHR261204C00057000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pcllwNzdwU0Z6SkxwSGlLejdsc0hwMmNUMWdOakQtaG03eGllckN4eUVyQlF0c0VOSURxZXAyZm9OTEJ5WkJmd0hpX1pfd3AwU29aVWlheDRSTFJpNEpYU1FRUjlGVnVnRDZReG50QzI?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 13:36:56 GMT",
+    "title": "AEHR Dec 2026 38.000 put (AEHR261204P00038000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UWXFvZkNkeURJOC1ZUFZQZ2dhLWFQNVZveWJibWxqRWZBeDRadTVtUW5SVGJvaDhPeDBvSUhlc05IWGZZX2s3djhQQ2IwWXBPQVZ5d0x3aGhkLTlVWmtQb1docXZwdw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 10:40:32 GMT",
+    "title": "AEHR Dec 2026 38.000 put (AEHR261224P00038000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VWnlzRTEweHpmOGZZOTBGdUwxcTNlY1ZtcGlBNEZuUnA4azZ4VVJBRFVmNGRad2dCTUJEQnJMRDVhTnBXMklhZ0MxV3FqZHpiT0FWTzZKTnFsSVhhTEFkcXNUSEt5QQ?oc=5"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "upgrade"
+  ],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
@@ -349,6 +353,18 @@
    },
    {
     "src": "finviz",
+    "date": "Dec-01-26 08:39AM",
+    "title": "Hut 8 Signs $7.2 Billion, 18-Year AI Data Centre Lease, Increasing Contracted Base-Term Value to $35.4 Billion",
+    "url": "https://finviz.com/news/428530/hut-8-signs-72-billion-18-year-ai-data-centre-lease-increasing-contracted-base-term-value-to-354-billion"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 08:17AM",
+    "title": "HUT Stock Jumps On $7.2B AI Deal, Trump Brothers-Backed ABTC Also Rallies On $460M Payout",
+    "url": "https://finance.yahoo.com/technology/ai/articles/hut-stock-jumps-7-2b-131748917.html"
+   },
+   {
+    "src": "finviz",
     "date": "Dec-01-26 06:30AM",
     "title": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
     "url": "https://finviz.com/news/428265/hut-8-signs-18-year-72-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out"
@@ -364,225 +380,54 @@
     "date": "Nov-30-26 01:55PM",
     "title": "Trump's Nvidia Connections Run Deeper Than Stock Holdings. Report Shows Financial Links His Family With The AI Giant.",
     "url": "https://finance.yahoo.com/technology/ai/articles/trumps-nvidia-connections-run-deeper-185548790.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 10:45AM",
+    "title": "Morgan Stanley says new chip export rule favors US data center developers TeraWulf, Hut 8, Cipher",
+    "url": "https://finance.yahoo.com/technology/ai/articles/morgan-stanley-says-chip-export-154509165.html"
    }
   ],
   "pre_tier": "B?",
   "pre_tier_hits": [
    "initiat(es|ed) coverage",
+   "contract",
    "8-K item 1.01 (material agreement)"
   ],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
- "MSTR": {
-  "ticker": "MSTR",
+ "MLTX": {
+  "ticker": "MLTX",
   "filings": [
    {
     "src": "SEC",
     "date": "2026-11-30",
     "form": "8-K",
-    "items": "7.01,8.01",
-    "title": "8-K 7.01,8.01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm"
+    "items": "8.01",
+    "title": "8-K 8.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026124907/ea0313962-8k_moonlake.htm"
    }
   ],
   "headlines": [
    {
     "src": "Nasdaq",
     "date": "Nov 30, 2026",
-    "title": "Stock Market Today, Nov. 30: Strategy's Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2.8 Billion in Stock Outflows",
-    "publisher": "The Motley Fool",
-    "url": "https://www.nasdaq.com/articles/stock-market-today-nov-30-strategys-bitcoin-bet-faces-new-risks-msci-removal-threatens-28"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "MSTR vs. XYZ: Which Bitcoin-Linked Stock Is the Better Investment Now?",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/mstr-vs-xyz-which-bitcoin-linked-stock-better-investment-now"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Strategy Inc Announces Bitcoin Purchases and Share Repurchases as of November 29, 2026",
+    "title": "MoonLake Immunotherapeutics Announces FDA Acceptance and Substantive Review of Biologics License Application for Sonelokimab",
     "publisher": "Fintel",
-    "url": "https://www.nasdaq.com/articles/strategy-inc-announces-bitcoin-purchases-and-share-repurchases-november-29-2026"
+    "url": "https://www.nasdaq.com/articles/moonlake-immunotherapeutics-announces-fda-acceptance-and-substantive-review-biologics"
    },
    {
     "src": "finviz",
-    "date": "Dec-01-26 07:09AM",
-    "title": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today's Market",
-    "url": "https://www.barrons.com/articles/stock-movers-e0a41580?mod=bar_FV"
+    "date": "Nov-30-26 10:41PM",
+    "title": "SMMT Vs. MLTX Vs. IBRX: Which Biotech Stock Has The Biggest Upside As FDA Catalysts Approach?",
+    "url": "https://finance.yahoo.com/healthcare/articles/smmt-vs-mltx-vs-ibrx-034148691.html"
    },
    {
     "src": "finviz",
-    "date": "Dec-01-26 06:24AM",
-    "title": "Bitcoin bounces back above $60,000",
-    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-rally-ai-caution-nvidia-ceo-jensen-huang-congress/card/bitcoin-bounces-back-above-60-000-YWv9aq3uKKgiD8iekD6z?mod=mw_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 06:11AM",
-    "title": "Strategy and Other Crypto Stocks Surge as Anthropic Bitcoin Fears Are Overblown",
-    "url": "https://www.barrons.com/articles/strategy-crypto-stocks-anthropic-bitcoin-9dd3e1c5?mod=bar_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 03:09AM",
-    "title": "Up 14% Since June: How Americas 401(k) Boom Is Fueling Raymond James",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/14-since-june-america-401-080909109.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 02:32AM",
-    "title": "Strategy Buys $71.5M in Bitcoin Before MSCI Exit as Sygnum Sees Path to $128K",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-buys-71-5m-bitcoin-073215018.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 01:02AM",
-    "title": "Michael Saylor Has 'No Need' To Sell Bitcoin Despite Strategys MSCI Exit, Says Analyst  But Bitcoins Next Move Is Key",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-no-sell-bitcoin-060204524.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 05:57PM",
-    "title": "Bitmine Adds 7,640 ETH as Tom Lee Says AI Security Fears Could Speed Move to Blockchain",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-adds-7-640-eth-225700478.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 11:00AM",
-    "title": "Strategy Scoops up More Bitcoin, Taking Its Total to 852,500 BTC",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-scoops-more-bitcoin-taking-160010922.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 09:48AM",
-    "title": "Strategy Buys $71.5 Million Of Bitcoin As Price Slips",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-buys-71-5-million-144800097.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 09:24AM",
-    "title": "MSTR Stock Drops Ahead Of MSCI Exit, While Michael Saylors Strategy Adds Bitcoin Amid $14B Paper Loss",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/mstr-stock-drops-ahead-msci-142442125.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 08:37AM",
-    "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-buys-71-5m-bitcoin-133759400.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 05:02AM",
-    "title": "Bitcoin back below $60k as traders assess turmoil in Trump-linked token",
-    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-chip-names-south-korea-double-stock-rescue-fund-15-billion/card/bitcoin-back-below-60k-as-traders-assess-turmoil-in-trump-linked-token-kuwdOeZUfjNBJdP46JGL?mod=mw_FV"
-   }
-  ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "PURR": {
-  "ticker": "PURR",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "GoogleNews",
-    "date": "Sun, 29 Nov 2026 19:35:45 GMT",
-    "title": "PURR Nov 2026 15.500 call (PURR261127C00015500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrYjgwNU1fWk5RVE9rZ0xxUVlWaWJRRDZzb2NQZE56Smd1VkkySEVObGpYcS1sTHA2ai1ORk9pVEtLV2NXWnh0enJFa2JURVNkdEtlVWhmaFFLTVlueGFQRlZPdl9UQQ?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Tue, 01 Dec 2026 02:43:02 GMT",
-    "title": "(CSE: PURR) Share Price, PURR Stock News, PURR Share Price & Updates - kalkine.ca",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zb0hqaXBIVTBEWUdTSmxVYVE5LWtIa0FxX1E2OXpGRWNqdXh2MVhVai1EOHJUejZxRm5WU3JTR29nMFVxRkM1R0FPTHQ?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Tue, 01 Dec 2026 04:09:44 GMT",
-    "title": "(CSE: PURR) Share Price, PURR Stock News, PURR Share Price & Updates - Kalkine",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bG1hNWpvVC1XRzhpSHMxVE9PQl9mSl9HTjFZa1A4Ul82cFVFVUo1U1hoNTlVUjZlT3VMYmZEdlNHcnJWVkhQU2R0YnRaVmVOZmc?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Sun, 29 Nov 2026 06:04:52 GMT",
-    "title": "PURR Nov 2026 11.000 put (PURR261127P00011000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IbjFuVTRPM2k2THczV0RqQXNYaDlVWm9feUIzc3d4anFFWExXSHE0dmc3bjJMdTUxWXI3V0pnWkNPRHVZU2c3UGdaTXhiczB3ekhXeHJsVjB3LV9fcGtRUW1iT3M0dw?oc=5"
-   }
-  ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "BTDR": {
-  "ticker": "BTDR",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "GoogleNews",
-    "date": "Tue, 01 Dec 2026 03:56:00 GMT",
-    "title": "Bitdeer Shares Surge 15% as AI and Bitcoin Sentiment Converge - BigGo Finance",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oWGFHNHVHeWRYU0ZkTkxQNkJiazc4ZTVlajRDb0hhcUkzSnlqWXVzUmszaUdELVU3THZlb2hCTjJYM0pPVGl1NTdKS0VKcFc3MGN1R09tR0lESVE2Y2NIMnNOcFI0QUFYNXAxdXR2cXgySE9TN3c?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 19:26:22 GMT",
-    "title": "Bitdeer, Bit Digital stocks rally near 15% as AI stocks rebound - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONk5COG5yM1hHQzhkSGJPdTJDNzBleG9QSUpSelk5Wmc3TUlUQkZOTnF3TllieXBLZlJhX0ZJYWg2dXo3Z3pwV2RHTjVoeDFaU1NOU1Z4MDIweTR1a3didU56TERUOFNSNU05LXNVTm4wZ1BTYnFucDgwU2d5MDRzNDlCdXpYT25EYWQ0U1pMVTQ4Z3h4NUJtaGxrMVVpZmV5UzY3cm1HQkNBdVJjam5LTXJTVGhQNjBoRDBrRXpqSkl4YWxu?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 18:32:00 GMT",
-    "title": "Penny Stock Bitdeer (NASDAQ:BTDR) Trades 16% Higher With a $2.9 Billion AI Cloud Backlog and Record Quarterly Revenue - kalkine.com",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQlF6QTlFbEJXRjZ6WlR3ZVhESnRRVU1WZHFVYnpfZ1NkQUlPTTZqNmwtUWp1UmVEMVlYVzQ2TkQ1bHk5Y280Rzd6a3BjQmVQOFdYTDBoU05tQks5TXNVQXI3Z3dMVnFrM3RTaWZEbHA2N3pKeTNfbHlGbks5ekQ5R1NHdmtuRktUTFFmWlJnZDJZcTQzMDRTRHhXXzhwV1hzVjNWeHdWel9DQUU4dGZ6RG5MT2tFaGVBMVR6UEwxVGpOSGZuQWRKM3hxMHg1a3lzSDJ6MndBQmhJSkFNTzJrcA?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 19:45:00 GMT",
-    "title": "Bitdeer (NASDAQ:BTDR) Penny Stock Jumps 16% as Record Quarterly Revenue and a $2.9 Billion AI Cloud Backlog Draw Attention - Kalkine",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV0VuMDJKTFR1QUJ5OGctc2NVY3gyQU5HeUhyaUlkWFBzZ1lPUmtLTUpOaVYxN0U1S2gyQ2JINDVVOHN4TWZMc1ROc3VYendIdU9abF9ma1VYMUVsVlo2ck05dllGM1ZFanlJUFp4cHVrTWdGT2lvRlVzYmE2UkRXV2had0hhTWRyY01lSDRZeUgxLUhhckNJdWFPVmpZQlVmMUZyRWlaUF82cW5EZkwyaldUUmMzYTcxVjhfZXVSZldvT1h5MzhuS2lzdmRPelNZUVR4Qmx3eW1sMVJRdU50ZDI3WXhMbUR1OWh3?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 17:04:44 GMT",
-    "title": "Bitdeer Technologies Group (NASDAQ:BTDR) Stock Price Up 13.4% - Here's What Happened - MarketBeat",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOczk4cDhfR29RUHBSRzgyYVRGbGY2VW1WU2J0TnZ0dEFGU0FZY255Q0x6QlcwTWVuWHc5dVA1cnFVTmV4TEIyd2tOVjM4X0tWcFRYaEw2OVZXbVRZbkNrVmxLWjcyQnFwNGVObi1yeDRGY0dkMEhEVERCQlRWeUt5X04ydVhieGRVaVFOMzhlblh6QlVVcldkd1hqNXNCTnFTalJvNWZzX2ZlWUQxdkRPWjMta09Galc5dVRXRkFmbXc2aHVvZ0xpVk5wVTZwSE9mb0ZV?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 18:32:00 GMT",
-    "title": "Bitdeer (NASDAQ:BTDR) Rallies 16% as a Penny Stock After Best-Ever Quarterly Revenue and $2.9 Billion in AI Cloud Backlog - kalkine.ca",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbkdtWG1yRmNWTHRyT2dhbktKcXhJcDZfT3RVN0Y4d0xHWWZrQW1WeDZVbC01UWdOdExGQWpZa2tyc1JHX0txbEdfSkJzR1JPYm5zeEgxT3pnYUhaOVV6UmxqaVlSd0hvX1RSTkNibUMwdWZlXzJUUVNYMDlpVGJYcHpKYWhrYWRHa1lzQTRNY1pEN3dHa2l4enQzdmhlZ2gtS2NuTHhBWEoyNjNqbVNNSjRYc19XbTNyWk53cWY1cF9iSEw4c240R09ocW9LaUlvMlNfS1dZdXhrelR4cEUyNHhGMlo?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 11:00:00 GMT",
-    "title": "Weekly Recap: Tether buys BTDR shares and Bitdeer reports $2.9B AI contracts - TradingView",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPckcwZUVxUDQ1cDZSZ1JFNGlMWTBVbTZnRTFKLXdFb2JYY0NlYldveXg0QTFvaW5rM3cycklaeFhJQ0NIV2lRNy1rZ0xkbkFMMGFRSk13YVpHR3hrbXdjRUJncHU2elJhY3JQTnJERGtfTVF3S00xdG9VMHowV0lWUUpuN0trb3ZPWXJvNW9NQnNwellJVnZaNGNUWHVTVTFZWHRnejdXUENBa25PS0xpYkM3V0ZITFpHQnhSRmdkX1dJQVlSVXR4OUdrUTJVVkJ0aFE?oc=5"
-   }
-  ],
-  "pre_tier": "A?",
-  "pre_tier_hits": [
-   "record (quarterly )?revenue"
-  ],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "FWDI": {
-  "ticker": "FWDI",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 06:10:02 GMT",
-    "title": "Forward Industries (NASDAQ:FWDI) Rating Lowered to \"Sell\" at Wall Street Zen - MarketBeat",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSTItNS01cUZCcEloMVVqRUttVHFtbkxzUks0UkhHMFJ4RnFuM09uZWt3dWgzVWtXelQzcjFkTDlVakhfTW1veEdJejNZWkNiRUpxOWlzdTZyUEMwNTVLOWtEZEhQRGtfb3hvN3p2MUYtVTRqb1hhZWU5Ty1ta01FeFFrSHF3cG1RYnpMUjVPS2I0WHZ1ZUxxWUF0cFFZZmhfWHZlZGlWMXlDdlFzM2MyWG5FeHJpNHF5bHNXTDRYVlZXRm9hbjRHRlk3UjdxdFU?oc=5"
+    "date": "Nov-30-26 06:37PM",
+    "title": "MLTX Stock Rises On FDA Acceptance Of Lead Drug Filing: Retail Investors Await Priority Review Decision",
+    "url": "https://finance.yahoo.com/healthcare/articles/mltx-stock-rises-fda-acceptance-233741151.html"
    }
   ],
   "pre_tier": "unknown",
@@ -599,18 +444,6 @@
     "date": "Nov-29-26 06:10AM",
     "title": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
     "url": "https://finance.yahoo.com/markets/crypto/articles/sharplink-ceo-expects-ethereum-bitcoin-111056341.html"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 21:08:18 GMT",
-    "title": "SBET Dec 2026 6.500 call (SBET261204C00006500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWEZxOXl2aU5RZ0RhU2pxUFY4X29aYlU2dTlOMzBoZVkyekp0MEgtRzBqS2NBd3dNQXMzekd1UlkteG0xV2dNTUFnaHhoMFdINWRrcE80Mm5JenNIbnlqLXI5aVNmZw?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 22:24:52 GMT",
-    "title": "SBET Dec 2026 4.500 call (SBET261204C00004500) stock historical prices and data - Yahoo Finance Singapore",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96QmY1Z0lEN0FaT0wwbjA3eFlJanJzVEJWenVRY1lObXF1cUFxTjU5MDN3UmtZdFZTa3ZsMjljNHdlTloyQTNTMGFZbkl5ZS1mNzhvQXVLTFd5NFdTSWVVTWU5SWxaajF2ckVrY3ZCYi0?oc=5"
    }
   ],
   "pre_tier": "unknown",

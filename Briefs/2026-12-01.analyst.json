@@ -1,14 +1,11 @@
 {
-  "HUT": {"tier": "A", "grade": 2, "verdict": "WATCH", "why": "18-year $7.2B triple-net AI lease on ~200 MW energized capacity with an unnamed frontier-AI developer, ~$400M avg annual NOI, rent from Q2 2027; same-day 8-K buys out American Bitcoin's colocation (up to ~$460M) to free the power. Gap 9.6% but 0.02x ADV premarket / record ratio 0.01 — Gate 3 fail at snapshot; third big lease, stock -58% 6m, $5.3-5.9B capex uncommitted. Recheck first-15 volume: >=1x ADV -> Tier A 4-star TRADE, max stop 1.0x ADR $7.56. Regime red — half size or skip"},
-  "CBRS": {"tier": "B", "grade": 2, "verdict": "NO TRADE", "why": "Multiyear NVIDIA collaboration (GB300 NVL72 prefill + CS-3 decode under Dynamo; Cerebras Cloud this year, Vera Rubin + CS-4/5 in 2027) — partnership with no dollar value. Gap 19.8%, 0.12x ADV premarket, record ratio 0.04, 71% overhead, -69% from high. Gate 3 fail; recheck at open (>=1x ADV = 12.4M -> 3-star TRADE small). Regime red"},
-  "BE": {"tier": "B", "grade": 2, "verdict": "NO TRADE", "why": "Day 2: Bloomberg-reported SpaceX TCEQ permit lists ~4.3 GW of Bloom fuel cells at Starbase (no Bloom PR, no contract terms); closed +18% yesterday, gaps 10.5% more on Musk 'power and cooling' comments. Chasing a day-2 sentiment gap; 0.05x ADV premarket, Gate 3 fail. Regime red"},
-  "INFQ": {"tier": "B", "grade": 2, "verdict": "NO TRADE", "why": "Research installation of Sqale neutral-atom QC at NVIDIA's NVAQC via NVQLink — collaboration, no purchase or revenue. Gap 15.4%, 0.14x ADV premarket, record ratio 0.01, 95% overhead, -63% 6m. Gate 3 fail. Regime red"},
-  "MSTR": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Routine weekly 8-K: ATM sold 254,144 shares ($22.8M), bought 1,195 BTC ($71.5M), STRC buyback $227.1M; $17.9B common ATM still open. Bitcoin beta + MSCI-removal relief, not a company catalyst; active ATM = Tier C"},
-  "BRAI": {"tier": "Unknown", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume $2M; not read"},
-  "FWDI": {"tier": "Unknown", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume $1M; not read"},
-  "CYPH": {"tier": "Unknown", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume $2M; not read"},
-  "ASST": {"tier": "Unknown", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume $9M; not read"},
-  "PURR": {"tier": "Unknown", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume $4M; not read"},
-  "BTDR": {"tier": "Unknown", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume $2M; not read"},
-  "SBET": {"tier": "Unknown", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume $1M; not read"}
+  "HUT":  {"tier": "A", "grade": 2, "verdict": "WATCH",    "why": "Confirmed Tier A ($7.2B 18-yr AI lease, 8-K 1.01 ABTC buyout) but Gate 3 fail at 0.06x ADV premarket and gap fading into the open; becomes 4-star TRADE only if first-15 volume projects >=1x ADV. Regime red - half size or skip."},
+  "CBRS": {"tier": "B", "grade": 2, "verdict": "NO TRADE", "why": "Multiyear NVIDIA collaboration with no dollar terms; 0.17x ADV premarket (under-reads a $23B cap), gap fading from +22%, 71% overhead; 3-star TRADE small only on >=1x ADV by 09:45. Regime red."},
+  "AEHR": {"tier": "B", "grade": 2, "verdict": "NO TRADE", "why": "First OpenLight FOX-XP order is a single system with no dollar value, installing Q2 CY2027; Gate 3 fail (0.06x ADV), 75% overhead. Regime red."},
+  "INFQ": {"tier": "B", "grade": 2, "verdict": "NO TRADE", "why": "Research installation at NVIDIA quantum centre, no revenue; Gate 3 fail (0.17x ADV), 95% overhead, gap fading. Regime red."},
+  "BRAI": {"tier": "B", "grade": 1, "verdict": "NO TRADE", "why": "Day-2 of a partnership PR (market-size claim, no contract); chart fail and Gate 4 fail ($2.5M projected dollar volume)."},
+  "CYPH": {"tier": "B", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail (projected dollar volume < $10M)."},
+  "ABTC": {"tier": "B", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail (projected dollar volume < $10M); counterparty to HUT buyout, not an EP catalyst."},
+  "MLTX": {"tier": "unknown", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail (projected dollar volume < $10M)."},
+  "SBET": {"tier": "unknown", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail (projected dollar volume < $10M)."}
 }
