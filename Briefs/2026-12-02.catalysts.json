@@ -43,6 +43,18 @@
    },
    {
     "src": "finviz",
+    "date": "Dec-02-26 08:47AM",
+    "title": "GitLab stock: Time for profit-taking after a 27% post-earnings rally?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-stock-time-profit-taking-134749045.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-02-26 07:57AM",
+    "title": "Premarket movers: Nvidia slides, GitLab jumps, MongoDB sinks",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-slides-gitlab-125701589.html"
+   },
+   {
+    "src": "finviz",
     "date": "Dec-02-26 06:25AM",
     "title": "GitLab Shares Jump 27.6% as Third-Quarter Results Beat Expectations and Full-Year Guidance Rises",
     "url": "https://finviz.com/news/428981/gitlab-shares-jump-276-as-third-quarter-results-beat-expectations-and-full-year-guidance-rises"
@@ -61,31 +73,31 @@
    },
    {
     "src": "finviz",
-    "date": "Dec-01-26 11:11PM",
+    "date": "Dec-02-26 11:11PM",
     "title": "Why Is GTLB Stock Soaring 30% Overnight?",
     "url": "https://finance.yahoo.com/markets/stocks/articles/why-gtlb-stock-soaring-30-041152506.html"
    },
    {
     "src": "finviz",
-    "date": "Dec-01-26 06:10PM",
+    "date": "Dec-02-26 06:10PM",
     "title": "GitLab's Bookings Surge Outpaces Its Margins As EPS Clears Consensus But Falls Short Of The Whisper",
     "url": "https://finviz.com/news/428912/gitlabs-bookings-surge-outpaces-its-margins-as-eps-clears-consensus-but-falls-short-of-the-whisper"
    },
    {
     "src": "finviz",
-    "date": "Dec-01-26 05:52PM",
+    "date": "Dec-02-26 05:52PM",
     "title": "GitLab Stock Rises 30% Because Its Earnings Report Had Something for Everyone",
     "url": "https://www.barrons.com/articles/gitlab-earnings-stock-price-9116f365?mod=bar_FV"
    },
    {
     "src": "finviz",
-    "date": "Dec-01-26 03:05PM",
+    "date": "Dec-02-26 03:05PM",
     "title": "GitLab Reports Third Quarter Fiscal Year 2027 Financial Results",
     "url": "https://finviz.com/news/428815/gitlab-reports-third-quarter-fiscal-year-2027-financial-results"
    },
    {
     "src": "finviz",
-    "date": "Dec-01-26 04:43AM",
+    "date": "Dec-02-26 04:43AM",
     "title": "Marvell headlines Tuesday's earnings slate",
     "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-rally-ai-caution-nvidia-ceo-jensen-huang-congress/card/marvell-headlines-tuesday-s-earnings-slate-JFXDVXUZnGw4lpTYypqt?mod=mw_FV"
    }
@@ -94,6 +106,52 @@
   "pre_tier_hits": [
    "rais(es|ed|ing) .{0,25}(guidance|outlook)",
    "beats?( analyst)? (estimates|expectations)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "SIGA": {
+  "ticker": "SIGA",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-02",
+    "form": "8-K",
+    "items": "1.01,7.01,9.01",
+    "title": "8-K 1.01,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1010086/000114036126046463/ef20086917_8k.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 2, 2026",
+    "title": "SIGA Technologies, Inc. Secures Contract Valued at Up to $47 Million from Public Health Agency of Canada to Purchase TPOXX\u00ae",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/siga-technologies-inc-secures-contract-valued-47-million-public-health-agency-canada"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-02-26 07:30AM",
+    "title": "SIGA Secures Contract Valued at Up to $47 Million from Public Health Agency of Canada to Purchase TPOXX",
+    "url": "https://finviz.com/news/429047/siga-secures-contract-valued-at-up-to-47-million-from-public-health-agency-of-canada-to-purchase-tpoxx"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 12:30:00 GMT",
+    "title": "Canada has firmly committed about $27 million to buy a smallpox treatment; further purchases depend on options. - Stock Titan",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcDR4bEw2Yi1kUk5Kd05pbWExbXVQcTJldER2YlE4SzB2OS1nTHRJa3VpcVliQTQ0VmdYZjlKNkd2OU5fa2w0WllReVdGT0paUXhMMmN4LXNrNll5Z3FVa3RrSlZ3d01maHB4dlVXLWxQRzUzeVpGb2J4Z2dRRE9zR3RVWlZGTDhHQTY5Nlh2bUE2S3dIRmJMQ0JoMDZwbDFGUVJneGRjTTZyU25pSmZhbHIwdkp6TU5CNnc5VjNVbw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 12:41:45 GMT",
+    "title": "SIGA: SIGA Technologies Inc. filed SEC Form 8-K: Entry into a... - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQazZXdHc4ZnA5Q3Vubi1jbGtKN3BfMkw3c1J3YldSc29zdklYbEQwVHNhSktRMnpOdW9iZjNLZXJpV2ZvaHJwMnVNMG4zSEdYVk15TUVvcTNIdEdOLWhsUWFKOExVVlVDd2pXM2hCWWk2MHJkUk14SjhadDZyeUtFUDlIR2JuaGx5VjdCU2p5NkcySGNTWVRr?oc=5"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "contract .*\\$[\\d.]+ ?(million|billion)"
   ],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
@@ -125,6 +183,12 @@
    },
    {
     "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 13:02:06 GMT",
+    "title": "Why Is Brand Engagement Stock Trading Higher On Wednesday? - Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNGxrMmEyTFR3emNyTXIyZTRsXzFBcWdjLWRoWjNXZ2xVVkJLck5zM1Q4TWNUZzhjY1BHQ0JuYTVGbE05Ujc5dnpPeTcyVFBoN2R5bkc5cHRreUVRamJ1RlRYSWJpLXhFbHNyN1dNUUdFVFRJSG5lNzVvcDZqeWJhYWFIQ1Y5NVlWSnowb0ZwbngwSGNyTzRjQ1lpM3dRQ3NuMi1ZRVlpTkhyV1I5VUJ1alBvZkpzYVVDNnc?oc=5"
+   },
+   {
+    "src": "GoogleNews",
     "date": "Tue, 01 Dec 2026 14:25:00 GMT",
     "title": "A 20% stake in Accelevate came with no added cash as Mexico pilots advance. - Stock Titan",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS0RGTDJYa24zcVRvTm1hcE1uZ2pVOXNJUkN1Nm9fUEM1RkEwZ0t2SHg5cU96WVEtWUtOWDhVVkNYU1JUSEF2Ty1SQV9nSkozRkVwYmJfTFV6STVaZHdwY0RFelBlZS1UNlBzLW82WUdBQ0ZjRGZqZ0lvUGhhX2dMX0J2eHgxX19uN3JKeW5vRXY4VGh5dUNYNDVuWUx1Y3VRMXozTS02UktIbS13SmpERFNZcjhPRUU1X1pzMnp2NEg?oc=5"
@@ -140,18 +204,66 @@
     "date": "Tue, 01 Dec 2026 14:26:44 GMT",
     "title": "BNAI: Brand Engagement Network Inc. filed SEC Form 8-K: Entry into... - Quantisnow",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYnM0b2xOOVVpaGpzQnBLTE45T3VSQ3c3bS1nNC1mbTBjSXhSendOeHQ3MDhRb2RzR25TUGlsNURxREtoaktFNHVnc1BzeWlPR2pQXzFub2dvNWxGT2xpZW4yV0pCNHVQUHpWNU5QMjFJTWpiZU03VnNkSUs0YUNSNGNxQlpJdDA5WUc3UERzNkhldnVEaTQzT2VJd1BvY2hjMzZv?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Tue, 01 Dec 2026 18:00:27 GMT",
-    "title": "Unusual Volume Stocks in the December 1, 2026 Session - ChartMill",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY2tTeklkMHNySHJDT0dpbVJ4eWc2cjZEQVdqQjd3WlZpNi1wUm0yNnVuSXVBZHZnR0VfT3d0cXhmanBlV1VvLTBMa2pPV3VPYWpsRVdabThKVzBQbDlsa0x3TDdwMTBiUlFReVY2T3RqWnZMZzJuTFVFZHRhRHNHa1loUUdWR3hYbEdkeHNkZWI2bVVpSTdjZkhuNm13bEx1QW9FV3lHNA?oc=5"
    }
   ],
   "pre_tier": "B?",
   "pre_tier_hits": [
    "stake",
    "8-K item 1.01 (material agreement)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "NWL": {
+  "ticker": "NWL",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 22:30:00 GMT",
+    "title": "Newell Brands Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSF9KOHhTdFc3LXJqcW5aTG83Vk5jNk5ucWxnMGo2c0ZuU1dHanROZEFVb19DMWF4Tjh3MzEyaWRKZlpNS19CeXpEdTdJNEdWOTlzcnBzcTNORDNpbjRZMHRsN3R6R1JJNkp0MUdwYkN1d3lRLW9udjdzWFBhd09SQjJjMy1POGp6NHBxZlhNVUpwX2Utb2ZNSnhuNHJWOC1xa2F4RWZ0RjN6Y2pCek1VY3R5LVdVZndLT3laQWEtcWI1YkdyaHZPai1nTzlEalhRVENEZGxrUjdfaThZQUx1b0x2bjRWNDQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 13:35:03 GMT",
+    "title": "Newell Brands stands out among competitors\u2014RBC Capital - Seeking Alpha",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa1pQLTJybUw3dFpDWTYtZ2x5RDRMR0RnVFVGYmNPVndCUWdsWkhuNnF6RHQxaEYxa0FRcWZXVzlkQ3dGWFFTRW1sN1lpZjMzQ19NT0pKelppS2FaUWhTZ1hmV3BNQnFoN05qaEN4cC1tdk9Cd2NEMTBhcVRUSWtBendkc1NFb3VLdjRQc0hvNi16UEZWX1JMZV84bHptTUFsUjZuV3FpYnRSWmt5czQ5b2VDa1F5dkxNdnQxaDFPV1lHWnRvYmxzZHB4ZWZhcTNnMks5WlJJN0d0OHVrTWc?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 13:08:48 GMT",
+    "title": "Newell Brands (NASDAQ:NWL) Stock Rating Upgraded by Royal Bank Of Canada - MarketBeat",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb3c5aGFiVkNadmp1Q29nTnFxLVpLdGNwbC1FRnNBczRLdHk0YWg3ak1IWFZKRjBjaVFrenZSVVNFZFVqaFp6cXQ0RU9wYWRqUS1lcGY1cHpkVGFLR0Z0N0g0cHJGWnd1LThpWWRuWmphXy1EUldIQkdCaWd1cDNmWDEtd1RBemhmeTgydkEyVERucmhkdkZLX3otRzRVRHdINW5zZElnRVA3THpLbjBGNWFpejBtTDFtR3ZoVUVfN0dZTUVwa21zcjFYdE8?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 12:32:20 GMT",
+    "title": "Newell Brands upgraded by RBC Capital Mkts with a new price target - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjFqU1pOaHNRb1JFMjIyOTVpNlVldS1fUWViaGx1endnWG1jUjVBMFZPekhIVTYtNE1aQ3RQNG5jMUVCa051UFIyc0pHeUs4aDVJTFlHMXhnYTVlYkNkaWkyYy1tTEFzTnJ2TXMyVDBPdkhhUElDRVZNTlBKZHc1U2tfTHJJQXg2Q1lHUEZ2MW1zQjZob2dxOVRmajI?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 12:29:17 GMT",
+    "title": "NWL Jun 2027 8.000 call (NWL270617C00008000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lVmlXcHh0TFlhUVd6dE5NMkFsOTZRbnBSZ3N0cWUzWlZvbXpHMU85dHVuT2wtR2Ytc08zMEdVVHdUUDBrM3QzSi1pd1A4enJveldQUDFJN054ZW1ObWhQUnFvTDA?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 06:24:27 GMT",
+    "title": "NWL Jun 2027 6.000 call (NWL270617C00006000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZdmpXN2pid2IyZ2FPQVNDY2c1T1lrdWwwRk90Qm1wdF84QnVVTDJWbHdCZVZqRmI1eTdFbnE2OVJ6WjgwMmxxT2V6N2ZnbHp6SzdVcUNjOEdBTWk5NXc0M2VnYjc2amNuZ1dXYg?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 11:44:24 GMT",
+    "title": "NWL Jun 2027 7.000 put (NWL270617P00007000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrX015ZkJSVXFsWllGMDFaRmhpTWc0OHhzeU9SYTRwLUU3SkdadE8tb3B3SGRvdUlCa2ltUHk4V0ZEYXltSy1KZlVHNEhlVUx2ZnFUUWF0ZFlCZ05ual9TY1VqMThvT09JN0w5aQ?oc=5"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "upgrade"
   ],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
