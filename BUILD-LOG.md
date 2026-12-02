@@ -361,6 +361,16 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     2nd session but SMA10 still < SMA20, VIX 21.96, up4 398 / down4 174 of 3,845, up4_ratio_10d 0.466, 46.9% above SMA20,
     45.6% above SMA50, highs 146 / lows 36, 14 hits) · committed `auto: v2.1 nightly data 2026-11-30` (109 files).
     Disable/email not re-attempted (per 11-15).
+  - 2026-12-01 21:01 ET run 33 · housekeeping only (prompt still unchanged — `list_triggers` `updated_at` 2026-10-30, task
+    `enabled: true`, next fire 12-02 21:00; Gmail listed on the task but no send tool found by ToolSearch, `add_repo` absent;
+    repo arrived as detached HEAD at origin/main's tip with local `main` behind, `checkout main && pull --rebase origin main`
+    clean) · `intraday.py --update` 58 events touched — 15 new live events archived for 2026-12-01 (1/6 sessions each, = the
+    day's 15 hits; e.g. FWDI, HUT, INFQ, MLTX, MSTR, PURR, SBET) and the 11-20→11-30 cohorts refetched (live 446/446, 204
+    complete, 431×1m/15×5m; pre14 444/446; hist 2350/2476 unchanged; archive 29.4 MB / 5,582 files) · `market.csv` last date
+    2026-12-01 (420 rows; gate0 red, 33rd red session, QQQ 670.01 / SMA10 647.22 / SMA20 661.34 — QQQ above both MAs for a
+    3rd session but SMA10 still < SMA20, VIX 19.26, up4 530 / down4 148 of 3,847, up4_ratio_10d 0.536, 51.7% above SMA20,
+    46.0% above SMA50, highs 117 / lows 42, 15 hits) · committed `auto: v2.1 nightly data 2026-12-01` (75 files).
+    Disable/email not re-attempted (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`
   commit after step 2 (10-31 01:08 UTC) and this log had no entry after run 1; `market.csv` ended 10-30 and
