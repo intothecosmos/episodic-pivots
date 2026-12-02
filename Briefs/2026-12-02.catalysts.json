@@ -1,0 +1,159 @@
+{
+ "GTLB": {
+  "ticker": "GTLB",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-02",
+    "form": "10-Q",
+    "items": "",
+    "title": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076558/gtlb-20261031.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-01",
+    "form": "8-K",
+    "items": "2.02,5.02,7.01,9.01",
+    "title": "8-K 2.02,5.02,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gtlb-20261127.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "GitLab Stock Has Been on Fire. The Company Just Threw Gas on the Flames.",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/gitlab-stock-has-been-fire-company-just-threw-gas-flames"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "GitLab Inc. Reports Q3 Fiscal 2027 Results and Appoints Erin Brewer to Board",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/gitlab-inc-reports-q3-fiscal-2027-results-and-appoints-erin-brewer-board"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "GitLab Inc. (GTLB) Q3 Earnings and Revenues Beat Estimates",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/gitlab-inc-gtlb-q3-earnings-and-revenues-beat-estimates"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-02-26 06:25AM",
+    "title": "GitLab Shares Jump 27.6% as Third-Quarter Results Beat Expectations and Full-Year Guidance Rises",
+    "url": "https://finviz.com/news/428981/gitlab-shares-jump-276-as-third-quarter-results-beat-expectations-and-full-year-guidance-rises"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-02-26 06:14AM",
+    "title": "GitLab surges 28% on earnings beat and raised outlook",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/gitlab-surges-25-earnings-beat-221221777.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-02-26 05:06AM",
+    "title": "GitLab surges after earnings, and other early market movers",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results/card/gitlab-surges-after-earnings-and-other-early-market-movers-iIiiBXGN4DRO4oT5lZay?mod=mw_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 11:11PM",
+    "title": "Why Is GTLB Stock Soaring 30% Overnight?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-gtlb-stock-soaring-30-041152506.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 06:10PM",
+    "title": "GitLab's Bookings Surge Outpaces Its Margins As EPS Clears Consensus But Falls Short Of The Whisper",
+    "url": "https://finviz.com/news/428912/gitlabs-bookings-surge-outpaces-its-margins-as-eps-clears-consensus-but-falls-short-of-the-whisper"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 05:52PM",
+    "title": "GitLab Stock Rises 30% Because Its Earnings Report Had Something for Everyone",
+    "url": "https://www.barrons.com/articles/gitlab-earnings-stock-price-9116f365?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 03:05PM",
+    "title": "GitLab Reports Third Quarter Fiscal Year 2027 Financial Results",
+    "url": "https://finviz.com/news/428815/gitlab-reports-third-quarter-fiscal-year-2027-financial-results"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 04:43AM",
+    "title": "Marvell headlines Tuesday's earnings slate",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-rally-ai-caution-nvidia-ceo-jensen-huang-congress/card/marvell-headlines-tuesday-s-earnings-slate-JFXDVXUZnGw4lpTYypqt?mod=mw_FV"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "rais(es|ed|ing) .{0,25}(guidance|outlook)",
+   "beats?( analyst)? (estimates|expectations)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "BNAI": {
+  "ticker": "BNAI",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-01",
+    "form": "8-K",
+    "items": "1.01,9.01",
+    "title": "8-K 1.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226054790/form8-k.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 09:25AM",
+    "title": "Brand Engagement Network Increases Ownership in Accelevate Solutions to 20%",
+    "url": "https://finviz.com/news/428638/brand-engagement-network-increases-ownership-in-accelevate-solutions-to-20"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 06:40AM",
+    "title": "Brand Engagement Network's Cataneo MYDAS Platform Now Available on Oracle Cloud Marketplace",
+    "url": "https://finviz.com/news/427726/brand-engagement-networks-cataneo-mydas-platform-now-available-on-oracle-cloud-marketplace"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 14:25:00 GMT",
+    "title": "A 20% stake in Accelevate came with no added cash as Mexico pilots advance. - Stock Titan",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS0RGTDJYa24zcVRvTm1hcE1uZ2pVOXNJUkN1Nm9fUEM1RkEwZ0t2SHg5cU96WVEtWUtOWDhVVkNYU1JUSEF2Ty1SQV9nSkozRkVwYmJfTFV6STVaZHdwY0RFelBlZS1UNlBzLW82WUdBQ0ZjRGZqZ0lvUGhhX2dMX0J2eHgxX19uN3JKeW5vRXY4VGh5dUNYNDVuWUx1Y3VRMXozTS02UktIbS13SmpERFNZcjhPRUU1X1pzMnp2NEg?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 19:11:45 GMT",
+    "title": "Brand Engagement Network Increases Ownership in Accelevate Solutions to 20% - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbk1XajRWUlZXTmJLTmxLdDMtWXlTUXNTeVdpd2NSMnBacV9HSnRHM0I1amg0MjlGSFZ4VnVfOXRZY2pUS2VuUmhJMHQ5NHVmMDFFbk1aWE54WFY4WVhSYjNqdkF5cHU4ZDJBVFB2Ynp4ZUs5Mkw0eVlaaDdzMElRMnF4clYtUUNMNVQzaVZMLXhPRnk5ZGN2ekdyWVFpekt3T2FoYUlrSGI3bUFBaXhLb3pVWmhldlAx?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 14:26:44 GMT",
+    "title": "BNAI: Brand Engagement Network Inc. filed SEC Form 8-K: Entry into... - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYnM0b2xOOVVpaGpzQnBLTE45T3VSQ3c3bS1nNC1mbTBjSXhSendOeHQ3MDhRb2RzR25TUGlsNURxREtoaktFNHVnc1BzeWlPR2pQXzFub2dvNWxGT2xpZW4yV0pCNHVQUHpWNU5QMjFJTWpiZU03VnNkSUs0YUNSNGNxQlpJdDA5WUc3UERzNkhldnVEaTQzT2VJd1BvY2hjMzZv?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 18:00:27 GMT",
+    "title": "Unusual Volume Stocks in the December 1, 2026 Session - ChartMill",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY2tTeklkMHNySHJDT0dpbVJ4eWc2cjZEQVdqQjd3WlZpNi1wUm0yNnVuSXVBZHZnR0VfT3d0cXhmanBlV1VvLTBMa2pPV3VPYWpsRVdabThKVzBQbDlsa0x3TDdwMTBiUlFReVY2T3RqWnZMZzJuTFVFZHRhRHNHa1loUUdWR3hYbEdkeHNkZWI2bVVpSTdjZkhuNm13bEx1QW9FV3lHNA?oc=5"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "stake",
+   "8-K item 1.01 (material agreement)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ }
+}

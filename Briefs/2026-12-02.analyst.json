@@ -1,0 +1,4 @@
+{
+  "GTLB": {"tier": "A", "grade": 2, "verdict": "WATCH",    "why": "Confirmed Tier A (Q3 FY27 rev $293.6M +20% y/y, 4.1% above guide; Net ARR +56%; FY27 guide raised to $1,156-1,158M) but Gate 3 fail at 0.07x ADV premarket on a $7.9B cap; 6-month run +54%, margins down 18%->15%. Becomes 4-star TRADE only if volume by 09:45 projects >=1x ADV. Regime red - half size or skip."},
+  "BNAI": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "8-K 1.01 stake increase in private Accelevate to 20% for no added cash (~$1.3M total invested) - immaterial, day-2 move on a 5.2M float with 27.8% ADR; Gate 3 fail (0.11x ADV). Regime red."}
+}

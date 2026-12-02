@@ -1,0 +1,22 @@
+{
+ "BNAI": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.11x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-02 07:47",
+  "label": "v1"
+ },
+ "GTLB": {
+  "tier": "A",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.07x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-02 07:47",
+  "label": "v1"
+ }
+}
