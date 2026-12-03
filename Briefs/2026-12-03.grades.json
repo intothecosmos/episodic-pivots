@@ -1,0 +1,150 @@
+{
+ "LAES": {
+  "tier": "unknown",
+  "grade": 3,
+  "verdict": "TRADE small / WATCH",
+  "why": [
+   "catalyst unknown \u2014 capped 3\u2605, recheck",
+   "regime red \u2014 half size or skip"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "ARQQ": {
+  "tier": "unknown",
+  "grade": 3,
+  "verdict": "TRADE small / WATCH",
+  "why": [
+   "catalyst unknown \u2014 capped 3\u2605, recheck",
+   "regime red \u2014 half size or skip"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "IONQ": {
+  "tier": "unknown",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.15x ADV (premarket)",
+   "catalyst unknown \u2014 capped 3\u2605, recheck"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "QBTS": {
+  "tier": "unknown",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.14x ADV (premarket)",
+   "catalyst unknown \u2014 capped 3\u2605, recheck"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "RGTI": {
+  "tier": "unknown",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.14x ADV (premarket)",
+   "catalyst unknown \u2014 capped 3\u2605, recheck"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "QNT": {
+  "tier": "unknown",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.11x ADV (premarket)",
+   "catalyst unknown \u2014 capped 3\u2605, recheck"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "RMBS": {
+  "tier": "unknown",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.06x ADV (premarket)",
+   "catalyst unknown \u2014 capped 3\u2605, recheck"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "NET": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.05x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "PANW": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.04x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "NTSK": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "chart fail: neglect 29.0 (extended/collapsed pre-gap)",
+   "volume: 0.03x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "CRWD": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.03x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "LSCC": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.02x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "QNC": {
+  "tier": "unknown",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": [
+   "Gate 4 fail (dollar-vol<10M(proj))"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ },
+ "SLSN": {
+  "tier": "unknown",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": [
+   "Gate 4 fail (dollar-vol<10M(proj))"
+  ],
+  "snapshot_et": "2026-12-03 07:46",
+  "label": "v1"
+ }
+}
