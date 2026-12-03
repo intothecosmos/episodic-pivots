@@ -13,9 +13,14 @@ from __future__ import annotations
 import json
 import sys
 
-from tradingview_screener import Query, col
+try:
+    from tradingview_screener import Query, col
+except ImportError:  # package withdrawn from PyPI 2026-12-02 → scanner_frame() posts to the scanner directly
+    Query = col = None
 
-from common import now_et
+import requests
+
+from common import CHROME_UA, now_et
 from data_sources import history
 
 GAP_MIN = 8.0          # % — rubric v2 screen
@@ -42,27 +47,62 @@ COLUMNS = [
 ]
 
 
+SCANNER_URL = "https://scanner.tradingview.com/america/scan"
+_OPS = {">=": "egreater", "<=": "eless", ">": "greater", "<": "less", "==": "equal", "in": "in_range"}
+
+
 def _base_conds():
-    return [col("market_cap_basic") >= CAP_MIN,
-            col("close") >= PRICE_MIN,
-            col("exchange").isin(EXCHANGES),
-            col("type") == "stock",
-            col("subtype").isin(["common", "foreign-issuer"])]
+    """The screener universe as plain (field, op, value) triples — package-independent."""
+    return [("market_cap_basic", ">=", CAP_MIN),
+            ("close", ">=", PRICE_MIN),
+            ("exchange", "in", EXCHANGES),
+            ("type", "==", "stock"),
+            ("subtype", "in", ["common", "foreign-issuer"])]
+
+
+def _pkg_cond(c):
+    f, op, v = c
+    return {">=": lambda: col(f) >= v, "<=": lambda: col(f) <= v, ">": lambda: col(f) > v,
+            "<": lambda: col(f) < v, "==": lambda: col(f) == v, "in": lambda: col(f).isin(v)}[op]()
+
+
+def scanner_frame(select: list[str], conds: list[tuple], order: str | None = None, ascending: bool = False,
+                  limit: int = 8000):
+    """Run one scanner query → DataFrame with a leading `ticker` column (EXCHANGE:SYM) then `select`.
+    Uses `tradingview_screener` when installed; otherwise posts the identical JSON to the scanner
+    (same endpoint, keyless, same 15-min-delayed snapshot). Returns None on failure."""
+    import pandas as pd
+    if Query is not None:
+        # NB: Query.where() REPLACES the filter list on each call — pass all conditions at once.
+        q = Query().select(*select).where(*[_pkg_cond(c) for c in conds]).set_markets("america").limit(limit)
+        if order:
+            q = q.order_by(order, ascending=ascending)
+        n, df = q.get_scanner_data()
+        return df
+    body = {"columns": select, "markets": ["america"], "range": [0, limit], "options": {"lang": "en"},
+            "filter": [{"left": f, "operation": _OPS[op], "right": v} for f, op, v in conds]}
+    if order:
+        body["sort"] = {"sortBy": order, "sortOrder": "asc" if ascending else "desc"}
+    try:
+        r = requests.post(SCANNER_URL, json=body, timeout=30, headers={"User-Agent": CHROME_UA, "Accept": "application/json"})
+    except requests.RequestException:
+        return None
+    if r.status_code != 200:
+        return None
+    rows = [[d["s"]] + d["d"] for d in r.json().get("data", [])]
+    return pd.DataFrame(rows, columns=["ticker"] + select)
 
 
 def scan(mode: str = "premarket", limit: int = 60) -> list[dict]:
-    # NB: Query.where() REPLACES the filter list on each call — pass all conditions at once.
     if mode == "premarket":
-        conds = _base_conds() + [col("premarket_change") >= GAP_MIN,
-                                 col("premarket_volume") >= 50_000]
+        conds = _base_conds() + [("premarket_change", ">=", GAP_MIN), ("premarket_volume", ">=", 50_000)]
         order = "premarket_change"
     else:
-        conds = _base_conds() + [col("change") >= GAP_MIN,
-                                 col("relative_volume_10d_calc") >= RVOL_MIN]
+        conds = _base_conds() + [("change", ">=", GAP_MIN), ("relative_volume_10d_calc", ">=", RVOL_MIN)]
         order = "change"
-    q = (Query().select(*COLUMNS).where(*conds).order_by(order, ascending=False)
-         .set_markets("america"))
-    n, df = q.limit(limit).get_scanner_data()
+    df = scanner_frame(COLUMNS, conds, order=order, ascending=False, limit=limit)
+    if df is None:
+        return []
     rows = []
     for _, r in df.iterrows():
         d = {k: (None if (v is None or (isinstance(v, float) and v != v)) else v)

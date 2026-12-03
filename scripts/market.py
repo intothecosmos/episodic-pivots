@@ -132,22 +132,28 @@ def vix_closes() -> dict[str, float]:
     return out
 
 
+BREADTH_SELECT = ["name", "change", "close", "SMA20", "SMA50", "price_52_week_high", "price_52_week_low",
+                  "high", "low"]
+
+
+def _breadth_frame():
+    """The scanner rows for scan.py's base universe (scan.scanner_frame: package or direct POST)."""
+    from scan import _base_conds, scanner_frame
+    return scanner_frame(BREADTH_SELECT, _base_conds(), limit=8000)
+
+
 def breadth_snapshot() -> dict | None:
     """One scanner query over scan.py's base universe → breadth counts for today. None on failure."""
     try:
-        from tradingview_screener import Query
-        from scan import _base_conds
-        q = (Query().select("name", "change", "close", "SMA20", "SMA50", "price_52_week_high", "price_52_week_low",
-                            "high", "low").where(*_base_conds()).set_markets("america").limit(8000))
-        n, df = q.get_scanner_data()
+        df = _breadth_frame()
         if df is None or len(df) == 0:
             return None
         ch, close = df["change"], df["close"]
         pa20 = (close > df["SMA20"]) & df["SMA20"].notna()
         pa50 = (close > df["SMA50"]) & df["SMA50"].notna()
         return {"up4_count": int((ch >= 4).sum()), "down4_count": int((ch <= -4).sum()),
-                "pct_above_sma20": round(100.0 * pa20.sum() / df["SMA20"].notna().sum(), 1),
-                "pct_above_sma50": round(100.0 * pa50.sum() / df["SMA50"].notna().sum(), 1),
+                "pct_above_sma20": round(float(100.0 * pa20.sum() / df["SMA20"].notna().sum()), 1),
+                "pct_above_sma50": round(float(100.0 * pa50.sum() / df["SMA50"].notna().sum()), 1),
                 "new_52w_highs": int((df["high"] >= df["price_52_week_high"]).sum()),
                 "new_52w_lows": int((df["low"] <= df["price_52_week_low"]).sum()),
                 "breadth_universe": int(len(df)), "breadth_basis": "eod_scanner"}
