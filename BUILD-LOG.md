@@ -233,6 +233,21 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
   review (W46, emailed 11-15 10:10) carried the BLOCKED notice instead.
 - `add_repo` is absent from the nightly session's tools (10-30, 11-12, 11-15); the repo arrives already
   cloned and in scope, so SETUP step 1 should skip it.
+- (2026-12-02) **`tradingview-screener` is gone from PyPI** (`/simple/tradingview-screener/` → 404, project
+  absent from the simple index; the 09:13 ET brief v2 still ran, so it vanished during 12-02). Consequences:
+  the one-line `pip install … tradingview-screener yfinance …` in EVERY task prompt now aborts the whole
+  install (yfinance etc. end up missing too — install them separately), and `import tradingview_screener`
+  raised in scan.py (which market.py imports for `gate0_rule`). Fix shipped tonight (`auto: v2.1 housekeeping`
+  commit): `scan.scanner_frame(select, conds, order, limit)` runs one scanner query with the package when it is
+  installed and otherwise POSTs the identical JSON to `scanner.tradingview.com/america/scan` (keyless, same
+  snapshot); `_base_conds()` is now plain `(field, op, value)` triples; `market.breadth_snapshot()` uses it.
+  Verified without the package: universe 3,852 (3,845–3,847 on 11-30/12-01 via the package); the premarket
+  query at 21:05 returned GTLB/NWL/SIGA (3 of the day's 4 morning hits; BNAI's premarket print had rolled off,
+  ASAN/UMAC are post-close movers) with `symbol`/`ticker`/`pm_vol_x_adv`/`screen_note` filled as before.
+  Installing from GitHub (`pip install git+…`) is denied by the permission classifier in scheduled runs.
+  Not converted: `historical.py` (one-off) and `watchlist.py` (Mac-linked, best-effort) still import the
+  package at call time. **Watch the 12-03 07:45/09:10 runs**: their prompts' pip line will fail; the scripts
+  now work without the package, provided the session installs yfinance/requests/pyyaml/pandas separately.
 
 ## Run log (newest first)
 - 2026-11-15 21:01–21:20 ET, nightly run 17 (safety stop → still BLOCKED at step 3; task could not be
@@ -370,6 +385,19 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     2026-12-01 (420 rows; gate0 red, 33rd red session, QQQ 670.01 / SMA10 647.22 / SMA20 661.34 — QQQ above both MAs for a
     3rd session but SMA10 still < SMA20, VIX 19.26, up4 530 / down4 148 of 3,847, up4_ratio_10d 0.536, 51.7% above SMA20,
     46.0% above SMA50, highs 117 / lows 42, 15 hits) · committed `auto: v2.1 nightly data 2026-12-01` (75 files).
+    Disable/email not re-attempted (per 11-15).
+  - 2026-12-02 21:01 ET run 34 · housekeeping only (prompt still unchanged — `list_triggers` `updated_at` 2026-10-30, task
+    `enabled: true`, next fire 12-03 21:00; Gmail listed on the task but no tools, `add_repo` absent; repo arrived as detached
+    HEAD at origin/main's tip, `checkout main && pull --rebase origin main` clean) · **`pip install tradingview-screener`
+    failed — package withdrawn from PyPI (see Findings)**; yfinance/requests/pyyaml/pandas installed separately ·
+    `intraday.py --update` 57 events touched — 4 new live events archived for 2026-12-02 (BNAI, GTLB, NWL, SIGA = the day's
+    4 hits, 1/6 sessions each) and the 11-20→12-01 cohorts refetched (live 450/450, 204 complete, 435×1m/15×5m; pre14
+    448/450; hist 2350/2476 unchanged; archive 29.7 MB / 5,590 files) · `market.py --today` first failed on the scan.py
+    import, then after the fix wrote `market.csv` 2026-12-02 (421 rows; gate0 red, 34th red session, QQQ 666.26 / SMA10
+    648.15 / SMA20 660.39 — QQQ above both MAs for a 4th session, SMA10 still < SMA20; VIX 18.38; breadth via direct POST:
+    up4 386 / down4 167 of 3,852, up4_ratio_10d 0.573, 55.6% above SMA20, 47.9% above SMA50, highs 145 / lows 44; 4 hits);
+    `market.py --verify` ALL MATCH 09-29→12-02 · committed `auto: v2.1 nightly data 2026-12-02` (63 files) and
+    `auto: v2.1 housekeeping — tradingview-screener gone from PyPI …` (scan.py, market.py; README install line) ·
     Disable/email not re-attempted (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`

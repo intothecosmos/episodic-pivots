@@ -7,7 +7,7 @@ nightly forward-return tracking → (weekly) evidence report. Brief: `CLAUDE.md`
 ## Run by hand
 
 ```bash
-pip install --break-system-packages tradingview-screener yfinance requests pyyaml
+pip install --break-system-packages yfinance requests pyyaml pandas   # tradingview-screener is optional since 2026-12-02 (withdrawn from PyPI; scan.py posts to the scanner directly without it)
 cd scripts
 python run_morning.py                    # premarket scan → Briefs/YYYY-MM-DD.md (label v1)
 python run_morning.py --label v2         # 09:10 refresh
