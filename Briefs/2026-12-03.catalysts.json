@@ -5,6 +5,12 @@
   "headlines": [
    {
     "src": "finviz",
+    "date": "Dec-03-26 09:03AM",
+    "title": "Quantum stocks surge as encryption risk fears grip crypto market",
+    "url": "https://finance.yahoo.com/markets/stocks/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html"
+   },
+   {
+    "src": "finviz",
     "date": "Dec-01-26 09:00AM",
     "title": "Arqit Announces Partner Programme with leading Cyber Security Consultancies to Accelerate Post-Quantum Cryptography Readiness",
     "url": "https://finviz.com/news/428590/arqit-announces-partner-programme-with-leading-cyber-security-consultancies-to-accelerate-post-quantum-cryptography-readiness"
@@ -17,25 +23,58 @@
    },
    {
     "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 21:00:00 GMT",
+    "title": "Arqit Quantum(ARQQ) Stock Price Today | Quotes & News - Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQekI0OW5RcTlPcWVFMG95THFjS1FLdEIxQThFVjBOR2NILVNXMnJHWDlUUEZURXMxYTNVZFNEWHlGdDNpZFJseF9aOUlkMmxqbVNqR3dJXzNCTVVZOVFzdnhkM1gwcVIwMWFrVHVmZjBVUlh0UmJCVU15ek5ieEgtb3U2Yl9FbE9lZ2lOYlUtazhvQTlMY3ZRaWZnMEFkdmpWekJyamJIb2xkcGhjWHlnVTFMQUI1QTZ1Zm95UnoyTnR3Q2hTTjQ2bjZrU3RmNmI5d2UzRDJHWmQxWkk2ZEdGZ25kQ1AxSl9nRFp3MXVOVGg0Nnp0T0xOWHkxWWdjb0JKLWt4OHlmRjllT3Yzblhla185MlRiaXhtYjZ6MnJsUGRxSjVvSmxLMlBmc21BUWFoZUlMc2NpMHhJZ0dkSHc?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 19:09:55 GMT",
+    "title": "ARQQ Jun 2027 15.000 put (ARQQ270617P00015000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02MDlnWml6d1BvaGpRU3BTQU1waTNsblBqbl9uVmxVR3l4Q1d4cUlySV9nOUp3dENOSV9LVFhRUnBfTzdlLUpYRjNiWldmTWVMNGJQVVh0eGgwa2lTVjJWX2MxdDlzbEZ4SHk1OGl3?oc=5"
+   },
+   {
+    "src": "GoogleNews",
     "date": "Tue, 01 Dec 2026 14:00:00 GMT",
     "title": "A six-week assessment maps encryption risks as migration deadlines approach. - Stock Titan",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYkJUa3kyU19jcWFvOEF6LWpzZ1BFQ0xwMlltY3F3NW9FNUQ1dDNPdUVqUUctTElObThjVm8yS0FweVUyMy12X01XRkVsREZUSDA2enNyQ21GU3JOeTNQVzdJMEo5dnNRam9sazFwM01Dcl9kZ0k0SjI5TlNiRUhHQU5hV1hRQkp3YXp0TFJHR1ZRN04zLTY2SDFXZjZDMGd3dHdyRFpQc1NrQkZRX1Qxdk9oN0JhVjA?oc=5"
    },
    {
     "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 18:00:24 GMT",
+    "title": "Play recording: Small Cap Investing: Cyber Security Stock - $SILC, $ARQQ, $LAES, $BTQ - X",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BUlBYTjMzZlp0QXNXWGsxdWxzVnBrZ09XWGRvVU00TFVsZGZZWkE1cTJyX00ybmJZcDBXbV9TVlVDRndNZks2cmI5ZWZmdw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 05:32:01 GMT",
+    "title": "ARQQ Jun 2027 12.500 call (ARQQ270617C00012500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqb0tkS1lTUUEwYTNqUzhzZ0dKUkVlTmVhbG82VGNQXzhoTXN1VWNQb1NmSzh0X2lrQ3JYa20xZmtsYXZaeFN1dmdYWGdsdWtNUzJYZ2JyUE4tZV92UGVWSU80VnZwQQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
     "date": "Tue, 01 Dec 2026 14:51:44 GMT",
     "title": "Arqit Announces Partner Programme with leading Cyber Security... - Quantisnow",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXRRbTBReEwwWmUyQ1FuXzdjR1VycmxUS2xEUnd4TnZuSk9EaFV6dEhKUlpJalBZUndudmVDWkdvaVE4cDg3ZzVaTVREVFNsZXhVdkhrLUlMekJnR3U5Ukx1eGFBc2gxM3BOeVZtRnI2d3pzRlA5Q3VobFE1VDZ2UWc2YVBIUUNqdlNXVGpUM29fQ0s0T09ua0hLY0RUNXJ1eXliUE1XbW4wTXpNMExsdWkweWp1OVV5TzRKZ0JR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXVmM1ktb2RLaWh4R1hhNHlHcUk4YWZUQi11emg3YmFuZDkwM1hmOXhHRGctMUNjbEtUV0RaTVRSc0Rva3k1MUdzTGhuaUZfaEVJaHFQSGFUUFJFMVNxWHFCVF9BQUM5SUFvRlRENmFIdzlSWmhyNHZiblR4UGRaUXFXejFfckw1Zk5KTG1vY1RONjhXUFF5S0RqQzgwNWRGMmZnbEFmYmZWNnVsSHZRa2JuQ2RtdkI5?oc=5"
    }
   ],
   "pre_tier": "unknown",
   "pre_tier_hits": [],
-  "sec_status": "error",
+  "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
  "LAES": {
   "ticker": "LAES",
-  "filings": [],
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-02",
+    "form": "6-K",
+    "items": "",
+    "title": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026126069/ea0314270-6k_sealsq.htm"
+   }
+  ],
   "headlines": [
    {
     "src": "Nasdaq",
@@ -43,6 +82,18 @@
     "title": "SEALSQ Corp Announces First Amendment to Agreement and Plan of Merger",
     "publisher": "Fintel",
     "url": "https://www.nasdaq.com/articles/sealsq-corp-announces-first-amendment-agreement-and-plan-merger"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:30AM",
+    "title": "Eco Wave Power, SEALCOIN, SEALSQ and WISeQey Advance Toward End-to-End Autonomous Energy Transactions Following Quantum Days Demonstration",
+    "url": "https://www.newsfilecorp.com/release/327044/Eco-Wave-Power-SEALCOIN-SEALSQ-and-WISeQey-Advance-Toward-EndtoEnd-Autonomous-Energy-Transactions-Following-Quantum-Days-Demonstration"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 07:50AM",
+    "title": "SEALSQ to Provide QS7001 Post-Quantum Evaluation Kits to Partners as U.S. Industry Urges Faster Migration",
+    "url": "https://finviz.com/news/429631/sealsq-to-provide-qs7001-post-quantum-evaluation-kits-to-partners-as-us-industry-urges-faster-migration"
    },
    {
     "src": "finviz",
@@ -71,7 +122,7 @@
   ],
   "pre_tier": "unknown",
   "pre_tier_hits": [],
-  "sec_status": "error",
+  "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
  "QNC": {
@@ -83,6 +134,12 @@
     "date": "Dec-02-26 07:56PM",
     "title": "Quantum eMotion Highlights the Role of Validated Quantum Randomness as NSA Urges Immediate Post-Quantum Migration",
     "url": "https://finviz.com/news/429471/quantum-emotion-highlights-the-role-of-validated-quantum-randomness-as-nsa-urges-immediate-post-quantum-migration"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 08:12:58 GMT",
+    "title": "symbol__ Stock Quote Price and Forecast - CNN",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJLWpQNHhpMzVYYVZrbGhZV1RxUDVIVlYtekZ1NHBKclZvU0k1MlBSbkc5d3FiTEdoN2RnVXhJQmZoOVJNMUxhRzRxLXZ0TWc?oc=5"
    },
    {
     "src": "GoogleNews",
@@ -98,25 +155,143 @@
    },
    {
     "src": "GoogleNews",
-    "date": "Mon, 30 Nov 2026 15:20:00 GMT",
-    "title": "S&P/TSX Venture Composite Index Spotlight: Quantum eMotion Corp. [TSXV:QNC] \u2014 Small Cap Growth Stock in Focus as Investors Track the Next Catalyst - kalkine.ca",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOb1JtMjduNEc5dnNqMElSaHFhMG5vZm0yTFI0RWY3UTVCcXhadkt4dkl4R3ZtWmZaWVF2MHpaMEx5d3E1UkZEVEJDTDlJTVJNVzhoMnh2U09kTjBNZ2NmLUFfTVB3OGtUUzdZTzB6YW1QTTQ1SUU3a1NONjVNOG1nenRtV1pkS0Zhci01d1ZXQUVFek1lUFJINVZUeWpuU20tNmUyNGRGX1FCcTd2enM1UmtRTWlaRFRVYWxDWmphTmNqNzJ0WWZVMll3Umo1VVRUdGpZWk1wbUhCLXFpS19CY3R2dzhBWS10YzdwTmI2LTl4cG5nYng1ZXFkLTRJcUJmUEE?oc=5"
+    "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "title": "Quantum eMotion (NYSEAM:QNC) - Stock Analysis - Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PMVlEaFNTY2dubzgwNDhXLThaN2x4bHcwVTFaMk95ZmxDTXZzeGNscTZodGtFb0hjbk1kcTFsQ0pDaTNNcXNyOExOTmk0SVlJUURyN2E2UmFWdmJQbEI1bWs1NXBvOElsUHRGaE1ZdGE5OE5TbFZoVUpiWFJERzQ?oc=5"
    },
    {
     "src": "GoogleNews",
-    "date": "Wed, 02 Dec 2026 11:51:00 GMT",
-    "title": "Why Quantum eMotion (TSXV:QNC) extended its rally on the TSX Venture Exchange after closing its Plurilock takeover - kalkine.ca",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOM3N4UlB3eFV5TUVocF9DcVA3Z2lBMTB3TWJhYTRtNkt6Q0h1M2dyRkxFdXRiaG9mUjdFMFc0eWdfd2tET1V3U3hnTC1tV3hseExqcGszaW9neHZHZVF6VTNyZVFrNHJZRzdyWF9XUzh2SFpsR0tlYmxwYm9qNGx3U2R3LWZRSTFlU2hyR2wxZFhIU3FNT0x4Wk5OWm1GQkItcTBneTZMT3ZhVkxyZDBJck9KZXJJWDZNMFVIUnllTFVESUNIaHNOSUJ0dm9veW5sNXBJMXNsTlNDdUpxV0NF?oc=5"
+    "date": "Mon, 30 Nov 2026 23:00:24 GMT",
+    "title": "Quantum eMotion Corp. (QNC.V) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnVU1aeEo1YUd0QzZzWC1abmkzTFBaU3J2UXRvdGVsaTMxSHNfMG9oakZKbzFoSUx2MlUtNlE2MzZtTGVMRFlqbnJRR0w1THBVczFSWmhXbFpzRFBfX1ZhUFFBSQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 14:51:00 GMT",
+    "title": "S&P/TSX Venture Composite Small Cap Growth Stock Quantum eMotion (TSXV:QNC) Grabs Attention as closing its Plurilock acquisition and adding commercial scale and customers across Canada - kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOZWEzMm90RUpsZkpWYmxXU3QzdzBxOENHNFk1dzlkemdmOFpZcXg4Rm0tcWFnd1ZCcXRNeDJpRjRXWlZzSmRZeTlKY1Fad2RvTnpjYnhIbGhaVGJzcFc5bzRyOGJqZmVtNEFMMmxvdlZxOFRmQllDQTdKdVN5NnFQcE9sQnhHVWdmcXdEMWNjSkNwSHJOU0g1amxSbEUwQlJuRnFGZ1pad0t3bl9ad0E0QllXTGFhU0t3MzQtYXd6X1BkdEkxemdjOWVWZmJ1eGxtbTQwTHdLQWFUOW56MWs3VVdRNmRvNG5hdjY0ZW1LNFJCY0tmeWh5N2xrZ3IzN0NVRnlMRE53LXdLa3I0U1c2cEVjU0lvSTgxNk13VUxTTThRU2ZDY0pSUmRLakc3TU01c3doOUd2NHFsUXF6TEhVa0hMMF9qa3NRMXMw?oc=5"
    }
   ],
   "pre_tier": "unknown",
   "pre_tier_hits": [],
-  "sec_status": "error",
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "SILC": {
+  "ticker": "SILC",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "Silicom: 3 Key Takeaways for Long-Term Investors",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/silicom-3-key-takeaways-long-term-investors"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 12:05:31 GMT",
+    "title": "12 Information Technology Stocks Moving In Thursday's Pre-Market Session - Benzinga",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUzJkS1RiUnBSOVR3Y3kxVE1IQllaY0FrdG53QmxlamRSSnFLSlRaZlFDSXg4TmZOY3oyazIwSnZ6SFNRWWcyUG10RDBkb2JrTFlyREp3STJ3eEpqd0ZDVU5ySlVSQlFOOG1tUGduTy1YaGpzMEJtOHpNQ2lmSTAyNWZ6VnJTdTk0Wk1ZU2lRSXl6TExVdVZ0dHBmdGhZOUprWGFXYkhvdGZfX0RyamxBb1lRVW9NSmNFX0xCc1dMRldPelgzSXNvTEZR?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 10:57:37 GMT",
+    "title": "Silicom Ltd (S1L.HA) interactive stock chart - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtbkI1U2xqWlBWb19NUEhqT2cxMHFkQ3EtYWdZY0xLdTdCaS1VWGdSZlBLclN0bkNRRWU0Z2UxTUpaSFNmcFpnY1JaendDMGpzMjN5RmY1Wm5hTmMx?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 08:48:01 GMT",
+    "title": "Discipline and Rules-Based Execution in SILC Response - Stock Traders Daily",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYkRFcFNoY255dWl5SFl1Z0pqUTNFLXpmTm5QdnQ2OWRldnAzV2x3OUFnYWliWHc5anNsaFZkVHM3amctOC1HSkJydDBJLVhSR21adW5PbUN4T01Cd2dxX3ZVRFFjZ0hEV0RnX1lFbEI3SXdVTjRBN3VpQkotVkJ5bkVURnJrTlJ6aDRjbzRlN2xiU1JJcXRDaHBBNVJtcE9TanRlWDlua240Y2k2WnVVT2ROTmNqenlKSnd1N0JqWGlIWGltRy14QVZteVZQZE0?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 30 Nov 2026 18:00:24 GMT",
+    "title": "Play recording: Small Cap Investing: Cyber Security Stock - $SILC, $ARQQ, $LAES, $BTQ - X",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BUlBYTjMzZlp0QXNXWGsxdWxzVnBrZ09XWGRvVU00TFVsZGZZWkE1cTJyX00ybmJZcDBXbV9TVlVDRndNZks2cmI5ZWZmdw?oc=5"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "LSCC": {
+  "ticker": "LSCC",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 2, 2026",
+    "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/why-lattice-lscc-15-last-earnings-report"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 2, 2026",
+    "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-just-overtook-200-day-moving-average"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-20-day-moving-average"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-50-day-moving-average-0"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Nov 30, 2026",
+    "title": "How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51%",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/how-much-upside-left-lattice-lscc-wall-street-analysts-think-5551"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Nov 30, 2026",
+    "title": "If You Invested $1000 in Lattice Semiconductor 10 Years Ago, This Is How Much You'd Have Now",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/if-you-invested-1000-lattice-semiconductor-10-years-ago-how-much-youd-have-now"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "earnings"
+  ],
+  "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
  "NTSK": {
   "ticker": "NTSK",
-  "filings": [],
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-02",
+    "form": "10-Q",
+    "items": "",
+    "title": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485434/ntsk-20261031.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-02",
+    "form": "8-K",
+    "items": "2.02,5.02,7.01,9.01",
+    "title": "8-K 2.02,5.02,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/2063196/000119312526485197/ntsk-20261202.htm"
+   }
+  ],
   "headlines": [
    {
     "src": "Nasdaq",
@@ -215,63 +390,10 @@
   "pre_tier": "B?",
   "pre_tier_hits": [
    "earnings",
-   "revenue"
+   "revenue",
+   "8-K item 2.02 (earnings)"
   ],
-  "sec_status": "error",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "LSCC": {
-  "ticker": "LSCC",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "Nasdaq",
-    "date": "Dec 2, 2026",
-    "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/why-lattice-lscc-15-last-earnings-report"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 2, 2026",
-    "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-just-overtook-200-day-moving-average"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-20-day-moving-average"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/lattice-semiconductor-lscc-recently-broke-out-above-50-day-moving-average-0"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51%",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/how-much-upside-left-lattice-lscc-wall-street-analysts-think-5551"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "If You Invested $1000 in Lattice Semiconductor 10 Years Ago, This Is How Much You'd Have Now",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/if-you-invested-1000-lattice-semiconductor-10-years-ago-how-much-youd-have-now"
-   }
-  ],
-  "pre_tier": "B?",
-  "pre_tier_hits": [
-   "earnings"
-  ],
-  "sec_status": "error",
+  "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
  "RMBS": {
@@ -295,12 +417,6 @@
     "date": "Mon, 30 Nov 2026 08:00:00 GMT",
     "title": "Rambus Stock Price Forecast. Should You Buy RMBS? - StockInvest.us",
     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1PZXZjWkdvMlpCRWRVY05YenJlX0U4ZHVhWmRnT3loU1REY05UVURMSlJZanF2aWd1dXpRZVQyMEFJNFVCSmhiNw?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Thu, 03 Dec 2026 10:50:25 GMT",
-    "title": "Rambus Inc. (RMBS) stock price, news, quote and history - Yahoo Finance UK",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TZlJsOFRrM0M4TUM0UkFlZXp2cDFMTFA0RU9MSzBTWng4Sk8zenQ1WVJ0Qkpoazh1STVrdDdSazBOVlRiWWpTZXk1UzFpV1ktMTU5N3FhUFF0LUhtNjYza29R?oc=5"
    },
    {
     "src": "GoogleNews",
@@ -328,6 +444,12 @@
    },
    {
     "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 14:01:53 GMT",
+    "title": "Rambus Inc. (RMBS) stock price, news, quote and history - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TZlJsOFRrM0M4TUM0UkFlZXp2cDFMTFA0RU9MSzBTWng4Sk8zenQ1WVJ0Qkpoazh1STVrdDdSazBOVlRiWWpTZXk1UzFpV1ktMTU5N3FhUFF0LUhtNjYza29R?oc=5"
+   },
+   {
+    "src": "GoogleNews",
     "date": "Wed, 02 Dec 2026 22:43:14 GMT",
     "title": "Rambus, Inc. (RMBS) Stock Forecasts - Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUFxd1p0c1RHZGRCWnlPSm5XRHJKWW9LQjZyUmpRa28wdWdJYnlaNV84aFRpc2tNR3JJMXd0QlFWYU96enl6Zjlqbm4zOHNPci1NcG50SkEtSGhhbXA5QWJKUDE2cFY5YUtUQ2JKWXlXYVNrVWRnbndDODdlYkYxaUw5TXBFLVVQQUszbkprRQ?oc=5"
@@ -335,114 +457,7 @@
   ],
   "pre_tier": "unknown",
   "pre_tier_hits": [],
-  "sec_status": "error",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "NET": {
-  "ticker": "NET",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "CHAT, ANT, NET, COHR: Large Outflows Detected at ETF",
-    "publisher": "BNK Invest",
-    "url": "https://www.nasdaq.com/articles/chat-ant-net-cohr-large-outflows-detected-etf"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "Investors Heavily Search Cloudflare, Inc. (NET): Here is What You Need to Know",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/investors-heavily-search-cloudflare-inc-net-here-what-you-need-know-0"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "Cloudflare Surges 21% in 3 Months: Should You Hold or Fold the Stock?",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/cloudflare-surges-21-3-months-should-you-hold-or-fold-stock"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "Can Large-Customer Growth Sustain Cloudflare's Revenue Momentum?",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/can-large-customer-growth-sustain-cloudflares-revenue-momentum"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Noteworthy Monday Option Activity: GTM, NET, FLGT",
-    "publisher": "BNK Invest",
-    "url": "https://www.nasdaq.com/articles/noteworthy-monday-option-activity-gtm-net-flgt"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 07:12AM",
-    "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
-    "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:51AM",
-    "title": "Why Is Palo Alto Networks Stock Surging Today?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/why-palo-alto-networks-stock-115135321.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:48AM",
-    "title": "Cybersecurity Stocks Are the Only Clear Winners From AI Encryption Threat",
-    "url": "https://www.barrons.com/articles/cloudflare-stock-price-crowdstrike-palo-alto-b10d8d6e?mod=bar_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:38AM",
-    "title": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:13AM",
-    "title": "Major Technology Companies Urge Faster Adoption of Post-Quantum Encryption Following AI Research Discoveries",
-    "url": "https://finviz.com/news/429525/major-technology-companies-urge-faster-adoption-of-post-quantum-encryption-following-ai-research-discoveries"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:09AM",
-    "title": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
-    "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:05AM",
-    "title": "Netskope jumps on earnings, and other early market movers",
-    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/netskope-jumps-on-earnings-and-other-early-market-movers-BwT9RPMjJy6FZtzwQt9L?mod=mw_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 05:30AM",
-    "title": "Bitcoin Plunges 10% as NSA, Big Tech Urge Quantum-Proof Encryption",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-10-nsa-big-103011116.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 05:25AM",
-    "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
-    "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 04:37AM",
-    "title": "Elon Musk Jokes Bitcoin Is Safe For Now as NSAs Post-Quantum Guidelines Trigger Industry Unease",
-    "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-jokes-bitcoin-safe-093722039.html"
-   }
-  ],
-  "pre_tier": "B?",
-  "pre_tier_hits": [
-   "revenue"
-  ],
-  "sec_status": "error",
+  "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
  "QNT": {
@@ -462,6 +477,12 @@
     "title": "Wall Street Analysts Predict a 106.82% Upside in Quantinuum (QNT): Here's  What You Should Know",
     "publisher": "Zacks",
     "url": "https://www.nasdaq.com/articles/wall-street-analysts-predict-10682-upside-quantinuum-qnt-heres-what-you-should-know"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 09:03AM",
+    "title": "Quantum stocks surge as encryption risk fears grip crypto market",
+    "url": "https://finance.yahoo.com/markets/stocks/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html"
    },
    {
     "src": "finviz",
@@ -486,71 +507,65 @@
     "date": "Nov-30-26 04:05PM",
     "title": "Quantinuum to Participate in the UBS 30th Annual Global Technology and AI Conference",
     "url": "https://finviz.com/news/428069/quantinuum-to-participate-in-the-ubs-30th-annual-global-technology-and-ai-conference"
+   },
+   {
+    "src": "finviz",
+    "date": "Nov-30-26 05:37PM",
+    "title": "Analysis: SoftBank eyes quantum-AI data centers by 2029",
+    "url": "https://www.digitimes.com/news/a20261126VL226/data-quantum-computing-commercial-toppan-2025.html"
    }
   ],
   "pre_tier": "unknown",
   "pre_tier_hits": [],
-  "sec_status": "error",
+  "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
- "QBTS": {
-  "ticker": "QBTS",
+ "EROC": {
+  "ticker": "EROC",
   "filings": [],
   "headlines": [
    {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Europe's Quantum Act Could Reshape the Outlook for Pasqal and D-Wave Quantum",
-    "publisher": "MarketBeat",
-    "url": "https://www.nasdaq.com/articles/europes-quantum-act-could-reshape-outlook-pasqal-and-d-wave-quantum"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Prediction: This Quantum Computing Stock Will Be Worth More Than IonQ in 5 Years",
-    "publisher": "The Motley Fool",
-    "url": "https://www.nasdaq.com/articles/prediction-quantum-computing-stock-will-be-worth-more-ionq-5-years"
+    "src": "finviz",
+    "date": "Dec-03-26 08:00AM",
+    "title": "ERock Announces 486 MW Agreement to Supply Onsite Power for West Texas AI Data Center Campus",
+    "url": "https://www.businesswire.com/news/home/20261203625702/en/"
    },
    {
     "src": "finviz",
-    "date": "Dec-03-26 07:28AM",
-    "title": "Why Encryption Panic Is Lighting a Fire Under Quantum Stocks",
-    "url": "https://www.barrons.com/articles/quantum-stocks-encryption-threat-ec023c21?mod=bar_FV"
+    "date": "Dec-01-26 03:07PM",
+    "title": "Mativ Appoints Tony Satterthwaite to Board of Directors; Announces Planned Retirement of Director William Cook",
+    "url": "https://finviz.com/news/428843/mativ-appoints-tony-satterthwaite-to-board-of-directors-announces-planned-retirement-of-director-william-cook"
    },
    {
-    "src": "finviz",
-    "date": "Dec-03-26 07:12AM",
-    "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
-    "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 03:20:26 GMT",
+    "title": "ERock (NYSE:EROC) - Stock Analysis - Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UQzZCZE92SWdoRU81WUlrc0pTT2ZjM05kT0VUVEhteDJzT1dsOTJlNkxLU2RnaEVnendRWldTY2N1TXE1M05UMlFsNUM0ZXJITk9GSEplY2NhZllKUDZVMEVaX2hOdDFTQW5wbUFR?oc=5"
    },
    {
-    "src": "finviz",
-    "date": "Dec-03-26 07:03AM",
-    "title": "Quantum, security stocks rally as crypto shares sink on encryption warning",
-    "url": "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html"
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 04:04:27 GMT",
+    "title": "ERock, Inc. (5E7.F) interactive stock chart - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qa3pjNVNKNk1vZjBMTlJKWEJEOE9JVmtUN0xISEtFSWF5VEd3WDVPcVdwRFF5a3c5ckMzbGpXLWMtTUdMSGZmcWRFN1AzeXBMT3lJRjZkdVYyVk0?oc=5"
    },
    {
-    "src": "finviz",
-    "date": "Dec-03-26 06:56AM",
-    "title": "Why Is D-Wave Quantum Stock Surging Today?",
-    "url": "https://finviz.com/news/429556/why-is-d-wave-quantum-stock-surging-today"
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 19:12:00 GMT",
+    "title": "ERock (NYSE:EROC) Shares Climb 15% Today: USD 152.8 Million of Third-Quarter Revenue Meets a 366 MW Project for Meta's Campus - Kalkine",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbjlRbGQtWVRBSzAwY1NoVHl1NTZpQ2RRclhhLVZIS09Ldklmd1FJaWdUNFRJNjlwUHk1YmJweGxUdUNXOFZ2dGRHRk43OEZnN2ZZcDNqRTZSYWVpNVJCMzU0Tzloc0xpQjd2Zi1ueC1jTExMSmlGYS1DdTViTzNwcXBPMFg2eTZpMTdObVpyWTUySkxjd18tc2ZiZm5jT3lXQnlZMHhYc2xaaWIxNVZtY2FXa1ptSnRtSWJuWERreEZJd0w3ZG5lZmJvT2VBeFdVREcxeVpSZE8xTlNjMDRaVm5fRk1vNlJVT0lXb1dwWQ?oc=5"
    },
    {
-    "src": "finviz",
-    "date": "Dec-01-26 02:08PM",
-    "title": "D-Wave Quantum Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - QBTS",
-    "url": "https://finviz.com/news/428733/d-wave-quantum-inc-sued-for-securities-law-violations-contact-the-djs-law-group-to-discuss-your-rights-qbts"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 10:47AM",
-    "title": "Why Quantum Stocks Aren't Sweating Anthropic's Encryption Breakthrough",
-    "url": "https://www.barrons.com/articles/quantum-stocks-anthropic-encryption-87dab1bd?mod=bar_FV"
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 08:49:54 GMT",
+    "title": "ERock, Inc. (5E7.F) stock price, news, quote and history - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KdHNWNXJBdVVfdEVqTWZsaFYzNFRZeFpKbDRvc3BadXV2VUlXQmVNZW9leG5OUDRrVXpMODY4TnVjUjRzdHFFeFRKT1prZ1FNV3M0?oc=5"
    }
   ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
-  "sec_status": "error",
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "revenue"
+  ],
+  "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
  "PANW": {
@@ -570,6 +585,30 @@
     "title": "Palo Alto Networks Surges 20% in 3 Months: Hold or Fold the Stock?",
     "publisher": "Zacks",
     "url": "https://www.nasdaq.com/articles/palo-alto-networks-surges-20-3-months-hold-or-fold-stock"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:53AM",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:47AM",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:14AM",
+    "title": "Cybersecurity Stocks Rally on Calls to Action Over Encryption Crack",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/cybersecurity-stocks-rally-on-calls-to-action-over-encryption-crack-kzBpEbVIcn1isAXnivNt?mod=wsj_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 07:51AM",
+    "title": "The Stock Market Has a New AI Threat It Can't Ignore",
+    "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-130ca76a?mod=bar_FV"
    },
    {
     "src": "finviz",
@@ -624,100 +663,99 @@
     "date": "Dec-01-26 12:28PM",
     "title": "Michael Burry Bets Against 10 Stocks Wall Street Considers Safe",
     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-against-10-172809273.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 04:00PM",
-    "title": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-plans-bet-against-210025942.html"
-   }
-  ],
-  "pre_tier": "B?",
-  "pre_tier_hits": [
-   "earnings"
-  ],
-  "sec_status": "error",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "SLSN": {
-  "ticker": "SLSN",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "Nasdaq",
-    "date": "Dec 2, 2026",
-    "title": "Solesence, Inc. Regains Compliance with Nasdaq Minimum Bid Price Requirement",
-    "publisher": "Fintel",
-    "url": "https://www.nasdaq.com/articles/solesence-inc-regains-compliance-nasdaq-minimum-bid-price-requirement"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-02-26 04:05PM",
-    "title": "Solesence Regains Compliance with Nasdaq Minimum Bid Price Requirement",
-    "url": "https://finviz.com/news/429343/solesence-regains-compliance-with-nasdaq-minimum-bid-price-requirement"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Wed, 02 Dec 2026 21:05:00 GMT",
-    "title": "Sol\u00e9sence shares met Nasdaq\u2019s $1 test for 10 business days. The exchange closed the case. - Stock Titan",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0VMYzdXMjdGUGRxU2IwTnZNQjRWZ2EtYWVnVndsQzFCVVZKZ3MtLWpPUG1maXMxRDNZMS1OV0dZSW9rNUxrUHhuWXN5Q3oxUFJnajlrR2tMd0U1LUFRRi1tSjI3cC10MS1ORmd4VDAzWVFpUGsycnJ5NUVxRkxZSV8zLUtkYV9aMFcwYWoydGpxdmZtUHdQNVB6b0JMeEFicnBvc1ZFWnBUZjZEb2M4dFlMVQ?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Wed, 02 Dec 2026 21:34:18 GMT",
-    "title": "Solesence Restores Nasdaq Compliance After Regaining Minimum Bid Price - TipRanks",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTlNNVVtc3UyX29XaHlEcnAyMFd1ckIwZldfSlJfMlBPWkZFRDdRT2VwRTJXUHhPdEo5b2YwTEhncUcyU0xlVzFKZ3p5WmZoVjVwOWFYSnlNR0lWSHAybm82UzZpLWpYN3VRTU1FQkpUclI5LXVjbVoyc0F1bWpPa0pZdUpyZU9OYU0tWFBYOHhkbFBTcmI4QjJJazg3Mkw0OW5ITC0xRDd4UkNIRGVLNU9HcWpoeHJiVUJKOXpYYw?oc=5"
    }
   ],
   "pre_tier": "unknown",
   "pre_tier_hits": [],
-  "sec_status": "error",
+  "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
- "IONQ": {
-  "ticker": "IONQ",
+ "NET": {
+  "ticker": "NET",
   "filings": [],
   "headlines": [
    {
     "src": "Nasdaq",
-    "date": "Dec 3, 2026",
-    "title": "IonQ Signs Quantum Technology MoU With C-DAC ",
-    "publisher": "RTTNews",
-    "url": "https://www.nasdaq.com/articles/ionq-signs-quantum-technology-mou-c-dac"
+    "date": "Dec 1, 2026",
+    "title": "CHAT, ANT, NET, COHR: Large Outflows Detected at ETF",
+    "publisher": "BNK Invest",
+    "url": "https://www.nasdaq.com/articles/chat-ant-net-cohr-large-outflows-detected-etf"
    },
    {
     "src": "Nasdaq",
     "date": "Dec 1, 2026",
-    "title": "Why I'm Not Going All In on IonQ After a Record Quarter",
-    "publisher": "The Motley Fool",
-    "url": "https://www.nasdaq.com/articles/why-im-not-going-all-ionq-after-record-quarter"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Could Buying IonQ Stock Today Set You Up for Life?",
-    "publisher": "The Motley Fool",
-    "url": "https://www.nasdaq.com/articles/could-buying-ionq-stock-today-set-you-life"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "IonQ vs. Nebius: Is the Quantum Computing or Artificial Intelligence Stock the Better Buy for 2027?",
-    "publisher": "The Motley Fool",
-    "url": "https://www.nasdaq.com/articles/ionq-vs-nebius-quantum-computing-or-artificial-intelligence-stock-better-buy-2027"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Quantinuum vs. IonQ: Which Quantum Stock is the Better Buy for 2027?",
+    "title": "Investors Heavily Search Cloudflare, Inc. (NET): Here is What You Need to Know",
     "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/quantinuum-vs-ionq-which-quantum-stock-better-buy-2027"
+    "url": "https://www.nasdaq.com/articles/investors-heavily-search-cloudflare-inc-net-here-what-you-need-know-0"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "Cloudflare Surges 21% in 3 Months: Should You Hold or Fold the Stock?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/cloudflare-surges-21-3-months-should-you-hold-or-fold-stock"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "Can Large-Customer Growth Sustain Cloudflare's Revenue Momentum?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/can-large-customer-growth-sustain-cloudflares-revenue-momentum"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Nov 30, 2026",
+    "title": "Noteworthy Monday Option Activity: GTM, NET, FLGT",
+    "publisher": "BNK Invest",
+    "url": "https://www.nasdaq.com/articles/noteworthy-monday-option-activity-gtm-net-flgt"
    },
    {
     "src": "finviz",
-    "date": "Dec-03-26 07:28AM",
-    "title": "Why Encryption Panic Is Lighting a Fire Under Quantum Stocks",
-    "url": "https://www.barrons.com/articles/quantum-stocks-encryption-threat-ec023c21?mod=bar_FV"
+    "date": "Dec-03-26 08:53AM",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures drop, crypto plunges amid encryption fears",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:46AM",
+    "title": "Bitcoin plunges to two-year low after NSA warns AI discoveries threaten cryptography",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:14AM",
+    "title": "Cybersecurity Stocks Rally on Calls to Action Over Encryption Crack",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/cybersecurity-stocks-rally-on-calls-to-action-over-encryption-crack-kzBpEbVIcn1isAXnivNt?mod=wsj_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:13AM",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:07AM",
+    "title": "Bitcoin Falls to 28-Month Low as Cryptography Fears Rattle Crypto Markets",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-28-month-low-130700623.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:01AM",
+    "title": "Crypto stocks slide as quantum and cybersecurity shares rally on encryption fears",
+    "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-slide-quantum-cybersecurity-130119769.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 07:52AM",
+    "title": "AI Agents Move to the Center of Software Security and Operations",
+    "url": "https://finviz.com/news/429632/ai-agents-move-to-the-center-of-software-security-and-operations"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 07:51AM",
+    "title": "The Stock Market Has a New AI Threat It Can't Ignore",
+    "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-130ca76a?mod=bar_FV"
    },
    {
     "src": "finviz",
@@ -727,188 +765,79 @@
    },
    {
     "src": "finviz",
-    "date": "Dec-03-26 07:05AM",
-    "title": "IonQ and C-DAC Sign Memorandum of Understanding to Advance Quantum Technologies in India",
-    "url": "https://finviz.com/news/429598/ionq-and-c-dac-sign-memorandum-of-understanding-to-advance-quantum-technologies-in-india"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 07:03AM",
-    "title": "Quantum, security stocks rally as crypto shares sink on encryption warning",
-    "url": "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:58AM",
-    "title": "Why Is IonQ Stock Surging Today?",
-    "url": "https://finviz.com/news/429558/why-is-ionq-stock-surging-today"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 10:47AM",
-    "title": "Why Quantum Stocks Aren't Sweating Anthropic's Encryption Breakthrough",
-    "url": "https://www.barrons.com/articles/quantum-stocks-anthropic-encryption-87dab1bd?mod=bar_FV"
-   }
-  ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
-  "sec_status": "error",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "RGTI": {
-  "ticker": "RGTI",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "RGTI Advances Quantum Road Map With Strong Technology Progress",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/rgti-advances-quantum-road-map-strong-technology-progress"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Rigetti Computing, Inc. Announces $15 million Investment in Riverlane",
-    "publisher": "Fintel",
-    "url": "https://www.nasdaq.com/articles/rigetti-computing-inc-announces-15-million-investment-riverlane"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 07:28AM",
-    "title": "Why Encryption Panic Is Lighting a Fire Under Quantum Stocks",
-    "url": "https://www.barrons.com/articles/quantum-stocks-encryption-threat-ec023c21?mod=bar_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 07:03AM",
-    "title": "Quantum, security stocks rally as crypto shares sink on encryption warning",
-    "url": "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-01-26 03:28PM",
-    "title": "Nvidia's Trump Bump May Be Fleeting, Judging by the Administration's Past Picks",
-    "url": "https://www.barrons.com/articles/nvidia-trump-bump-past-stock-picks-intel-3daca58b?mod=bar_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Nov-30-26 09:00AM",
-    "title": "Rigetti Announces $15M Investment in Riverlane to Accelerate Quantum Error Correction R&D",
-    "url": "https://finviz.com/news/427937/rigetti-announces-15m-investment-in-riverlane-to-accelerate-quantum-error-correction-rd"
-   }
-  ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
-  "sec_status": "error",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "CRWD": {
-  "ticker": "CRWD",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "Nasdaq",
-    "date": "Dec 2, 2026",
-    "title": "CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/crowdstrike-q3-earnings-call-details-439-billion-zscaler-deal"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 2, 2026",
-    "title": "Will CrowdStrike's AI Security Push Strengthen Its Cloud Business?",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/will-crowdstrikes-ai-security-push-strengthen-its-cloud-business"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "CrowdStrike Holdings Q3 27 Earnings Conference Call At 5:00 PM ET ",
-    "publisher": "RTTNews",
-    "url": "https://www.nasdaq.com/articles/crowdstrike-holdings-q3-27-earnings-conference-call-5-00-pm-et"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 1, 2026",
-    "title": "CrowdStrike Expands AWS Partnership With Multi-Billion-Dollar Commitment To Secure AI ",
-    "publisher": "RTTNews",
-    "url": "https://www.nasdaq.com/articles/crowdstrike-expands-aws-partnership-multi-billion-dollar-commitment-secure-ai"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Nov 30, 2026",
-    "title": "Why CrowdStrike Stock Rocketed Higher Today",
-    "publisher": "The Motley Fool",
-    "url": "https://www.nasdaq.com/articles/why-crowdstrike-stock-rocketed-higher-today-0"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 07:12AM",
-    "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
-    "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 07:03AM",
-    "title": "Quantum, security stocks rally as crypto shares sink on encryption warning",
-    "url": "https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:53AM",
-    "title": "Why Is CrowdStrike Stock Surging Today?",
-    "url": "https://finviz.com/news/429548/why-is-crowdstrike-stock-surging-today"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:48AM",
-    "title": "Cybersecurity Stocks Are the Only Clear Winners From AI Encryption Threat",
-    "url": "https://www.barrons.com/articles/cloudflare-stock-price-crowdstrike-palo-alto-b10d8d6e?mod=bar_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:27AM",
-    "title": "Bitcoin Dives, Cryptocurrency Stocks Jump: Tech Giants, U.S. Government Urge 'Post Quantum' Shift Amid AI Gains",
-    "url": "https://www.investors.com/news/technology/bitcoin-dives-cryptocurrency-stocks-tech-giants-government-post-quantum-encryption-artificial-intelligence?mod=IBD_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:09AM",
-    "title": "Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats",
-    "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-apple-google-110956772.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 06:05AM",
-    "title": "Netskope jumps on earnings, and other early market movers",
-    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing/card/netskope-jumps-on-earnings-and-other-early-market-movers-BwT9RPMjJy6FZtzwQt9L?mod=mw_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 05:25AM",
-    "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
-    "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 03:41AM",
-    "title": "Stock Market Today: Nasdaq, Dow and S&P 500 set to slip as crypto stocks decline after encryption warning; Jensen Huang faces grilling in public hearing: live updates",
-    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing?mod=mw_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-03-26 03:01AM",
-    "title": "Cathie Woods ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-sells-080113502.html"
+    "date": "Dec-03-26 06:51AM",
+    "title": "Why Is Palo Alto Networks Stock Surging Today?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-palo-alto-networks-stock-115135321.html"
    }
   ],
   "pre_tier": "B?",
   "pre_tier_hits": [
-   "partnership",
-   "earnings"
+   "revenue"
   ],
-  "sec_status": "error",
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "HLP": {
+  "ticker": "HLP",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-03",
+    "form": "6-K",
+    "items": "",
+    "title": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1855557/000121390026126210/ea0314129-6k_hongli.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:00AM",
+    "title": "Hongli Group Inc. Announces Entering into Stock Purchase Agreement to Acquire 20% Equity Interest in Xell Energy, Inc.",
+    "url": "https://finviz.com/news/429682/hongli-group-inc-announces-entering-into-stock-purchase-agreement-to-acquire-20-equity-interest-in-xell-energy-inc"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 13:25:24 GMT",
+    "title": "Hongli Group Inc. Announces Entering into Stock Purchase Agreement to Acquire 20% Equity Interest in Xell Energy, Inc. - The Manila Times",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPVHBfT1F4VnpiRmxyTncwN1JwUUliMDk4MlN1MFpmMmV5U2dHN1R2a2VOUGpRQkZoZmZDMUpBdmZXVkJTYzRMVmg4bURTcHNEZkNGTXNEMU1ZbXpLRURpSzBEWWZpa1I3YkNFcHB6dWtWZDlkbnNXZUFqSFRjQ0V0bEgwR25UcC1TQm5vQWdOWFhFMDdRcGYxSHlRT05qWkQtaHowNVZvTUlQQ20xU2RpcXVqN2QzZ0ttc1R5VDFwd1FxZzBsOW5fM05DU2Q2dUpsLThUdzRZUXVMVVZ3cFNCNmVxZlIwYzNocVZ6Vmt5YjVJZzJLN0U1YmtlbkV0RmNnaEtidWJhaTVRa2hHbFBNX0FzeVnSAZoCQVVfeXFMTXhBbi1mSXVTWVBJeThUeHAySC1wWTJiZnQ2V3lkbHU2M0ZYWWJfUnI0SzFVWkJLMU54RXIxc3NTU0tjNjFKYmFqajllVS15SG5IaFYwbUVXdE9yOVY3WGZ0a2pKYURLOVNhNjRtMVhrQWZPR0tfLTRXalk5ZFpkR3JsTS12QW12Ylptc2FlcmtQSmo1c3I5S19obFBUUGpnQnFMRFNaejBIRXdobnhZVFZfSG1tNUVPcU5rRDFnMHZVQmpuMXF0Z29YXzZIN2dOZEQ2cmxNMXcxOFJubHliVE10bEJ2THI5X2k2Y1NjcmM2cE5UUFdXRThKX2c1TUlUb2hOWjFCcDFhdzJTcFl4Z0hrVnhLWWtjZDF3?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 13:14:30 GMT",
+    "title": "Hongli Group to acquire 20% stake in Xell Energy for $80M; shares down - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaTZFVEtocE0wcHJKdHhJWVExOEdHTXlNRUlxUjJra2tYRnZiN0E0SF9oUk5kYkMtV3Z1cllsY2htWnJvWmhvajBXVW55aVJTUXZCckRTZ0tZVHRERy1FaFVZdkxpMHRsYi1qc21CNDlXNWl5aFBSTEI2aGhQeGNoSkZlb1hCU3RYQ1lVcXhBUGRYTU5fZnVBOHZmZ2hUcVdCQnBieml5czZ1aUtiQThfTGZ4aHZuQXg3Qy1iNEkxYlRibm54cHFRRGx3?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 13:27:19 GMT",
+    "title": "Xell Energy would get no proceeds under a deal for Hongli Group (HLP) to buy shares from 16 holders. - Stock Titan",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZzlYblNuZExRUi1CeEtHSzJnSkNVNlpfVW0tUFJ5QkN6Ml9BQk50WUd0SlFha3lMRkNrSThUT0xYaXlWLVNZRnBHRTQtbXhpSW9QbEZ0N0o0TVo4U0h3VnVzOEJwYXBZOTNTa3ZtOE9qWnZ4RHZobGFMeHRDci1RQ0tBN29CLXhjcXc1WUtPRk1zTC1jU1dJUkxab0RlZWdmWnp2YVBvdjRCRnQyRlJndw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 02:34:11 GMT",
+    "title": "Helus Pharma Inc (R7E0.HA) stock price, news, quote and history - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ZR2VvSFVETjVndHNjbC1zUUU0YWRmU2l4WVE4Z05uT2pBN0Z2UF8tTVRGclR4NFExNWhsdmhCLVFRREl5MUdwLTV1MDVKQlQ2OHRYdVhn?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 13:00:00 GMT",
+    "title": "Hongli Group Inc. (HLP) to Acquire 20% of Xell Energy for $80.0M - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWgxc1lKbjlrYXl5dEg4bXBCYl8zUHhRa2ZaSWctU25icnQ0V1NMTGpFZEFpcmlwSWdhdnI3WnRXRVd5b0VnTnEzQnR2R2hrQ0FLQkFDOHBRVy1XcXI1WWpvT2hQd2xVSEVKWG5BdU9SaURIRlR2ejRQaWNLUkhLb212S3lUZ0VBUFhiUS1XY3hXemk3b3VyaWpNR3ZvOU9YUTh4ZktyMG55MC00d0ZlS01RdldEUXdINmpiZVVB?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Tue, 01 Dec 2026 17:48:44 GMT",
+    "title": "The Class B shares a Hongli Group (HLP) director reported can convert one-for-one into Class A shares. - Stock Titan",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnlySHNGV1BkNkNyaUp3X2RHb2hLWktzUzVlT2FvRldoZ1VkQWZnc0M0VC1iTlY4ZWE5VkxzVkgwQkJpME9SYk4wTl9FYVdrVV8wRDYtSkQzQjUyR21INzVBdEYyMmxTTjdTNWRyOVozLVROMi1jRGkyMC1MNHRRdElRWXlBUVFZbjZNdldQZVZMbm9QLUlfVmFrTTlmSC0xa0NndHc1QW1udHFGVXFVVWVadzA3WmZZNWpiYkhZeFNJcXlK?oc=5"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "stake"
+  ],
+  "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  }
 }

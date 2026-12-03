@@ -7,94 +7,73 @@
    "catalyst unknown \u2014 capped 3\u2605, recheck",
    "regime red \u2014 half size or skip"
   ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
  },
  "ARQQ": {
   "tier": "unknown",
   "grade": 3,
-  "verdict": "TRADE small / WATCH",
+  "verdict": "WATCH (40%+ gap, needs Tier A + strong volume)",
   "why": [
    "catalyst unknown \u2014 capped 3\u2605, recheck",
+   "gap \u226540%: historically the worst band",
    "regime red \u2014 half size or skip"
   ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
- },
- "IONQ": {
-  "tier": "unknown",
-  "grade": 2,
-  "verdict": "NO TRADE",
-  "why": [
-   "volume: 0.15x ADV (premarket)",
-   "catalyst unknown \u2014 capped 3\u2605, recheck"
-  ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
- },
- "QBTS": {
-  "tier": "unknown",
-  "grade": 2,
-  "verdict": "NO TRADE",
-  "why": [
-   "volume: 0.14x ADV (premarket)",
-   "catalyst unknown \u2014 capped 3\u2605, recheck"
-  ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
- },
- "RGTI": {
-  "tier": "unknown",
-  "grade": 2,
-  "verdict": "NO TRADE",
-  "why": [
-   "volume: 0.14x ADV (premarket)",
-   "catalyst unknown \u2014 capped 3\u2605, recheck"
-  ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
  },
  "QNT": {
   "tier": "unknown",
   "grade": 2,
   "verdict": "NO TRADE",
   "why": [
-   "volume: 0.11x ADV (premarket)",
+   "volume: 0.18x ADV (premarket)",
    "catalyst unknown \u2014 capped 3\u2605, recheck"
   ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
  },
  "RMBS": {
   "tier": "unknown",
   "grade": 2,
   "verdict": "NO TRADE",
   "why": [
-   "volume: 0.06x ADV (premarket)",
+   "volume: 0.08x ADV (premarket)",
    "catalyst unknown \u2014 capped 3\u2605, recheck"
   ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
+ },
+ "PANW": {
+  "tier": "unknown",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.08x ADV (premarket)",
+   "catalyst unknown \u2014 capped 3\u2605, recheck"
+  ],
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
  },
  "NET": {
   "tier": "B",
   "grade": 2,
   "verdict": "NO TRADE",
   "why": [
-   "volume: 0.05x ADV (premarket)"
+   "volume: 0.08x ADV (premarket)"
   ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
  },
- "PANW": {
+ "LSCC": {
   "tier": "B",
   "grade": 2,
   "verdict": "NO TRADE",
   "why": [
-   "volume: 0.04x ADV (premarket)"
+   "volume: 0.06x ADV (premarket)"
   ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
  },
  "NTSK": {
   "tier": "B",
@@ -102,30 +81,10 @@
   "verdict": "NO TRADE",
   "why": [
    "chart fail: neglect 29.0 (extended/collapsed pre-gap)",
-   "volume: 0.03x ADV (premarket)"
+   "volume: 0.05x ADV (premarket)"
   ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
- },
- "CRWD": {
-  "tier": "B",
-  "grade": 2,
-  "verdict": "NO TRADE",
-  "why": [
-   "volume: 0.03x ADV (premarket)"
-  ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
- },
- "LSCC": {
-  "tier": "B",
-  "grade": 2,
-  "verdict": "NO TRADE",
-  "why": [
-   "volume: 0.02x ADV (premarket)"
-  ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
  },
  "QNC": {
   "tier": "unknown",
@@ -134,17 +93,37 @@
   "why": [
    "Gate 4 fail (dollar-vol<10M(proj))"
   ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
  },
- "SLSN": {
+ "SILC": {
   "tier": "unknown",
   "grade": 1,
   "verdict": "NO TRADE",
   "why": [
    "Gate 4 fail (dollar-vol<10M(proj))"
   ],
-  "snapshot_et": "2026-12-03 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
+ },
+ "HLP": {
+  "tier": "B",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": [
+   "Gate 4 fail (dollar-vol<10M(proj))"
+  ],
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
+ },
+ "EROC": {
+  "tier": "B",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": [
+   "Gate 4 fail (dollar-vol<10M(proj))"
+  ],
+  "snapshot_et": "2026-12-03 09:11",
+  "label": "v2"
  }
 }

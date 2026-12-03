@@ -1,7 +1,14 @@
 {
-  "LAES": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "No SEALSQ news; 4th leg of the post-quantum theme (Anthropic 11-30 disclosure, NSA 12-02 advisory, Big Tech 12-03 statement) = sympathy gap; gap 39% in the >=40% band, 11-30 already printed record volume (119.7M), today 2.4x ADV = 0.3x record; regime red"},
-  "ARQQ": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "No Arqit news; last PR 12-01 partner programme with no names or numbers; sympathy gap 40% on a 6.2M float with 0.9x ADV premarket (Gate 3 borderline fail); halt-machine profile; regime red"},
-  "IONQ": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Only item is a 12-03 MoU with C-DAC (no value); 9.6% gap is sector theme; Gate 3 fail 0.1x ADV, overhead 85%, -57% from 52w high; regime red"},
-  "QBTS": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "No company news, sector sympathy; Gate 3 fail 0.1x ADV, overhead 95.6%, -68% from 52w high; regime red"},
-  "RGTI": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "No company news (11-30 $15M Riverlane investment is outbound); sector sympathy; Gate 3 fail 0.1x ADV, overhead 94.9%; regime red"}
+  "LAES": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Sympathy gap on the PQC theme; today's QS7001 eval-kit and Eco Wave demo PRs carry no numbers or named customers; 6-K is an administrative SPAC-merger amendment. Fifth leg of the move, 16% ADR, regime red."},
+  "ARQQ": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "No company news; sector-theme gap of 41% (>=40% band = WATCH cap) on a 6.2M float, record-day ratio 0.1, regime red."},
+  "QNT": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Sector sympathy, no new company news; Gate 3 fail (0.2x ADV premarket), overhead 62%, -44% from 52w high."},
+  "RMBS": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Sector sympathy (security IP); Gate 3 fail (0.1x ADV premarket, large-cap under-read noted), overhead 87.5%, -50% from 52w high."},
+  "PANW": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Cybersecurity-sector rally on the encryption warning; no company catalyst; Gate 3 fail; $332B cap moving with its sector is not an EP."},
+  "NET": {"tier": "B", "grade": 2, "verdict": "NO TRADE", "why": "Joint-statement signatory (real but non-financial); 0.1x ADV premarket, Gate 3 fail."},
+  "LSCC": {"tier": "C", "grade": 2, "verdict": "NO TRADE", "why": "Sector sympathy; Gate 3 fail (0.1x ADV)."},
+  "NTSK": {"tier": "C", "grade": 2, "verdict": "NO TRADE", "why": "Chart fail (neglect 29) and Gate 3 fail; sector sympathy."},
+  "QNC": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume < $10M."},
+  "SILC": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume < $10M."},
+  "HLP": {"tier": "B", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume < $10M."},
+  "EROC": {"tier": "B", "grade": 1, "verdict": "NO TRADE", "why": "Gate 4 fail: projected dollar volume < $10M."}
 }
