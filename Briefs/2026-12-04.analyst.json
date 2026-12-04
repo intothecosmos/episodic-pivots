@@ -1,0 +1,32 @@
+{
+ "RACC": {
+  "tier": "Unknown",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": "Not an EP: de-SPAC closing mechanics (Oak Hill Bio combination approved 11-24), no PR/filing; spread ~43% of max stop fails Gate 4; 6.4M float halt risk"
+ },
+ "S": {
+  "tier": "A",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": "Beat-and-raise (rev +22%, ARR +21%, FY27 guide to $1.209B) but Gate 3 fail at 07:45 (0.03x ADV) caps 2\u2605; chart extended (+67% 6m, above 52w high); regime red; recheck at v2"
+ },
+ "GPRO": {
+  "tier": "Unknown",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": "No catalyst found; Gate 4 fail ($5.8M proj $vol); overhead 97.6%"
+ },
+ "ALVO": {
+  "tier": "A",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": "FDA approval of JYELEI (interchangeable Eylea biosimilar, Teva US launch) but Gate 4 fail ($4.5M proj $vol), 0.3x ADV, guidance cut 12-03"
+ },
+ "CHPT": {
+  "tier": "B",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": "Q3 earnings: first positive adj EBITDA but GAAP miss, soft Q4 guide; Gate 4 fail ($2.5M proj $vol), 0.1x ADV"
+ }
+}

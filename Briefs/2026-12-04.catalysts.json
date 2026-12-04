@@ -1,0 +1,286 @@
+{
+ "RACC": {
+  "ticker": "RACC",
+  "filings": [],
+  "headlines": [],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "CHPT": {
+  "ticker": "CHPT",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-03",
+    "form": "10-Q",
+    "items": "",
+    "title": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077173/chpt-20261031.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-03",
+    "form": "8-K",
+    "items": "2.02,9.01",
+    "title": "8-K 2.02,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt-20261203.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "ChargePoint Holdings, Inc. Reports Third Quarter Fiscal Year 2027 Financial Results",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/chargepoint-holdings-inc-reports-third-quarter-fiscal-year-2027-financial-results"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "ChargePoint Holdings, Inc. (CHPT) Reports Q3 Loss, Beats Revenue Estimates",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/chargepoint-holdings-inc-chpt-reports-q3-loss-beats-revenue-estimates"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 08:10PM",
+    "title": "ChargePoint Reaches Its First Positive Adjusted EBITDA, But A GAAP Miss, Lumpy Revenue And A Soft Q4 Guide Temper The Milestone",
+    "url": "https://finviz.com/news/430083/chargepoint-reaches-its-first-positive-adjusted-ebitda-but-a-gaap-miss-lumpy-revenue-and-a-soft-q4-guide-temper-the-milestone"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 04:05PM",
+    "title": "ChargePoint Reports Third Quarter Fiscal Year 2027 Financial Results",
+    "url": "https://www.businesswire.com/news/home/20261203017540/en/"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 03:30PM",
+    "title": "ChargePoint Announces Inducement Grants Under NYSE Listed Company Manual Section 303A.08",
+    "url": "https://finviz.com/news/428878/chargepoint-announces-inducement-grants-under-nyse-listed-company-manual-section-303a08"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "reports (first|second|third|fourth) quarter",
+   "revenue",
+   "8-K item 2.02 (earnings)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "ALVO": {
+  "ticker": "ALVO",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-04",
+    "form": "6-K",
+    "items": "",
+    "title": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326007899/f6k_120426.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 4, 2026",
+    "title": "Alvotech's(ALVO) AVT06 Receives FDA Approval; U.S. Launch Preparations Underway With Teva ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/alvotechsalvo-avt06-receives-fda-approval-us-launch-preparations-underway-teva"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 03:30AM",
+    "title": "Alvotech Receives U.S. FDA Approval for AVT06, its Biosimilar to Eylea",
+    "url": "https://finviz.com/news/430103/alvotech-receives-us-fda-approval-for-avt06-its-biosimilar-to-eylea"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 19:31:00 GMT",
+    "title": "Alvotech (NASDAQ:ALVO) Penny Stock Slips 6% After Signalling Lower End of 2026 Guidance - kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzVPNnpyUFdLR2pQRjc4WDRNckl0dTE0cHB6VEQxTGZHaDZHb1B3cDluOHRlYXlpYlQ5UHV1UGRwZmlialZpRk5pWnJURC1tc1pQSFdJV19zYWF3d1ZWRnNTNkJMR0VwSTl6VG9JU2l0dFVhMkptWU13RlBlSXVwMTVHeVBaUXBiblFmOG51OGstbjBFTUZuZEo3cEs3UzFyMkVUMlpkR2hsU1RLUkk0UnUxZlNKS3JMdmc?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 04 Dec 2026 08:40:00 GMT",
+    "title": "Alvotech Announces FDA Approval of JYELEI, an Interchangeable Biosimilar to Eylea, and Advances U.S. Launch Plans - Quiver Quantitative",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT19vdmVvX1BYaWlCQWxsN1hwMnNuZ2swYnZ1TDUzRUYxUE5MUFhxNGNKQWdGTXlnRGxZdzRiOG1tamo5ZkI3YzgxMlowSkVSdURPZ19EZ2Ntak0zSTZNWmtQUkt2djJSRkFRQ243dC1NUkFLdjluSG9yMEhEb2tHVGdqZmJFVU93UWt0ZTNjQkF5TFJsenpNR2FreElpbmdKeW5CQURIRHExT0JoSlZDckpWT25sTnJFUWVROEl4VVFfUWdPclpVc1Y5Q3lRYmZzNGZvNTZqald1YThoVnhuXzdrMmc?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 19:19:00 GMT",
+    "title": "Alvotech (NASDAQ:ALVO) Penny Stock Retreats 6% as Management Eyes Bottom of 2026 Guidance Band - Kalkine",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR0U5b09kSlJ0Vjh5XzlaNmIwRno5dUVkYi1Lano4YnlYX1JaUHM2NzAzSkhYaHNDdHVGRF9rX2hOSmRlSy0wdklYT1NwVU5oSEVndDdBZDNfU3BBQ19YZXpsWmxFUU1ST29lUDdfQXRjbjNvcEJ5alVIQXFUWVdBV0VCR2RPRkRaWkd2Ty1LaENja09YNFFVU0RBR1NUa2ZSck5zOWRTUXJ2eDNnenI2VDJtMVh2S0VHTDVFeDYzaExKaEt6NHBBQQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 04 Dec 2026 08:39:20 GMT",
+    "title": "Alvotech Receives U.S. FDA Approval for AVT06, its Biosimilar to Eylea\u00ae - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYWpNaFVoWDFjYzRfZFo0UWgzdEtTSnlNZVZpc0R3WmExU0dma1Z1U2xrSHpxd2R3WnlVZi1pRGFZd003YUQ0enktQVpGU0xtVVhpZzdJcmRxY2UzdDN3a2c4QVFYaW9KVEFJWUVWd19jLVRUcXZPUXREYy1wRmhLS2dka0NoVGt3ajk0cU1tOXVOYUl6ZDkxSV9RZjhXUXJaMUV2M1hEQQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 04 Dec 2026 12:00:38 GMT",
+    "title": "An Eylea alternative marks the third FDA approval in Alvotech\u2019s (ALVO) partnership with Teva. - Stock Titan",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzNJTEwySWdLRi1vZm13Y05ZT1dEMm9va0lpcU1aN01lMWZBQV82UDg4Y2c3TnFBbndWWXBjNlFaRWxMZ0NWTXlua3ZHWEpZN3d0UjI5dkxmbEdFSG02cnQtR2dld085QWhLMWVzd19oMWJJSVhTSTNJaktTMnJxaEJSNm1jR0NwaWRZR0pHSDJsYnJqZ3pNR0dTWGlHRW5XN3A4WEpQbw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 17:28:35 GMT",
+    "title": "Alvotech (NASDAQ:ALVO) Shares Down 5.3% - Should You Sell? - MarketBeat",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXlWZDdIQzZzT09xcVZLelBTVnBfcU9qNDR2SmJwdGdySlllT0tlU3JIaF8tMnJrM1p2bVYtTjQ1RXBHMFhxMnBCLUVLUHJielE0dVVFU0l6T0g1U3I4bklVWm5JT204amoxZXdKcTNsNmx4ZE5palg3ZlhkRmlkZDl0ZDdud3BMVE8tRzllbXJYVnBNVmFJZEV4WE1zTGVQS0NTSE5xRlRQUmpoYXNsQQ?oc=5"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "fda approv",
+   "approval of"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "S": {
+  "ticker": "S",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-04",
+    "form": "10-Q",
+    "items": "",
+    "title": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000064/s-20261031.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-03",
+    "form": "8-K",
+    "items": "2.02,7.01,9.01",
+    "title": "8-K 2.02,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/s-20261203.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "SentinelOne, Inc. Announces Third Quarter Fiscal Year 2027 Financial Results",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/sentinelone-inc-announces-third-quarter-fiscal-year-2027-financial-results"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "SentinelOne Q3 Loss Narrows; Revenue Rises 22%, Raises FY27 Outlook ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/sentinelone-q3-loss-narrows-revenue-rises-22-raises-fy27-outlook"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "SentinelOne (S) Q3 Earnings and Revenues Surpass Estimates",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/sentinelone-s-q3-earnings-and-revenues-surpass-estimates"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "Notable ETF Inflow Detected - BUG, SAIL, NTSK, S",
+    "publisher": "BNK Invest",
+    "url": "https://www.nasdaq.com/articles/notable-etf-inflow-detected-bug-sail-ntsk-s"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "Axon Enterprise vs. SentinelOne: Which Security Stock Is a Better Buy for 2027?",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/axon-enterprise-vs-sentinelone-which-security-stock-better-buy-2027"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "Is It Worth Investing in SentinelOne (S) Based on Wall Street's Bullish Views?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/it-worth-investing-sentinelone-s-based-wall-streets-bullish-views"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 07:36AM",
+    "title": "Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Today's Market",
+    "url": "https://www.barrons.com/articles/stock-movers-33adc248?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 07:15AM",
+    "title": "SentinelOne Stock Eyes Feb 2024 High After Q3 Beat  CEO Says Firm On Track For Record Net New ARR In FY27",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-stock-eyes-feb-2024-121542493.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 06:40AM",
+    "title": "SentinelOne Shares Surge 13% as Third-Quarter Earnings Exceed Estimates and Full-Year Outlook Improves",
+    "url": "https://finviz.com/news/430124/sentinelone-shares-surge-13-as-third-quarter-earnings-exceed-estimates-and-full-year-outlook-improves"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 05:49AM",
+    "title": "Stock Futures Slide As AI Fears Rattle Tech  NVDA, S, AMZN In Focus, While Jobs Data Looms",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-slide-ai-fears-104930289.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 05:01AM",
+    "title": "SentinelOne jumps on cybersecurity hopes, and other early market movers",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-nasdaq-leads-dow-sp500-lower-ai-jitters-nvidia-slide-haung-testimony-jobs-data/card/sentinelone-jumps-on-cybersecurity-hopes-and-other-early-market-movers-DDTT7vkkHWtOByylSIqo?mod=mw_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 07:12PM",
+    "title": "SentinelOne Beats And Raises Again As Margin Leverage Outruns Slowly Cooling ARR Growth",
+    "url": "https://finviz.com/news/430079/sentinelone-beats-and-raises-again-as-margin-leverage-outruns-slowly-cooling-arr-growth"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 05:09PM",
+    "title": "SentinelOne's Well-Timed Earnings Beat Is Wowing Cybersecurity Stock Watchers",
+    "url": "https://www.barrons.com/articles/sentinelone-earnings-stock-price-37d26768?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 04:57PM",
+    "title": "SentinelOne climbs on earnings beat and raised outlook",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-climbs-earnings-beat-raised-215759941.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 04:37PM",
+    "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report?mod=IBD_FV"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "rais(es|ed|ing) .{0,25}(guidance|outlook)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "GPRO": {
+  "ticker": "GPRO",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 22:24:00 GMT",
+    "title": "GoPro Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT1RvWm9kUWZYZkM4TlhTd3VDbzNXelFDbFdhRTNjZ1d5THhOMVJoYmE2bXhXNTVQMHBlcmV0bTBtZTlIemU0UUZSakF3aUdHdFBKRE0tZFRySzRDVVlmbW5xbTlsWDRncWdZYm8zOTRIVU45anU3VWItMDZhNnBsYnRxMFB5VzhPczM2a1B3V2dIVEp2SWhOYkktT2YxdG5ZN1ZJS3dBNUt0YTNwNFR5VDNOVm9KQ3NjNzkyUHg3ajNpdWVlOFNXR0hIeFlGVXhmSnZTc0d6N2pzU0ZOUkE?oc=5"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ }
+}
