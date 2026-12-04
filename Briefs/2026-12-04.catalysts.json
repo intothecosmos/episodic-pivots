@@ -1,13 +1,4 @@
 {
- "RACC": {
-  "ticker": "RACC",
-  "filings": [],
-  "headlines": [],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
  "CHPT": {
   "ticker": "CHPT",
   "filings": [
@@ -99,9 +90,27 @@
    },
    {
     "src": "GoogleNews",
+    "date": "Fri, 04 Dec 2026 13:38:56 GMT",
+    "title": "Alvotech stock jumps after FDA approves JYELEI as interchangeable biosimilar - Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2xaOW9MdTFqbEZ5aUNxOHhfbXJHVE43Q01QOER6VlBlbmRkZU04TXpfXzRGdE0xdjFhcnZhbkRycTB4SnQ4OHUzSWtjNHNzV1ozQ1JHMmdVN05NZ0RzajBEYWYwVVpRejhBazVxM3hqdjlQc05kUzJsRDJIMGl3bGhhT2thclhPbnVSZkxIeDY4R0FqX2piSXZJTWNDUjBjUWFrQTViZzMxNFQ0Y0JhQVdwSlpqaGFNNTlDdG92WnlHMTN1RFBBRXN3UHRkUQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 04 Dec 2026 12:58:50 GMT",
+    "title": "Alvotech wins FDA approval for JYELEI, its interchangeable biosimilar to Eylea - Mugglehead Investment Magazine",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVldWTkRTX2R5ZnlBMnl0aHl2OVI2Uk1KSGFHN1A3bV9xenZGb1NlSThvRjdzZktBYS1wLWRXTkZEVU5lZlYwNEhXVlllX19nNGQwa2pBaFBSREViMVFqeVZPVk9oUWsxZGxBalE0RUZhYkwtUFlYR00zUGJJQzdiWA?oc=5"
+   },
+   {
+    "src": "GoogleNews",
     "date": "Thu, 03 Dec 2026 19:31:00 GMT",
     "title": "Alvotech (NASDAQ:ALVO) Penny Stock Slips 6% After Signalling Lower End of 2026 Guidance - kalkine.ca",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzVPNnpyUFdLR2pQRjc4WDRNckl0dTE0cHB6VEQxTGZHaDZHb1B3cDluOHRlYXlpYlQ5UHV1UGRwZmlialZpRk5pWnJURC1tc1pQSFdJV19zYWF3d1ZWRnNTNkJMR0VwSTl6VG9JU2l0dFVhMkptWU13RlBlSXVwMTVHeVBaUXBiblFmOG51OGstbjBFTUZuZEo3cEs3UzFyMkVUMlpkR2hsU1RLUkk0UnUxZlNKS3JMdmc?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 04 Dec 2026 13:48:10 GMT",
+    "title": "Why is Alvotech stock surging today? - Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb2lZRGJteEpYQ2w1X1J1VW45a2xoM0pBVmVCQ0FjZmxHcVJWUEZJbEhsekw2ckhjRXg5VEVXWDhLTkVsVWFuZGY3eGJUaVpYTll6SDFWdXdBN3lWY1B5VjVUYWpoMThCX1phYlRhRTM2NFp6cG9zOTcxazFVZjJfazBHWDZ1QmxRMHBaV05nN0x4R3FnT2lIRko3TXhOQQ?oc=5"
    },
    {
     "src": "GoogleNews",
@@ -126,18 +135,265 @@
     "date": "Fri, 04 Dec 2026 12:00:38 GMT",
     "title": "An Eylea alternative marks the third FDA approval in Alvotech\u2019s (ALVO) partnership with Teva. - Stock Titan",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzNJTEwySWdLRi1vZm13Y05ZT1dEMm9va0lpcU1aN01lMWZBQV82UDg4Y2c3TnFBbndWWXBjNlFaRWxMZ0NWTXlua3ZHWEpZN3d0UjI5dkxmbEdFSG02cnQtR2dld085QWhLMWVzd19oMWJJSVhTSTNJaktTMnJxaEJSNm1jR0NwaWRZR0pHSDJsYnJqZ3pNR0dTWGlHRW5XN3A4WEpQbw?oc=5"
-   },
-   {
-    "src": "GoogleNews",
-    "date": "Thu, 03 Dec 2026 17:28:35 GMT",
-    "title": "Alvotech (NASDAQ:ALVO) Shares Down 5.3% - Should You Sell? - MarketBeat",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXlWZDdIQzZzT09xcVZLelBTVnBfcU9qNDR2SmJwdGdySlllT0tlU3JIaF8tMnJrM1p2bVYtTjQ1RXBHMFhxMnBCLUVLUHJielE0dVVFU0l6T0g1U3I4bklVWm5JT204amoxZXdKcTNsNmx4ZE5palg3ZlhkRmlkZDl0ZDdud3BMVE8tRzllbXJYVnBNVmFJZEV4WE1zTGVQS0NTSE5xRlRQUmpoYXNsQQ?oc=5"
    }
   ],
   "pre_tier": "A?",
   "pre_tier_hits": [
    "fda approv",
-   "approval of"
+   "approval of",
+   "approves"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "GPRO": {
+  "ticker": "GPRO",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "GoogleNews",
+    "date": "Thu, 03 Dec 2026 22:24:00 GMT",
+    "title": "GoPro Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT1RvWm9kUWZYZkM4TlhTd3VDbzNXelFDbFdhRTNjZ1d5THhOMVJoYmE2bXhXNTVQMHBlcmV0bTBtZTlIemU0UUZSakF3aUdHdFBKRE0tZFRySzRDVVlmbW5xbTlsWDRncWdZYm8zOTRIVU45anU3VWItMDZhNnBsYnRxMFB5VzhPczM2a1B3V2dIVEp2SWhOYkktT2YxdG5ZN1ZJS3dBNUt0YTNwNFR5VDNOVm9KQ3NjNzkyUHg3ajNpdWVlOFNXR0hIeFlGVXhmSnZTc0d6N2pzU0ZOUkE?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 04 Dec 2026 07:30:40 GMT",
+    "title": "GoPro Inc.: Hldrs Will Be Asked to Vote on Proposed Reverse Stock Split at Jan. 4 Stockholder Meeting >GPRO - Moomoo",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcXZHOGpWNDRGZmVQSG5WTHJrQ1Z5OHJIaEJpUGhuSmJxVzJIQVp3cGN5ZGpvRHpORjEyYVQ5YUNodU8wSktJdEV5cVFNQ2pLRXhzY05Fb0lSdnVvdEs3RFp2bHdOWm9qZ3poREViUjlmWU1sSmtGTUVGcHVSWGhYQ3pYZDlSakFhUEE4bDEybDBFSXVKOTlfcA?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 16:33:41 GMT",
+    "title": "GPRO Dec 2026 0.500 put (GPRO261231P00000500) Interactive Stock Chart - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QWnhOdld0SGFhYzRzZDFHV1RZdDFhVHJ4LWVMVXZOeUJZcWtKQTZIY0tPMUZObVpWNkRDM21fYUhrcVJ4Qjd4aGQ5U0Nzd05wR2dlZC16OHZRSkE2TlBwcGRzYUtPWERyblE?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 16:10:46 GMT",
+    "title": "GPRO Dec 2026 0.500 put (GPRO261224P00000500) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BRHdKVE1USTFBNjg2OWRMc2dwaW1lcTV2RmtjeENNY2hRM01kTUtOSTU0X0k1OVpCRGpINlhTbFVrOW5hVHVJblJtUHhBN0hUdDN2cDlsOFJINGRVMDNPZ3Z1Nkx3aUFkUWhJaFZTYzQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Wed, 02 Dec 2026 06:06:24 GMT",
+    "title": "GPRO Dec 2026 1.500 call (GPRO261224C00001500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XLWp5bWY4bWdVQnY3LTdyQlE2MmxuQmVoMjBoM29HWnhYMENMV0RjbTYybTBYVnpRTWVZWlBreXhUbU4tNHlqWlBydHN1aVVPcWhxZkNKQWY4RVo5NXJXQnYxQ05iVHNGdGt5MTFR?oc=5"
+   }
+  ],
+  "pre_tier": "C?",
+  "pre_tier_hits": [
+   "reverse (stock )?split"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "TTD": {
+  "ticker": "TTD",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 2, 2026",
+    "title": "TTD Launches Open Measurement: Can It Transform Digital Advertising?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/ttd-launches-open-measurement-can-it-transform-digital-advertising"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "Reddit vs. The Trade Desk: Which Digital Advertising Stock Is a Better Buy for 2027?",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/reddit-vs-trade-desk-which-digital-advertising-stock-better-buy-2027"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 08:42AM",
+    "title": "Trade Desk jumps 8% as YouTube considers opening ad inventory to third parties",
+    "url": "https://finance.yahoo.com/media-advertising/articles/trade-desk-jumps-8-youtube-134227334.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-01-26 08:52AM",
+    "title": "TTD Opens Measurement Kimono, Adds MMM To Data Stack",
+    "url": "https://finance.yahoo.com/media-advertising/articles/ttd-opens-measurement-kimono-adds-135201620.html"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "SWBI": {
+  "ticker": "SWBI",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-03",
+    "form": "10-Q",
+    "items": "",
+    "title": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1092796/000119312526486946/swbi-20261031.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-03",
+    "form": "8-K",
+    "items": "2.02",
+    "title": "8-K 2.02",
+    "url": "https://www.sec.gov/Archives/edgar/data/1092796/000119312526486945/swbi-20261203.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "Smith & Wesson Brands, Inc. Reports Second Quarter Fiscal 2027 Financial Results",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/smith-wesson-brands-inc-reports-second-quarter-fiscal-2027-financial-results"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 05:18PM",
+    "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
+    "url": "https://www.wsj.com/business/retail/smith-wesson-lifts-sales-outlook-on-higher-orders-savage-arms-deal-aca7ef00?mod=wsj_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 04:41PM",
+    "title": "Smith & Wesson: Fiscal Q2 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/smith-wesson-fiscal-q2-earnings-214150370.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 04:05PM",
+    "title": "Smith & Wesson Brands, Inc. Reports Second Quarter Fiscal 2027 Financial Results",
+    "url": "https://www.newsfilecorp.com/release/327126/Smith-Wesson-Brands-Inc.-Reports-Second-Quarter-Fiscal-2027-Financial-Results"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "reports (first|second|third|fourth) quarter",
+   "earnings",
+   "8-K item 2.02 (earnings)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "DOCU": {
+  "ticker": "DOCU",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-03",
+    "form": "8-K",
+    "items": "2.02,9.01",
+    "title": "8-K 2.02,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/docu-20261203.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "Docusign, Inc. Reports Third Quarter Fiscal 2027 Financial Results and Increases Guidance",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/docusign-inc-reports-third-quarter-fiscal-2027-financial-results-and-increases-guidance"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "Docusign Operating Income Jumps 63%: Rapid Earnings Reaction",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/docusign-operating-income-jumps-63-rapid-earnings-reaction"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "Docusign Q3 Profit Rises 32%; Raises FY27 Outlook ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/docusign-q3-profit-rises-32-raises-fy27-outlook"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "DOCUSIGN INC Profit Climbs In Q3 ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/docusign-inc-profit-climbs-q3"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "DocuSign (DOCU) Beats Q3 Earnings and Revenue Estimates",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/docusign-docu-beats-q3-earnings-and-revenue-estimates"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 3, 2026",
+    "title": "Docusign Q3 27 Earnings Conference Call At 5:00 PM ET ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/docusign-q3-27-earnings-conference-call-5-00-pm-et"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 1, 2026",
+    "title": "Docusign Stock Rallies 40% in 6 Months: Key Takeaways for Investors",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/docusign-stock-rallies-40-6-months-key-takeaways-investors"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 09:00AM",
+    "title": "Docusign to Present at the Wells Fargo Technology Conference on December 7, 2026",
+    "url": "https://finviz.com/news/430233/docusign-to-present-at-the-wells-fargo-technology-conference-on-december-7-2026"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 08:59AM",
+    "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia (Live Coverage)",
+    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-openai-anthropic-nvidia-jobs-report?mod=IBD_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 06:41AM",
+    "title": "DocuSign Shares Rise More Than 6% as Third-Quarter Earnings Exceed Estimates and Revenue Guidance Increases",
+    "url": "https://finviz.com/news/430125/docusign-shares-rise-more-than-6-as-third-quarter-earnings-exceed-estimates-and-revenue-guidance-increases"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 01:18AM",
+    "title": "DOCU Stock Rises Overnight: CEO Touts DocuSign As The Agreement Infrastructure For Enterprise AI Agents",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/docu-stock-rises-overnight-ceo-061820488.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 07:11PM",
+    "title": "Docusign Beats And Raises A Third Straight Time As IAM Mix Shift Outpaces A Still-Single-Digit Growth Rate",
+    "url": "https://finviz.com/news/430073/docusign-beats-and-raises-a-third-straight-time-as-iam-mix-shift-outpaces-a-still-single-digit-growth-rate"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 04:48PM",
+    "title": "DocuSign shares rise on third-quarter earnings beat, raised guidance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-shares-rise-q3-beat-214853549.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 04:37PM",
+    "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report?mod=IBD_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-03-26 04:17PM",
+    "title": "DocuSign: Fiscal Q3 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/docusign-fiscal-q3-earnings-snapshot-211754994.html"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "rais(es|ed|ing) .{0,25}(guidance|outlook)"
   ],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
@@ -207,6 +463,12 @@
    },
    {
     "src": "finviz",
+    "date": "Dec-04-26 08:02AM",
+    "title": "Premarket movers: AI stocks fall on OpenAI revenue concerns; SentinelOne jumps",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-ai-stocks-fall-130258798.html"
+   },
+   {
+    "src": "finviz",
     "date": "Dec-04-26 07:36AM",
     "title": "Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Today's Market",
     "url": "https://www.barrons.com/articles/stock-movers-33adc248?mod=bar_FV"
@@ -237,49 +499,27 @@
    },
    {
     "src": "finviz",
-    "date": "Dec-04-26 07:12PM",
+    "date": "Dec-03-26 07:12PM",
     "title": "SentinelOne Beats And Raises Again As Margin Leverage Outruns Slowly Cooling ARR Growth",
     "url": "https://finviz.com/news/430079/sentinelone-beats-and-raises-again-as-margin-leverage-outruns-slowly-cooling-arr-growth"
    },
    {
     "src": "finviz",
-    "date": "Dec-04-26 05:09PM",
+    "date": "Dec-03-26 05:09PM",
     "title": "SentinelOne's Well-Timed Earnings Beat Is Wowing Cybersecurity Stock Watchers",
     "url": "https://www.barrons.com/articles/sentinelone-earnings-stock-price-37d26768?mod=bar_FV"
    },
    {
     "src": "finviz",
-    "date": "Dec-04-26 04:57PM",
+    "date": "Dec-03-26 04:57PM",
     "title": "SentinelOne climbs on earnings beat and raised outlook",
     "url": "https://finance.yahoo.com/markets/stocks/articles/sentinelone-climbs-earnings-beat-raised-215759941.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-04-26 04:37PM",
-    "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
-    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report?mod=IBD_FV"
    }
   ],
   "pre_tier": "A?",
   "pre_tier_hits": [
    "rais(es|ed|ing) .{0,25}(guidance|outlook)"
   ],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "GPRO": {
-  "ticker": "GPRO",
-  "filings": [],
-  "headlines": [
-   {
-    "src": "GoogleNews",
-    "date": "Thu, 03 Dec 2026 22:24:00 GMT",
-    "title": "GoPro Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT1RvWm9kUWZYZkM4TlhTd3VDbzNXelFDbFdhRTNjZ1d5THhOMVJoYmE2bXhXNTVQMHBlcmV0bTBtZTlIemU0UUZSakF3aUdHdFBKRE0tZFRySzRDVVlmbW5xbTlsWDRncWdZYm8zOTRIVU45anU3VWItMDZhNnBsYnRxMFB5VzhPczM2a1B3V2dIVEp2SWhOYkktT2YxdG5ZN1ZJS3dBNUt0YTNwNFR5VDNOVm9KQ3NjNzkyUHg3ajNpdWVlOFNXR0hIeFlGVXhmSnZTc0d6N2pzU0ZOUkE?oc=5"
-   }
-  ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  }

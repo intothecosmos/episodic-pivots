@@ -1,34 +1,44 @@
 {
- "RACC": {
-  "tier": "unknown",
-  "grade": 3,
-  "verdict": "TRADE small / WATCH",
-  "why": [
-   "catalyst unknown \u2014 capped 3\u2605, recheck",
-   "regime red \u2014 half size or skip"
-  ],
-  "snapshot_et": "2026-12-04 07:46",
-  "label": "v1"
- },
  "S": {
   "tier": "A",
   "grade": 2,
   "verdict": "NO TRADE",
   "why": [
-   "volume: 0.03x ADV (premarket)"
+   "volume: 0.07x ADV (premarket)"
   ],
-  "snapshot_et": "2026-12-04 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-04 09:11",
+  "label": "v2"
+ },
+ "TTD": {
+  "tier": "unknown",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.05x ADV (premarket)",
+   "catalyst unknown \u2014 capped 3\u2605, recheck"
+  ],
+  "snapshot_et": "2026-12-04 09:11",
+  "label": "v2"
+ },
+ "DOCU": {
+  "tier": "A",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.04x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-04 09:11",
+  "label": "v2"
  },
  "GPRO": {
-  "tier": "unknown",
+  "tier": "C",
   "grade": 1,
   "verdict": "NO TRADE",
   "why": [
    "Gate 4 fail (dollar-vol<10M(proj))"
   ],
-  "snapshot_et": "2026-12-04 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-04 09:11",
+  "label": "v2"
  },
  "ALVO": {
   "tier": "A",
@@ -37,8 +47,8 @@
   "why": [
    "Gate 4 fail (dollar-vol<10M(proj))"
   ],
-  "snapshot_et": "2026-12-04 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-04 09:11",
+  "label": "v2"
  },
  "CHPT": {
   "tier": "B",
@@ -47,7 +57,17 @@
   "why": [
    "Gate 4 fail (dollar-vol<10M(proj))"
   ],
-  "snapshot_et": "2026-12-04 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-04 09:11",
+  "label": "v2"
+ },
+ "SWBI": {
+  "tier": "B",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": [
+   "Gate 4 fail (dollar-vol<10M(proj))"
+  ],
+  "snapshot_et": "2026-12-04 09:11",
+  "label": "v2"
  }
 }

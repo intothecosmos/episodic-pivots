@@ -1,32 +1,9 @@
 {
- "RACC": {
-  "tier": "Unknown",
-  "grade": 1,
-  "verdict": "NO TRADE",
-  "why": "Not an EP: de-SPAC closing mechanics (Oak Hill Bio combination approved 11-24), no PR/filing; spread ~43% of max stop fails Gate 4; 6.4M float halt risk"
- },
- "S": {
-  "tier": "A",
-  "grade": 2,
-  "verdict": "NO TRADE",
-  "why": "Beat-and-raise (rev +22%, ARR +21%, FY27 guide to $1.209B) but Gate 3 fail at 07:45 (0.03x ADV) caps 2\u2605; chart extended (+67% 6m, above 52w high); regime red; recheck at v2"
- },
- "GPRO": {
-  "tier": "Unknown",
-  "grade": 1,
-  "verdict": "NO TRADE",
-  "why": "No catalyst found; Gate 4 fail ($5.8M proj $vol); overhead 97.6%"
- },
- "ALVO": {
-  "tier": "A",
-  "grade": 1,
-  "verdict": "NO TRADE",
-  "why": "FDA approval of JYELEI (interchangeable Eylea biosimilar, Teva US launch) but Gate 4 fail ($4.5M proj $vol), 0.3x ADV, guidance cut 12-03"
- },
- "CHPT": {
-  "tier": "B",
-  "grade": 1,
-  "verdict": "NO TRADE",
-  "why": "Q3 earnings: first positive adj EBITDA but GAAP miss, soft Q4 guide; Gate 4 fail ($2.5M proj $vol), 0.1x ADV"
- }
+  "S": {"tier": "A", "grade": 2, "verdict": "NO TRADE", "why": "Beat-and-raise Q3 FY27 confirmed; Gate 3 fail (0.07x ADV premarket, large-cap under-read), gap fading 11.7%->9.2%, chart not neglected (6m +67%, near 52w high), regime red."},
+  "TTD": {"tier": "B", "grade": 2, "verdict": "NO TRADE", "why": "Third-party report (The Information) that YouTube may open ad inventory to outside DSPs; no TTD PR/filing. Gate 3 fail (0.05x ADV), overhead 62%, -59% from 52w high, regime red."},
+  "DOCU": {"tier": "A", "grade": 2, "verdict": "NO TRADE", "why": "Beat-and-raise Q3 FY27 confirmed (rev $896.9M +9.6%, non-GAAP EPS $1.25, FY27 guide raised); Gate 3 fail (0.04x ADV premarket), 9.4% gap on a $14B name +62% over 6m and 2% from 52w high — continuation, not a pivot."},
+  "GPRO": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Only news is a reverse-split vote (Tier C); Gate 4 fail ($8.1M proj dollar volume), overhead 97%, $0.58 stock."},
+  "ALVO": {"tier": "A", "grade": 1, "verdict": "NO TRADE", "why": "FDA approval of JYELEI (AVT06) confirmed; Gate 4 fail ($7.0M proj dollar volume), 0.5x ADV, guided to low end of 2026 range on 12-03."},
+  "CHPT": {"tier": "B", "grade": 1, "verdict": "NO TRADE", "why": "Mixed Q3 (first positive adj EBITDA, GAAP miss, soft Q4 guide); Gate 4 fail ($9M proj dollar volume) despite gap widening to 25.9%."},
+  "SWBI": {"tier": "A", "grade": 1, "verdict": "NO TRADE", "why": "Q2 FY27 beat with raised sales outlook; Gate 4 fail ($3M proj dollar volume), 0.1x ADV."}
 }
