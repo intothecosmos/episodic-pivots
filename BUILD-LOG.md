@@ -399,6 +399,18 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     `market.py --verify` ALL MATCH 09-29→12-02 · committed `auto: v2.1 nightly data 2026-12-02` (63 files) and
     `auto: v2.1 housekeeping — tradingview-screener gone from PyPI …` (scan.py, market.py; README install line) ·
     Disable/email not re-attempted (per 11-15).
+  - 2026-12-03 21:00 ET run 35 · housekeeping only (prompt still unchanged — `list_triggers` `updated_at` 2026-10-30, task
+    `enabled: true`, next fire 12-04 21:00; Gmail listed on the task but no send tool found by ToolSearch, `add_repo` absent;
+    repo arrived as detached HEAD 1 behind origin/main, `checkout main && pull --rebase` clean) · `pip install
+    tradingview-screener` still 404 (expected; other deps installed separately) — the 12-03 07:45/09:10/16:35 runs all committed
+    normally without the package (`auto: brief v1/v2`, `auto: outcomes 2026-12-03`) · `intraday.py --update` 74 events touched
+    — 17 new live events archived for 2026-12-03 (= the day's 17 hits: ARQQ, CRWD, EROC, HLP, IONQ, LAES, LSCC, NET, NTSK, PANW,
+    QBTS, QNC, QNT, RGTI, RMBS, SILC, SLSN; 1/6 sessions each) and the 11-20→12-02 cohorts refetched (live 467/467, 204
+    complete, 452×1m/15×5m; pre14 465/467; hist 2350/2476 unchanged; archive 30.6 MB / 5,624 files); second `--update` pass
+    idempotent (0 touched) · `market.csv` last date 2026-12-03 (422 rows; gate0 red, 35th red session, QQQ 672.16 / SMA10
+    649.41 / SMA20 659.40 — QQQ above both MAs for a 5th session, SMA10 still < SMA20; VIX 18.46; up4 320 / down4 258 of
+    3,847, up4_ratio_10d 0.579, 56.7% above SMA20, 48.5% above SMA50, highs 157 / lows 96; 17 hits) · committed
+    `auto: v2.1 nightly data 2026-12-03` (93 files). Disable/email not re-attempted (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`
   commit after step 2 (10-31 01:08 UTC) and this log had no entry after run 1; `market.csv` ended 10-30 and
