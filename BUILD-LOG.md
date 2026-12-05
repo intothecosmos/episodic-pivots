@@ -411,6 +411,17 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     649.41 / SMA20 659.40 — QQQ above both MAs for a 5th session, SMA10 still < SMA20; VIX 18.46; up4 320 / down4 258 of
     3,847, up4_ratio_10d 0.579, 56.7% above SMA20, 48.5% above SMA50, highs 157 / lows 96; 17 hits) · committed
     `auto: v2.1 nightly data 2026-12-03` (93 files). Disable/email not re-attempted (per 11-15).
+  - 2026-12-04 21:00 ET run 36 · housekeeping only (prompt still unchanged — `list_triggers` `updated_at` 2026-10-30, task
+    `enabled: true`, next fire 12-05 21:00; Gmail listed on the task but no send tool found by ToolSearch, `add_repo` absent;
+    repo arrived as detached HEAD at origin/main's tip with local `main` 6 behind, `checkout -B main origin/main` clean) ·
+    `pip install tradingview-screener` still 404 (other deps installed separately; scripts run without the package) ·
+    `intraday.py --update` 58 events touched — 8 new live events archived for 2026-12-04 (= the day's 8 hits: ALVO, CHPT,
+    DOCU, GPRO, RACC, S, SWBI, TTD; 1/6 sessions each) and the 11-20→12-03 cohorts refetched (live 475/475, 204 complete,
+    460×1m/15×5m; pre14 473/475; hist 2350/2476 unchanged; archive 31.0 MB / 5,640 files) · `market.csv` last date
+    2026-12-04 (423 rows; gate0 red, 36th red session, QQQ 654.41 / SMA10 650.35 / SMA20 659.77 — QQQ back below SMA20,
+    SMA10 still < SMA20; VIX 21.67; up4 172 / down4 465 of 3,844, up4_ratio_10d 0.603, 56.4% above SMA20, 48.4% above
+    SMA50, highs 218 / lows 63; 8 hits); `market.py --verify` ALL MATCH 09-29→12-04 · committed `auto: v2.1 nightly data
+    2026-12-04` (68 files). Disable/email not re-attempted (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`
   commit after step 2 (10-31 01:08 UTC) and this log had no entry after run 1; `market.csv` ended 10-30 and
