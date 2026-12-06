@@ -248,6 +248,13 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
   Not converted: `historical.py` (one-off) and `watchlist.py` (Mac-linked, best-effort) still import the
   package at call time. **Watch the 12-03 07:45/09:10 runs**: their prompts' pip line will fail; the scripts
   now work without the package, provided the session installs yfinance/requests/pyyaml/pandas separately.
+- (2026-12-05) **stockanalysis history can silently truncate to 1Y.** XBI `/history?range=5Y` (and `MAX`)
+  returned only 252 rows from 2025-12-04 tonight, while QQQ/SPY/IWM still returned 1,255; nasdaq returned
+  nothing for XBI, yfinance `2y` returned 501 rows with OHLC equal to the cent (volume differs slightly).
+  Effect before the fix: `market.py --today` blanked `xbi_dist_52w_high_pct` on the two refreshed rows
+  (needs 252 prior sessions). Fix shipped in `data_sources.history()`: when `years > 1` and stockanalysis
+  serves fewer than ~240×years rows, older sessions are prepended from nasdaq, then yfinance (the primary's
+  own rows are never replaced; `src` becomes `stockanalysis+yfinance`). Re-run → 0 data cells changed.
 
 ## Run log (newest first)
 - 2026-11-15 21:01–21:20 ET, nightly run 17 (safety stop → still BLOCKED at step 3; task could not be
@@ -422,6 +429,16 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     SMA10 still < SMA20; VIX 21.67; up4 172 / down4 465 of 3,844, up4_ratio_10d 0.603, 56.4% above SMA20, 48.4% above
     SMA50, highs 218 / lows 63; 8 hits); `market.py --verify` ALL MATCH 09-29→12-04 · committed `auto: v2.1 nightly data
     2026-12-04` (68 files). Disable/email not re-attempted (per 11-15).
+  - 2026-12-05 21:00 ET run 37 (Saturday) · housekeeping only (prompt still unchanged — `list_triggers` `updated_at`
+    2026-10-30, task `enabled: true`, next fire 12-06 21:00; Gmail listed on the task but no tools, `add_repo` absent;
+    repo arrived on `main` at origin's tip, pull clean) · `pip install tradingview-screener` still 404 (other deps
+    installed separately) · `intraday.py --update` 0 events touched (live 475/475, 204 complete, 460×1m/15×5m; pre14
+    473/475; hist 2350/2476 unchanged; archive 31.0 MB / 5,640 files) · `market.py --today` first BLANKED
+    `xbi_dist_52w_high_pct` on the 12-02/12-03 rows (stockanalysis served only 1Y of XBI history — see Findings);
+    after the `data_sources.history()` fix the re-run changed no data cell (only `computed_at`), timestamp-only diff
+    reverted, `market.csv` last date stays 2026-12-04 (423 rows); `market.py --verify` ALL MATCH 09-29→12-04 ·
+    committed `auto: v2.1 housekeeping — extend truncated stockanalysis history from fallbacks (XBI 52w)`.
+    Disable/email not re-attempted (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`
   commit after step 2 (10-31 01:08 UTC) and this log had no entry after run 1; `market.csv` ended 10-30 and

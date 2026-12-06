@@ -67,8 +67,19 @@ def _from_yfinance(ticker: str, period: str = "2y"):
         return None
 
 
+def _extend_back(rows: list[dict], older: list[dict] | None) -> list[dict]:
+    """Prepend bars from `older` dated before rows[0]; the primary source's own rows are never replaced."""
+    if not older or not rows:
+        return rows
+    first = rows[0]["d"]
+    return [r for r in older if r["d"] < first] + rows
+
+
 def history(ticker: str, years: int = 1) -> list[dict] | None:
-    """Daily bars, oldest→newest. Source order: stockanalysis → nasdaq → yfinance."""
+    """Daily bars, oldest→newest. Source order: stockanalysis → nasdaq → yfinance.
+    When years > 1 and stockanalysis serves a truncated series (seen 2026-12-05: XBI returns 1Y on every
+    range, QQQ/SPY/IWM still 5Y), the older sessions are filled from nasdaq, then yfinance (OHLC matches
+    to the cent; volume differs slightly) so `dist_52w_high_pct`-style lookbacks keep their 252 sessions."""
     # stockanalysis and nasdaq take class shares as BRK.B; only yfinance wants BRK-B
     t = ticker.upper()
     def produce():
@@ -80,6 +91,14 @@ def history(ticker: str, years: int = 1) -> list[dict] | None:
             rows, src = _from_yfinance(t.replace(".", "-"), f"{max(years,1)}y"), "yfinance"
         if not rows:
             return None
+        want = int(years * 240)  # ~252 sessions a year, with slack for a young listing
+        if years > 1 and src == "stockanalysis" and len(rows) < want:
+            for name, fn in (("nasdaq", lambda: _from_nasdaq(t, years)),
+                             ("yfinance", lambda: _from_yfinance(t.replace(".", "-"), f"{years}y"))):
+                older = fn()
+                if older and older[0]["d"] < rows[0]["d"]:
+                    rows, src = _extend_back(rows, older), f"{src}+{name}"
+                    break
         return {"src": src, "rows": rows}
     return cache_json(f"hist_{t}_{years}", 6 * 3600, produce)
 
