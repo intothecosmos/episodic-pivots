@@ -1,4 +1,4 @@
 {
- "MOD": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Reported ~$15B cash takeover by Samsung (Bloomberg, unconfirmed) — cash takeover target is not an EP; Gate 3 fail 0.1x ADV; regime red"},
- "LAES": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "No fresh catalyst — latest PR Dec 4 non-binding LOI update (QuintessenceLabs, $100-105M incl. $45-50M in shares); 8% premarket pop on 0.2x ADV is sector sympathy; Gate 3 fail; regime red"}
+ "MOD": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Reported ~$15B cash takeover by Samsung (Bloomberg, unconfirmed; no 8-K as of 09:22) — cash takeover target is not an EP; Gate 3 fail 0.2x ADV premarket; 6m -48% downtrend; regime red"},
+ "LAES": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "07:45 hit only, off the 09:11 scan. No fresh catalyst — Dec 4 6-K non-binding LOI update (QuintessenceLabs, $100-105M incl. $45-50M in shares); 8% premarket pop on 0.2x ADV is sector sympathy; Gate 3 fail; regime red"}
 }
