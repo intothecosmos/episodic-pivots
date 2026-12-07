@@ -439,6 +439,15 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     reverted, `market.csv` last date stays 2026-12-04 (423 rows); `market.py --verify` ALL MATCH 09-29→12-04 ·
     committed `auto: v2.1 housekeeping — extend truncated stockanalysis history from fallbacks (XBI 52w)`.
     Disable/email not re-attempted (per 11-15).
+  - 2026-12-06 21:01 ET run 38 (Sunday) · housekeeping only (prompt still unchanged — `list_triggers` `updated_at`
+    2026-10-30, task `enabled: true`, next fire 12-07 21:00; Gmail listed on the task but no send tool found by ToolSearch,
+    `add_repo` absent; repo arrived as detached HEAD at origin/main's tip with local `main` behind, `checkout main && pull
+    --rebase origin main` clean) · `pip install tradingview-screener` still 404 (other deps installed separately) ·
+    `intraday.py --update` 0 events touched (live 475/475, 204 complete, 460×1m/15×5m; pre14 473/475; hist 2350/2476
+    unchanged; archive 31.0 MB / 5,640 files) · `market.py --today` re-ran the 12-02→12-04 rows, last date stays
+    2026-12-04 (423 rows), but the 12-04 `ep10_gap_held_pct` gauge moved 94.9→94.4 (outcomes rows gained sessions via the
+    W49 review commit) — a data cell, so committed `auto: v2.1 nightly data 2026-12-06`. Disable/email not re-attempted
+    (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`
   commit after step 2 (10-31 01:08 UTC) and this log had no entry after run 1; `market.csv` ended 10-30 and
