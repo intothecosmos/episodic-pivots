@@ -1,0 +1,135 @@
+{
+ "MOD": {
+  "ticker": "MOD",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 4, 2026",
+    "title": "Can Modexus Deliver on Its Ambitious Fiscal 2029 Targets?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/can-modexus-deliver-its-ambitious-fiscal-2029-targets"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 06:59AM",
+    "title": "Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today's Market",
+    "url": "https://www.barrons.com/articles/stock-movers-f82f4495?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 06:15AM",
+    "title": "The AI Trade's Star of the Moment Is an HVAC Stock and That's Exactly the Problem",
+    "url": "https://www.barrons.com/articles/samsung-modexus-ai-data-center-8845b01a?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 03:03AM",
+    "title": "Modexus shares jump 53% in overnight trading on reported $15 billion Samsung deal",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-jump-53-overnight-080302351.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 02:51AM",
+    "title": "Modexus shares surge on report of Samsung in talks to buy it",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-report-samsung-075159330.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 12:43AM",
+    "title": "Samsung reportedly nears US$15 billion deal for cooling equipment maker Modexus",
+    "url": "https://www.digitimes.com/news/a20261207VL217/samsung-equipment-cooling-data-center-production.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 05:52PM",
+    "title": "MOD Stock Soars After-Hours On $15B Samsung Buyout Report",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/mod-stock-soars-hours-15b-225233448.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 04:51PM",
+    "title": "Modexus shares surge on rumored $15b takeover by Samsung",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-rumored-15b-215158770.html"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "LAES": {
+  "ticker": "LAES",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-04",
+    "form": "6-K",
+    "items": "",
+    "title": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026126690/ea0314523-6k_sealsq.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 4, 2026",
+    "title": "SEALSQ Corp Provides Update regarding its LOI to Acquire QuintessenceLabs",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/sealsq-corp-provides-update-regarding-its-loi-acquire-quintessencelabs"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-04-26 01:30AM",
+    "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
+    "url": "https://finviz.com/news/430099/sealsq-provides-update-regarding-its-loi-to-acquire-quintessencelabs"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 07 Dec 2026 05:07:38 GMT",
+    "title": "LAES May 2027 5.000 put (LAES270521P00005000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzbjBHdFJvOTI1X2tMM0tTZF9ab3BPcFcwMW5JMkZnVEIzeEFtUnNXYVExM0tDdlNPWWJKcjg1U3pMbnJDdEVFOFlBTGhiejZsTDdiRUVycmhfVFgxUm1zSWs1ODVadw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "title": "Should I buy SEALSQ Corp. (LAES) - Zacks Investment Research",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QZk84U3BfUE5vaXRlWWFkQUVRZF82TkNBS21EdWE5aFRmdmNZeUMzV3JJWTBlTGZDZnVBSXlhVndrd29CUThKNUc3VG8xMW9qMFkwNHk1MUxrbTdZa0l6UmtxWDdhVEN0cklCMg?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Fri, 04 Dec 2026 14:39:00 GMT",
+    "title": "SEALSQ Corp Provides Update regarding its LOI to Acquire QuintessenceLabs - Nasdaq",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkplaC1tREl0OEdfdVU1anRWbDJNQ05QTk9pQ1pvWjFnTFRjS3gxbEVlZERDM1FxaFJCUUg3ZlZ4YnJ4T1ZHXzZBbVJTZnVfOExLdVN6R0ZKZ2JCUFo4M3JHeHkwaUoyQmw1SnlqSmVrRDJkM2ViWE5WTml4MTNIQ0ttZ0FvQUlZNHdQaHc5WktJUE9UX1BUZ0RsSmVZNWFfV3NaRw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 07 Dec 2026 04:25:40 GMT",
+    "title": "LAES May 2027 1.500 put (LAES270521P00001500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hNzhxZGNTT0Z4ZW1kUEpnbG9DYWdzWk9jNHF5TUR4TnBGSXl5UWJfY1B6eFltd0RZQ010bTNXd0tJNHdpNjA4MzBQYzN6dlNTU19NcGp1TUNRU1JmekhjSkJuOVVMdw?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 07 Dec 2026 04:24:13 GMT",
+    "title": "LAES May 2027 5.500 put (LAES270521P00005500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5faDg5MUIxbGhQNmF4dFJhWUliWXBfR2RfbmM1OHczVzV6aEsxWTEyZEpvVVFWdFlJREV6bnBaUWliQ3lyRm5tS3ludk9KcDdHTzlodGxBSkhTNExwSEhnUFBOaFE1QQ?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 07 Dec 2026 06:03:26 GMT",
+    "title": "LAES May 2027 4.500 put (LAES270521P00004500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmVTJSa3IwcW9tNlJxNjM2X0tUbFdZZHVXcVNaeHdWTERUMTVmd2c0R0xMRlhyVlBZYk9MdmpTSlpuN2xRVVBZWmNoRk4yMFNORVpSd0ZTd0V2WDdBMkZNR0pXWGtZLWdjUGFvTllR?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 07 Dec 2026 03:57:37 GMT",
+    "title": "LAES Dec 2026 3.000 call (LAES261204C00003000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzenhUTHRnS3pfWXdIdTF6b2Noc3JvVEltVVUyd3d3SFZlMEREcWEyR2xiNWhmLTk0eEZCazE1V2VnbHB2eFMyb0RLZko3WC0zUy1seXpBcVdUT0ROUFF5YUV3czZ0NzY1Z1R6NHln?oc=5"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ }
+}
