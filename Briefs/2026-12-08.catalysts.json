@@ -1,23 +1,112 @@
 {
- "JLHL": {
-  "ticker": "JLHL",
-  "filings": [],
+ "USNA": {
+  "ticker": "USNA",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-07",
+    "form": "8-K",
+    "items": "8.01,9.01",
+    "title": "8-K 8.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/896264/000089626426000080/usna-20261207.htm"
+   }
+  ],
   "headlines": [
    {
-    "src": "GoogleNews",
-    "date": "Mon, 07 Dec 2026 18:32:00 GMT",
-    "title": "Why Julong Holding (JLHL) Stock Is Up Today - Quiver Quantitative",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWxnaElhMWRwWFQyVjA1Q2lpM0l0Ulpqc01QdVBlTk9jQ2dkZ3Z2bjQ0MkhzSHo5OHJlN1JoeGRZUmZTa21STU5aUWJZRzJCTk5fdjM4S2dDRUREbFVNTHhtOV9sejY5NXJRWm1oUWU4cFZzX0VVSm9lRk1qbmFBcEdB?oc=5"
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/usana-health-sciences-expects-receive-approximately-180-million-pre-tax-proceeds"
    },
    {
-    "src": "GoogleNews",
-    "date": "Sat, 05 Dec 2026 16:22:20 GMT",
-    "title": "Julong Holding Limited (JLHL) Stock Price History & Data - Traders Union",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xbnJMcXp3RFlnalM3X1RvaXZPRjBmeUZyS05UVHZodzNqbDJaNWhyN1p2UE1kTFV2TGsyNV9hbGd0ZUp6aHZtM0psT0R5WW9NRXFTOGtESG0tcjg3YmltcU5ncDRjUnJxMVhF?oc=5"
+    "src": "finviz",
+    "date": "Dec-07-26 05:26PM",
+    "title": "USANA stock surges on $180M windfall from Built Brands sale",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/usana-stock-surges-180m-windfall-222609677.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 04:30PM",
+    "title": "USANA Health Sciences Expects To Receive Approximately $180 Million in Pre-Tax Proceeds in Connection with the Sale of Built Brands",
+    "url": "https://finviz.com/news/430874/usana-health-sciences-expects-to-receive-approximately-180-million-in-pre-tax-proceeds-in-connection-with-the-sale-of-built-brands"
    }
   ],
   "pre_tier": "unknown",
   "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "DBI": {
+  "ticker": "DBI",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-08",
+    "form": "8-K",
+    "items": "2.02,9.01",
+    "title": "8-K 2.02,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1319947/000131994726000054/dbi-20261208.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Designer Brands Reaffirms FY26 EPS Outlook, While Trimming Sales Growth Outlook; Stock Up 7% ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/designer-brands-reaffirms-fy26-eps-outlook-while-trimming-sales-growth-outlook-stock-7"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Designer Brands (DBI) Q3 Earnings Beat Estimates",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/designer-brands-dbi-q3-earnings-beat-estimates"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Designer Brands Inc. Q3 Profit Declines ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/designer-brands-inc-q3-profit-declines"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "Cash Dividend On The Way From Designer Brands (DBI)",
+    "publisher": "BNK Invest",
+    "url": "https://www.nasdaq.com/articles/cash-dividend-way-designer-brands-dbi"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 08:35AM",
+    "title": "DSW Parent Stock Jumps on Earnings Beat in Q3",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dsw-parent-stock-jumps-earnings-133532845.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 07:06AM",
+    "title": "Designer Brands Reaffirms FY26 EPS Outlook, While Trimming Sales Growth Outlook; Stock Up 7%",
+    "url": "https://www.rttnews.com/3721325/designer-brands-reaffirms-fy26-eps-outlook-while-trimming-sales-growth-outlook-stock-up-7.aspx"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 06:51AM",
+    "title": "Designer Brands: Fiscal Q3 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/designer-brands-fiscal-q3-earnings-115148446.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 06:45AM",
+    "title": "Designer Brands Inc. Reports Third Quarter of 2026 Financial Results",
+    "url": "https://finviz.com/news/430984/designer-brands-inc-reports-third-quarter-of-2026-financial-results"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "beats?( analyst)? (estimates|expectations)"
+  ],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
@@ -118,6 +207,28 @@
   "pre_tier_hits": [
    "public offering"
   ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "JLHL": {
+  "ticker": "JLHL",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 07 Dec 2026 18:32:00 GMT",
+    "title": "Why Julong Holding (JLHL) Stock Is Up Today - Quiver Quantitative",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWxnaElhMWRwWFQyVjA1Q2lpM0l0Ulpqc01QdVBlTk9jQ2dkZ3Z2bjQ0MkhzSHo5OHJlN1JoeGRZUmZTa21STU5aUWJZRzJCTk5fdjM4S2dDRUREbFVNTHhtOV9sejY5NXJRWm1oUWU4cFZzX0VVSm9lRk1qbmFBcEdB?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Sat, 05 Dec 2026 16:22:20 GMT",
+    "title": "Julong Holding Limited (JLHL) Stock Price History & Data - Traders Union",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xbnJMcXp3RFlnalM3X1RvaXZPRjBmeUZyS05UVHZodzNqbDJaNWhyN1p2UE1kTFV2TGsyNV9hbGd0ZUp6aHZtM0psT0R5WW9NRXFTOGtESG0tcjg3YmltcU5ncDRjUnJxMVhF?oc=5"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  }

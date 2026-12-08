@@ -1,23 +1,43 @@
 {
  "JLHL": {
   "tier": "unknown",
-  "grade": 2,
+  "grade": 3,
+  "verdict": "TRADE small / WATCH",
+  "why": [
+   "catalyst unknown \u2014 capped 3\u2605, recheck",
+   "regime red \u2014 half size or skip"
+  ],
+  "snapshot_et": "2026-12-08 09:11",
+  "label": "v2"
+ },
+ "USNA": {
+  "tier": "unknown",
+  "grade": 1,
   "verdict": "NO TRADE",
   "why": [
-   "volume: 0.47x ADV (premarket)",
-   "catalyst unknown \u2014 capped 3\u2605, recheck"
+   "Gate 4 fail (dollar-vol<10M(proj))"
   ],
-  "snapshot_et": "2026-12-08 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-08 09:11",
+  "label": "v2"
  },
  "BKV": {
   "tier": "C",
   "grade": 1,
   "verdict": "NO TRADE",
   "why": [
+   "Tier C catalyst (offering/promo/sympathy)"
+  ],
+  "snapshot_et": "2026-12-08 09:11",
+  "label": "v2"
+ },
+ "DBI": {
+  "tier": "A",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": [
    "Gate 4 fail (dollar-vol<10M(proj))"
   ],
-  "snapshot_et": "2026-12-08 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-08 09:11",
+  "label": "v2"
  }
 }
