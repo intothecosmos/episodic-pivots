@@ -1,0 +1,124 @@
+{
+ "JLHL": {
+  "ticker": "JLHL",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "GoogleNews",
+    "date": "Mon, 07 Dec 2026 18:32:00 GMT",
+    "title": "Why Julong Holding (JLHL) Stock Is Up Today - Quiver Quantitative",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWxnaElhMWRwWFQyVjA1Q2lpM0l0Ulpqc01QdVBlTk9jQ2dkZ3Z2bjQ0MkhzSHo5OHJlN1JoeGRZUmZTa21STU5aUWJZRzJCTk5fdjM4S2dDRUREbFVNTHhtOV9sejY5NXJRWm1oUWU4cFZzX0VVSm9lRk1qbmFBcEdB?oc=5"
+   },
+   {
+    "src": "GoogleNews",
+    "date": "Sat, 05 Dec 2026 16:22:20 GMT",
+    "title": "Julong Holding Limited (JLHL) Stock Price History & Data - Traders Union",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xbnJMcXp3RFlnalM3X1RvaXZPRjBmeUZyS05UVHZodzNqbDJaNWhyN1p2UE1kTFV2TGsyNV9hbGd0ZUp6aHZtM0psT0R5WW9NRXFTOGtESG0tcjg3YmltcU5ncDRjUnJxMVhF?oc=5"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "BKV": {
+  "ticker": "BKV",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-08",
+    "form": "8-K",
+    "items": "7.01,9.01",
+    "title": "8-K 7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135363/tm2631459d1_8k.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-07",
+    "form": "8-K",
+    "items": "1.01,2.02,7.01,8.01,9.01",
+    "title": "8-K 1.01,2.02,7.01,8.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_8k.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "BKV Corporation Announces Withdrawal of Public Offering of Common Stock",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/bkv-corporation-announces-withdrawal-public-offering-common-stock"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "BKV Withdraws Proposed $475 Mln Stock Offering Citing Market Conditions; Shares Plunge 35% ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/bkv-withdraws-proposed-475-mln-stock-offering-citing-market-conditions-shares-plunge-35"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "Why BKV Stock Swooned by Almost 36% Today",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/why-bkv-stock-swooned-almost-36-today"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "BKV CORPORATION ANNOUNCES TRANSFORMATIVE AGREEMENT TO ACQUIRE EAGLE FORD SHALE UPSTREAM ASSETS",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/bkv-corporation-announces-transformative-agreement-acquire-eagle-ford-shale-upstream"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "SM Energy To Sell Remaining South Texas Assets To BKV Unit For $2 Bln ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/sm-energy-sell-remaining-south-texas-assets-bkv-unit-2-bln"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 09:05PM",
+    "title": "BKV Corporation Announces Withdrawal of Public Offering of Common Stock",
+    "url": "https://finviz.com/news/430915/bkv-corporation-announces-withdrawal-of-public-offering-of-common-stock"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 08:50PM",
+    "title": "SM Energy to Exit South Texas in $2 Billion Deal With BKV",
+    "url": "https://finance.yahoo.com/energy/articles/sm-energy-exit-south-texas-015000357.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 09:28AM",
+    "title": "BKV shares drop after launching $475 million stock offering for SM Energy deal",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/bkv-shares-drop-launching-475-142829061.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 07:05AM",
+    "title": "BKV Corporation Announces Launch of Public Offering of Common Stock",
+    "url": "https://finviz.com/news/430556/bkv-corporation-announces-launch-of-public-offering-of-common-stock"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 07:01AM",
+    "title": "SM Energy to Divest Remaining South Texas Assets for $2 Billion",
+    "url": "https://finviz.com/news/430519/sm-energy-to-divest-remaining-south-texas-assets-for-2-billion"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 07:00AM",
+    "title": "BKV Corporation Announces Transformative Agreement to Acquire Eagle Ford Shale Upstream Assets",
+    "url": "https://finviz.com/news/430550/bkv-corporation-announces-transformative-agreement-to-acquire-eagle-ford-shale-upstream-assets"
+   }
+  ],
+  "pre_tier": "C?",
+  "pre_tier_hits": [
+   "public offering"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ }
+}
