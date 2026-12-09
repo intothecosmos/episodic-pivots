@@ -1,62 +1,62 @@
 {
  "MOD": {
   "tier": "B",
-  "grade": 2,
-  "verdict": "NO TRADE",
+  "grade": 3,
+  "verdict": "TRADE small / WATCH",
   "why": [
-   "volume: 0.38x ADV (premarket)"
+   "regime red \u2014 half size or skip"
   ],
-  "snapshot_et": "2026-12-09 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-09 09:11",
+  "label": "v2"
  },
  "MBX": {
   "tier": "B",
-  "grade": 2,
-  "verdict": "NO TRADE",
+  "grade": 3,
+  "verdict": "TRADE small / WATCH",
   "why": [
-   "volume: 0.29x ADV (premarket)"
+   "regime red \u2014 half size or skip"
   ],
-  "snapshot_et": "2026-12-09 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-09 09:11",
+  "label": "v2"
  },
  "CHWY": {
-  "tier": "B",
+  "tier": "A",
   "grade": 2,
   "verdict": "NO TRADE",
   "why": [
-   "volume: 0.07x ADV (premarket)"
+   "volume: 0.18x ADV (premarket)"
   ],
-  "snapshot_et": "2026-12-09 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-09 09:11",
+  "label": "v2"
  },
  "DNTH": {
   "tier": "B",
   "grade": 2,
   "verdict": "NO TRADE",
   "why": [
-   "volume: 0.06x ADV (premarket)"
+   "volume: 0.17x ADV (premarket)"
   ],
-  "snapshot_et": "2026-12-09 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-09 09:11",
+  "label": "v2"
  },
  "AVAV": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.08x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-09 09:11",
+  "label": "v2"
+ },
+ "NAVN": {
   "tier": "A",
   "grade": 2,
   "verdict": "NO TRADE",
   "why": [
    "volume: 0.05x ADV (premarket)"
   ],
-  "snapshot_et": "2026-12-09 07:46",
-  "label": "v1"
- },
- "NAVN": {
-  "tier": "A",
-  "grade": 1,
-  "verdict": "NO TRADE",
-  "why": [
-   "Gate 4 fail (dollar-vol<10M(proj))"
-  ],
-  "snapshot_et": "2026-12-09 07:46",
-  "label": "v1"
+  "snapshot_et": "2026-12-09 09:11",
+  "label": "v2"
  }
 }

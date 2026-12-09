@@ -14,10 +14,23 @@
   "headlines": [
    {
     "src": "Nasdaq",
+    "date": "Dec 9, 2026",
+    "title": "MBX Biosciences(MBX) Reports Promising 12-Week Data, Eyes Phase 2b Trial In 2027 ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/mbx-biosciencesmbx-reports-promising-12-week-data-eyes-phase-2b-trial-2027"
+   },
+   {
+    "src": "Nasdaq",
     "date": "Dec 8, 2026",
     "title": "MBX To Release Phase 1 MAD Data For MBX 4291 In Obesity On Dec. 9; Shares Spike Overnight ",
     "publisher": "RTTNews",
     "url": "https://www.nasdaq.com/articles/mbx-release-phase-1-mad-data-mbx-4291-obesity-dec-9-shares-spike-overnight"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 07:42AM",
+    "title": "MBX Biosciences stock jumps 30% on positive obesity drug trial data",
+    "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-stock-jumps-30-124249351.html"
    },
    {
     "src": "finviz",
@@ -30,61 +43,6 @@
     "date": "Dec-08-26 04:01PM",
     "title": "MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9",
     "url": "https://finviz.com/news/431399/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9"
-   }
-  ],
-  "pre_tier": "B?",
-  "pre_tier_hits": [
-   "phase [12]"
-  ],
-  "sec_status": "ok",
-  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
- },
- "DNTH": {
-  "ticker": "DNTH",
-  "filings": [
-   {
-    "src": "SEC",
-    "date": "2026-12-09",
-    "form": "8-K",
-    "items": "7.01,8.01,9.01",
-    "title": "8-K 7.01,8.01,9.01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-20261209.htm"
-   },
-   {
-    "src": "SEC",
-    "date": "2026-12-07",
-    "form": "8-K",
-    "items": "5.02,9.01",
-    "title": "8-K 5.02,9.01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000044/dnth-20261206.htm"
-   }
-  ],
-  "headlines": [
-   {
-    "src": "Nasdaq",
-    "date": "Dec 9, 2026",
-    "title": "Dianthus To Present Phase 2 Data For Claseprubart In Multifocal Motor Neuropathy; Today ",
-    "publisher": "RTTNews",
-    "url": "https://www.nasdaq.com/articles/dianthus-present-phase-2-data-claseprubart-multifocal-motor-neuropathy-today"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 7, 2026",
-    "title": "Dianthus Therapeutics, Inc. Enters into Offer Letter Amendments with Executive Officers",
-    "publisher": "Fintel",
-    "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-inc-enters-offer-letter-amendments-executive-officers"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-09-26 07:00AM",
-    "title": "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy, With Statistically Significant Improvements in Grip Strength and Prevention of Clinical Deterioration",
-    "url": "https://finviz.com/news/431610/dianthus-therapeutics-announces-positive-data-for-claseprubart-from-the-phase-2-momentum-trial-in-multifocal-motor-neuropathy-with-statistically-significant-improvements-in-grip-strength-and-prevention-of-clinical-deterioration"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-08-26 04:01PM",
-    "title": "Dianthus Therapeutics to Host Conference Call and Webcast to Discuss Results From the Phase 2 MoMeNtum Trial of Claseprubart in Multifocal Motor Neuropathy (MMN)",
-    "url": "https://finviz.com/news/431400/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn"
    }
   ],
   "pre_tier": "B?",
@@ -201,8 +159,8 @@
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
- "AVAV": {
-  "ticker": "AVAV",
+ "CHWY": {
+  "ticker": "CHWY",
   "filings": [
    {
     "src": "SEC",
@@ -210,111 +168,92 @@
     "form": "10-Q",
     "items": "",
     "title": "10-Q",
-    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/avav-20261031x10q.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078022/chwy-20261101.htm"
    },
    {
     "src": "SEC",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "form": "8-K",
-    "items": "2.02,7.01,9.01",
-    "title": "8-K 2.02,7.01,9.01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-20261208x8k.htm"
+    "items": "2.02,8.01,9.01",
+    "title": "8-K 2.02,8.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwy-20261208.htm"
    }
   ],
   "headlines": [
    {
     "src": "Nasdaq",
-    "date": "Dec 8, 2026",
-    "title": "Here's What Key Metrics Tell Us About AeroVironment (AVAV) Q2 Earnings",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-aerovironment-avav-q2-earnings"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 8, 2026",
-    "title": "AeroVironment, Inc. Reports Fiscal 2027 Second Quarter Results",
+    "date": "Dec 9, 2026",
+    "title": "Chewy, Inc. Announces Third Quarter 2026 Financial Results",
     "publisher": "Fintel",
-    "url": "https://www.nasdaq.com/articles/aerovironment-inc-reports-fiscal-2027-second-quarter-results"
+    "url": "https://www.nasdaq.com/articles/chewy-inc-announces-third-quarter-2026-financial-results"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 9, 2026",
+    "title": "Chewy, Inc. Q3 Income Advances ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/chewy-inc-q3-income-advances"
    },
    {
     "src": "Nasdaq",
     "date": "Dec 8, 2026",
-    "title": "AeroVironment (AVAV) Tops Q2 Earnings and Revenue Estimates",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/aerovironment-avav-tops-q2-earnings-and-revenue-estimates"
-   },
-   {
-    "src": "Nasdaq",
-    "date": "Dec 8, 2026",
-    "title": "Can Space Technology Contracts Support AeroVironment's Growth?",
-    "publisher": "Zacks",
-    "url": "https://www.nasdaq.com/articles/can-space-technology-contracts-support-aerovironments-growth"
+    "title": "Chewy vs. Coupang: Which Stock Is a Better Buy for 2027?",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/chewy-vs-coupang-which-stock-better-buy-2027"
    },
    {
     "src": "finviz",
-    "date": "Dec-09-26 06:35AM",
-    "title": "Nvidia, Broadcom, ASML, AeroVironment, GameStop, and More Stocks That Explain Today's Market",
-    "url": "https://www.barrons.com/articles/stock-movers-2ef8674b?mod=bar_FV"
+    "date": "Dec-09-26 08:46AM",
+    "title": "Chewy Shares Rise 5% as Third-Quarter Revenue and Earnings Exceed Analyst Expectations",
+    "url": "https://finviz.com/news/431744/chewy-shares-rise-5-as-third-quarter-revenue-and-earnings-exceed-analyst-expectations"
    },
    {
     "src": "finviz",
-    "date": "Dec-09-26 05:30AM",
-    "title": "AeroVironment surges after earnings, and other early market movers",
-    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/aerovironment-surges-after-earnings-and-other-early-market-movers-QeemXFsZ6usZtDPSWxox?mod=mw_FV"
+    "date": "Dec-09-26 08:40AM",
+    "title": "Chewy's Recurring-Delivery Service and Margins Growth Drive Pet Retailer's Strong Earnings",
+    "url": "https://www.barrons.com/articles/chewy-earnings-stock-price-f3e5b6ff?mod=bar_FV"
    },
    {
     "src": "finviz",
-    "date": "Dec-08-26 11:22PM",
-    "title": "Cathie Woods ARK Invest Adds To AVAV Stake  Drone Maker Raises FY27 Outlook, Reports $2B Backlog",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-adds-042207592.html"
+    "date": "Dec-09-26 08:36AM",
+    "title": "Welltayl Launches on Chewy, Leading the Emerging Pet Skincare Category",
+    "url": "https://finviz.com/news/431732/welltayl-launches-on-chewy-leading-the-emerging-pet-skincare-category"
    },
    {
     "src": "finviz",
-    "date": "Dec-08-26 06:51PM",
-    "title": "AeroVironment Beats Big And Raises Its Outlook On Locust Demand, But Cash Burn And A Back-Loaded Year Keep The Debate Alive",
-    "url": "https://finviz.com/news/431541/aerovironment-beats-big-and-raises-its-outlook-on-locust-demand-but-cash-burn-and-a-back-loaded-year-keep-the-debate-alive"
+    "date": "Dec-09-26 08:33AM",
+    "title": "Chewy posted stronger-than-expected sales and raised its full-year outlook",
+    "url": "https://qz.com/chewy-sales-estimates-full-year-outlook-raised-120926"
    },
    {
     "src": "finviz",
-    "date": "Dec-08-26 04:57PM",
-    "title": "AeroVironment surges 10% on earnings beat and raised guidance",
-    "url": "https://finance.yahoo.com/news/aerovironment-surges-10-earnings-beat-215757124.html"
+    "date": "Dec-09-26 07:40AM",
+    "title": "Chewy stock jumps on Q3 earnings and revenue beat",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-stock-jumps-q3-earnings-124001759.html"
    },
    {
     "src": "finviz",
-    "date": "Dec-08-26 04:57PM",
-    "title": "AeroVironment Stock Jumps. The Military Still Needs New Technology.",
-    "url": "https://www.barrons.com/articles/aerovironment-earnings-stock-price-b49412a4?mod=bar_FV"
+    "date": "Dec-09-26 07:11AM",
+    "title": "Chewy: Fiscal Q3 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-fiscal-q3-earnings-snapshot-121141263.html"
    },
    {
     "src": "finviz",
-    "date": "Dec-08-26 04:25PM",
-    "title": "AeroVironment: Fiscal Q2 Earnings Snapshot",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-fiscal-q2-earnings-snapshot-212519007.html"
+    "date": "Dec-09-26 07:05AM",
+    "title": "Chewy Announces Third Quarter 2026 Financial Results",
+    "url": "https://finviz.com/news/431618/chewy-announces-third-quarter-2026-financial-results"
    },
    {
     "src": "finviz",
-    "date": "Dec-08-26 04:10PM",
-    "title": "AeroVironment Announces Fiscal 2027 Second Quarter Results",
-    "url": "https://finviz.com/news/431455/aerovironment-announces-fiscal-2027-second-quarter-results"
+    "date": "Dec-09-26 04:59AM",
+    "title": "Broadcom headlines Wednesday's earnings",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/broadcom-headlines-wednesday-s-earnings-7AnlQSUypTW2pplolbP0?mod=mw_FV"
    },
    {
     "src": "finviz",
-    "date": "Dec-08-26 06:40AM",
-    "title": "Stock Futures Rebound As Investors Eye Fed Meeting  NVDA, AVGO, MU, TSLA In Focus",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rebound-investors-eye-114050072.html"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-08-26 04:35AM",
-    "title": "Synopsys headlines earnings slate, while lululemon results also in focus",
-    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates/card/synopsys-headlines-earnings-slate-while-lululemon-results-also-in-focus-O05zfMGaIeYltYg08Q4a?mod=mw_FV"
-   },
-   {
-    "src": "finviz",
-    "date": "Dec-08-26 03:38AM",
-    "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to climb after tech selloff as Fed meeting kicks off: live updates",
-    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates?mod=mw_FV"
+    "date": "Dec-07-26 02:48PM",
+    "title": "Earnings Preview: Chewy Stock's Post-Earnings History Leans Bearish",
+    "url": "https://finviz.com/news/430810/earnings-preview-chewy-stocks-post-earnings-history-leans-bearish"
    }
   ],
   "pre_tier": "A?",
@@ -376,8 +315,83 @@
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
- "CHWY": {
-  "ticker": "CHWY",
+ "DNTH": {
+  "ticker": "DNTH",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-09",
+    "form": "8-K",
+    "items": "7.01,8.01,9.01",
+    "title": "8-K 7.01,8.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-20261209.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-07",
+    "form": "8-K",
+    "items": "5.02,9.01",
+    "title": "8-K 5.02,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000044/dnth-20261206.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 9, 2026",
+    "title": "Dianthus Reports Positive Phase 2 Results For Claseprubart In Rare Neuromuscular Disease; Stock Up ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/dianthus-reports-positive-phase-2-results-claseprubart-rare-neuromuscular-disease-stock"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 9, 2026",
+    "title": "DIANTHUS THERAPEUTICS ANNOUNCES POSITIVE DATA FOR CLASEPRUBART FROM THE PHASE 2 MOMENTUM TRIAL IN MULTIFOCAL MOTOR NEUROPATHY, WITH STATISTICALLY SIGNIFICANT IMPROVEMENTS IN GRIP STRENGTH AND PREVENTION OF CLINICAL DETERIORATION",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-announces-positive-data-claseprubart-phase-2-momentum-trial"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 9, 2026",
+    "title": "Dianthus To Present Phase 2 Data For Claseprubart In Multifocal Motor Neuropathy; Today ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/dianthus-present-phase-2-data-claseprubart-multifocal-motor-neuropathy-today"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "Dianthus Therapeutics, Inc. Enters into Offer Letter Amendments with Executive Officers",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-inc-enters-offer-letter-amendments-executive-officers"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 08:16AM",
+    "title": "Dianthus Therapeutics stock jumps 21% on positive MMN trial data",
+    "url": "https://finance.yahoo.com/healthcare/articles/dianthus-therapeutics-stock-jumps-21-131619939.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 07:00AM",
+    "title": "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy, With Statistically Significant Improvements in Grip Strength and Prevention of Clinical Deterioration",
+    "url": "https://finviz.com/news/431610/dianthus-therapeutics-announces-positive-data-for-claseprubart-from-the-phase-2-momentum-trial-in-multifocal-motor-neuropathy-with-statistically-significant-improvements-in-grip-strength-and-prevention-of-clinical-deterioration"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:01PM",
+    "title": "Dianthus Therapeutics to Host Conference Call and Webcast to Discuss Results From the Phase 2 MoMeNtum Trial of Claseprubart in Multifocal Motor Neuropathy (MMN)",
+    "url": "https://finviz.com/news/431400/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "phase [12]"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "AVAV": {
+  "ticker": "AVAV",
   "filings": [
    {
     "src": "SEC",
@@ -385,61 +399,119 @@
     "form": "10-Q",
     "items": "",
     "title": "10-Q",
-    "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078022/chwy-20261101.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/avav-20261031x10q.htm"
    },
    {
     "src": "SEC",
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "form": "8-K",
-    "items": "2.02,8.01,9.01",
-    "title": "8-K 2.02,8.01,9.01",
-    "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwy-20261208.htm"
+    "items": "2.02,7.01,9.01",
+    "title": "8-K 2.02,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-20261208x8k.htm"
    }
   ],
   "headlines": [
    {
     "src": "Nasdaq",
-    "date": "Dec 9, 2026",
-    "title": "Chewy, Inc. Q3 Income Advances ",
-    "publisher": "RTTNews",
-    "url": "https://www.nasdaq.com/articles/chewy-inc-q3-income-advances"
+    "date": "Dec 8, 2026",
+    "title": "Here's What Key Metrics Tell Us About AeroVironment (AVAV) Q2 Earnings",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-aerovironment-avav-q2-earnings"
    },
    {
     "src": "Nasdaq",
     "date": "Dec 8, 2026",
-    "title": "Chewy vs. Coupang: Which Stock Is a Better Buy for 2027?",
-    "publisher": "The Motley Fool",
-    "url": "https://www.nasdaq.com/articles/chewy-vs-coupang-which-stock-better-buy-2027"
+    "title": "AeroVironment, Inc. Reports Fiscal 2027 Second Quarter Results",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/aerovironment-inc-reports-fiscal-2027-second-quarter-results"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "AeroVironment (AVAV) Tops Q2 Earnings and Revenue Estimates",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/aerovironment-avav-tops-q2-earnings-and-revenue-estimates"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Can Space Technology Contracts Support AeroVironment's Growth?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/can-space-technology-contracts-support-aerovironments-growth"
    },
    {
     "src": "finviz",
-    "date": "Dec-09-26 07:11AM",
-    "title": "Chewy: Fiscal Q3 Earnings Snapshot",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-fiscal-q3-earnings-snapshot-121141263.html"
+    "date": "Dec-09-26 07:36AM",
+    "title": "Premarket movers: Lululemon plunges; AeroVironment, Synopsys jump",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-lululemon-plunges-aerovironment-123635883.html"
    },
    {
     "src": "finviz",
-    "date": "Dec-09-26 07:05AM",
-    "title": "Chewy Announces Third Quarter 2026 Financial Results",
-    "url": "https://finviz.com/news/431618/chewy-announces-third-quarter-2026-financial-results"
+    "date": "Dec-09-26 06:35AM",
+    "title": "Nvidia, Broadcom, ASML, AeroVironment, GameStop, and More Stocks That Explain Today's Market",
+    "url": "https://www.barrons.com/articles/stock-movers-2ef8674b?mod=bar_FV"
    },
    {
     "src": "finviz",
-    "date": "Dec-09-26 04:59AM",
-    "title": "Broadcom headlines Wednesday's earnings",
-    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/broadcom-headlines-wednesday-s-earnings-7AnlQSUypTW2pplolbP0?mod=mw_FV"
+    "date": "Dec-09-26 05:30AM",
+    "title": "AeroVironment surges after earnings, and other early market movers",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/aerovironment-surges-after-earnings-and-other-early-market-movers-QeemXFsZ6usZtDPSWxox?mod=mw_FV"
    },
    {
     "src": "finviz",
-    "date": "Dec-07-26 02:48PM",
-    "title": "Earnings Preview: Chewy Stock's Post-Earnings History Leans Bearish",
-    "url": "https://finviz.com/news/430810/earnings-preview-chewy-stocks-post-earnings-history-leans-bearish"
+    "date": "Dec-09-26 02:01AM",
+    "title": "MARKETS LIVE: US futures fall ahead of Nvidia filing and Broadcom earnings",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/markets-live-us-futures-fall-070100957.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 11:22PM",
+    "title": "Cathie Woods ARK Invest Adds To AVAV Stake  Drone Maker Raises FY27 Outlook, Reports $2B Backlog",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-adds-042207592.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 06:51PM",
+    "title": "AeroVironment Beats Big And Raises Its Outlook On Locust Demand, But Cash Burn And A Back-Loaded Year Keep The Debate Alive",
+    "url": "https://finviz.com/news/431541/aerovironment-beats-big-and-raises-its-outlook-on-locust-demand-but-cash-burn-and-a-back-loaded-year-keep-the-debate-alive"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:57PM",
+    "title": "AeroVironment surges 10% on earnings beat and raised guidance",
+    "url": "https://finance.yahoo.com/news/aerovironment-surges-10-earnings-beat-215757124.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:57PM",
+    "title": "AeroVironment Stock Jumps. The Military Still Needs New Technology.",
+    "url": "https://www.barrons.com/articles/aerovironment-earnings-stock-price-b49412a4?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:25PM",
+    "title": "AeroVironment: Fiscal Q2 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-fiscal-q2-earnings-snapshot-212519007.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:10PM",
+    "title": "AeroVironment Announces Fiscal 2027 Second Quarter Results",
+    "url": "https://finviz.com/news/431455/aerovironment-announces-fiscal-2027-second-quarter-results"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 06:40AM",
+    "title": "Stock Futures Rebound As Investors Eye Fed Meeting  NVDA, AVGO, MU, TSLA In Focus",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rebound-investors-eye-114050072.html"
    }
   ],
   "pre_tier": "B?",
   "pre_tier_hits": [
    "adcom",
+   "contract",
    "earnings",
+   "revenue",
    "8-K item 2.02 (earnings)"
   ],
   "sec_status": "ok",
