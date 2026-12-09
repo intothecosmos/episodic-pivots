@@ -1,0 +1,448 @@
+{
+ "MBX": {
+  "ticker": "MBX",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-09",
+    "form": "8-K",
+    "items": "7.01,8.01,9.01",
+    "title": "8-K 7.01,8.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1776111/000119312526491549/mbx-20261209.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "MBX To Release Phase 1 MAD Data For MBX 4291 In Obesity On Dec. 9; Shares Spike Overnight ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/mbx-release-phase-1-mad-data-mbx-4291-obesity-dec-9-shares-spike-overnight"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 07:00AM",
+    "title": "MBX Biosciences Reports Positive Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity, Supporting Potential for Once-Monthly Dosing",
+    "url": "https://finviz.com/news/431607/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:01PM",
+    "title": "MBX Biosciences to Report Topline 12-Week Results from Ongoing Phase 1 Trial of MBX 4291 in Adults with Obesity on Wednesday, December 9",
+    "url": "https://finviz.com/news/431399/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "phase [12]"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "DNTH": {
+  "ticker": "DNTH",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-09",
+    "form": "8-K",
+    "items": "7.01,8.01,9.01",
+    "title": "8-K 7.01,8.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000051/dnth-20261209.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-07",
+    "form": "8-K",
+    "items": "5.02,9.01",
+    "title": "8-K 5.02,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1690585/000169058526000044/dnth-20261206.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 9, 2026",
+    "title": "Dianthus To Present Phase 2 Data For Claseprubart In Multifocal Motor Neuropathy; Today ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/dianthus-present-phase-2-data-claseprubart-multifocal-motor-neuropathy-today"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "Dianthus Therapeutics, Inc. Enters into Offer Letter Amendments with Executive Officers",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/dianthus-therapeutics-inc-enters-offer-letter-amendments-executive-officers"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 07:00AM",
+    "title": "Dianthus Therapeutics Announces Positive Data for Claseprubart From the Phase 2 MoMeNtum Trial in Multifocal Motor Neuropathy, With Statistically Significant Improvements in Grip Strength and Prevention of Clinical Deterioration",
+    "url": "https://finviz.com/news/431610/dianthus-therapeutics-announces-positive-data-for-claseprubart-from-the-phase-2-momentum-trial-in-multifocal-motor-neuropathy-with-statistically-significant-improvements-in-grip-strength-and-prevention-of-clinical-deterioration"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:01PM",
+    "title": "Dianthus Therapeutics to Host Conference Call and Webcast to Discuss Results From the Phase 2 MoMeNtum Trial of Claseprubart in Multifocal Motor Neuropathy (MMN)",
+    "url": "https://finviz.com/news/431400/dianthus-therapeutics-to-host-conference-call-and-webcast-to-discuss-results-from-the-phase-2-momentum-trial-of-claseprubart-in-multifocal-motor-neuropathy-mmn"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "phase [12]"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "MOD": {
+  "ticker": "MOD",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 9, 2026",
+    "title": "Samsung To Buy AI Data Center Cooling Firm Modexus For About $14.5 Bln; Modexus Stock Climbs ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/samsung-buy-ai-data-center-cooling-firm-modexus-about-145-bln-modexus-stock-climbs"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Can Modexus' $400M Hyperscaler Deal Drive Further Growth?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/can-modexus-400m-hyperscaler-deal-drive-further-growth"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "AI Infrastructure Stock Modexus Exploded 45.6% Today. Should You Buy?",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/ai-infrastructure-stock-modexus-exploded-456-today-should-you-buy"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "Why Modexus Solutions Stock Is Soaring Today",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/why-modexus-solutions-stock-soaring-today"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 7, 2026",
+    "title": "Modexus' Earnings Linearity Beats Industry: Should You Buy MOD Stock?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/modexus-earnings-linearity-beats-industry-should-you-buy-mod-stock"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 07:11AM",
+    "title": "What Samsung's Huge Bet on a U.S. Air Con Stock Says About the AI Trade",
+    "url": "https://www.barrons.com/articles/samsung-modexus-stock-ai-data-center-3c51f8ee?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 05:30AM",
+    "title": "AeroVironment surges after earnings, and other early market movers",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/aerovironment-surges-after-earnings-and-other-early-market-movers-QeemXFsZ6usZtDPSWxox?mod=mw_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 03:29AM",
+    "title": "Samsung to buy Modexus Solutions for $14.5 bln in AI data centre push",
+    "url": "https://finance.yahoo.com/technology/ai/articles/samsung-buy-modexus-solutions-14-082927034.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 02:09AM",
+    "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B",
+    "url": "https://finance.yahoo.com/technology/articles/samsung-electronics-acquire-data-center-070911333.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 12:12AM",
+    "title": "Modexus Stock Rockets After Samsungs $14.5B Buyout",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-stock-rockets-samsung-14-051200537.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 09:28PM",
+    "title": "Racine company sold to tech giant Samsung for over $14 billion",
+    "url": "https://finance.yahoo.com/technology/articles/racine-company-sold-tech-giant-022855389.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 06:53PM",
+    "title": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
+    "url": "https://finance.yahoo.com/technology/ai/articles/samsung-acquire-modexus-solutions-14-235310343.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 06:30PM",
+    "title": "Samsung to Buy Modexus Solutions",
+    "url": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37?mod=wsj_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 05:56PM",
+    "title": "Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash",
+    "url": "https://finviz.com/news/431527/modexus-solutions-and-samsung-announce-definitive-agreement-for-samsung-to-acquire-modexus-for-26735-per-share-in-cash"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 11:44AM",
+    "title": "Modexus stock soars on report that Samsung is nearing a $15B purchase of the HVAC company",
+    "url": "https://finance.yahoo.com/markets/stocks/article/modexus-stock-soars-on-report-that-samsung-is-nearing-a-15b-purchase-of-the-hvac-company-164418279.html"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "earnings"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "AVAV": {
+  "ticker": "AVAV",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-09",
+    "form": "10-Q",
+    "items": "",
+    "title": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/avav-20261031x10q.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-08",
+    "form": "8-K",
+    "items": "2.02,7.01,9.01",
+    "title": "8-K 2.02,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-20261208x8k.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Here's What Key Metrics Tell Us About AeroVironment (AVAV) Q2 Earnings",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/heres-what-key-metrics-tell-us-about-aerovironment-avav-q2-earnings"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "AeroVironment, Inc. Reports Fiscal 2027 Second Quarter Results",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/aerovironment-inc-reports-fiscal-2027-second-quarter-results"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "AeroVironment (AVAV) Tops Q2 Earnings and Revenue Estimates",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/aerovironment-avav-tops-q2-earnings-and-revenue-estimates"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Can Space Technology Contracts Support AeroVironment's Growth?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/can-space-technology-contracts-support-aerovironments-growth"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 06:35AM",
+    "title": "Nvidia, Broadcom, ASML, AeroVironment, GameStop, and More Stocks That Explain Today's Market",
+    "url": "https://www.barrons.com/articles/stock-movers-2ef8674b?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 05:30AM",
+    "title": "AeroVironment surges after earnings, and other early market movers",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/aerovironment-surges-after-earnings-and-other-early-market-movers-QeemXFsZ6usZtDPSWxox?mod=mw_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 11:22PM",
+    "title": "Cathie Woods ARK Invest Adds To AVAV Stake  Drone Maker Raises FY27 Outlook, Reports $2B Backlog",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-invest-adds-042207592.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 06:51PM",
+    "title": "AeroVironment Beats Big And Raises Its Outlook On Locust Demand, But Cash Burn And A Back-Loaded Year Keep The Debate Alive",
+    "url": "https://finviz.com/news/431541/aerovironment-beats-big-and-raises-its-outlook-on-locust-demand-but-cash-burn-and-a-back-loaded-year-keep-the-debate-alive"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:57PM",
+    "title": "AeroVironment surges 10% on earnings beat and raised guidance",
+    "url": "https://finance.yahoo.com/news/aerovironment-surges-10-earnings-beat-215757124.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:57PM",
+    "title": "AeroVironment Stock Jumps. The Military Still Needs New Technology.",
+    "url": "https://www.barrons.com/articles/aerovironment-earnings-stock-price-b49412a4?mod=bar_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:25PM",
+    "title": "AeroVironment: Fiscal Q2 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-fiscal-q2-earnings-snapshot-212519007.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:10PM",
+    "title": "AeroVironment Announces Fiscal 2027 Second Quarter Results",
+    "url": "https://finviz.com/news/431455/aerovironment-announces-fiscal-2027-second-quarter-results"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 06:40AM",
+    "title": "Stock Futures Rebound As Investors Eye Fed Meeting  NVDA, AVGO, MU, TSLA In Focus",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rebound-investors-eye-114050072.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:35AM",
+    "title": "Synopsys headlines earnings slate, while lululemon results also in focus",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates/card/synopsys-headlines-earnings-slate-while-lululemon-results-also-in-focus-O05zfMGaIeYltYg08Q4a?mod=mw_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 03:38AM",
+    "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to climb after tech selloff as Fed meeting kicks off: live updates",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates?mod=mw_FV"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "rais(es|ed|ing) .{0,25}(guidance|outlook)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "NAVN": {
+  "ticker": "NAVN",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-08",
+    "form": "8-K",
+    "items": "2.02,7.01,9.01",
+    "title": "8-K 2.02,7.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/navn-20261208.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Navan (NAVN) Q3 Earnings and Revenues Surpass Estimates",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/navan-navn-q3-earnings-and-revenues-surpass-estimates"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 07:21PM",
+    "title": "Navan Reaccelerates To 40% Growth And Posts First GAAP Operating Profit, But A Thin Q4 Margin Guide And A Crowded Stock Raise The Bar",
+    "url": "https://finviz.com/news/431543/navan-reaccelerates-to-40-growth-and-posts-first-gaap-operating-profit-but-a-thin-q4-margin-guide-and-a-crowded-stock-raise-the-bar"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 05:00PM",
+    "title": "Navan stock climbs 12% on revenue beat and raised outlook",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/navan-stock-climbs-12-revenue-220001048.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:13PM",
+    "title": "Navan: Fiscal Q3 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/navan-fiscal-q3-earnings-snapshot-211316351.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 04:05PM",
+    "title": "Navan Announces Strong Third Quarter Fiscal Year 2027 Results and Provides Fiscal Year 2028 Outlook",
+    "url": "https://www.businesswire.com/news/home/20261204077072/en/"
+   }
+  ],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "rais(es|ed|ing) .{0,25}(guidance|outlook)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "CHWY": {
+  "ticker": "CHWY",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-09",
+    "form": "10-Q",
+    "items": "",
+    "title": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078022/chwy-20261101.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-09",
+    "form": "8-K",
+    "items": "2.02,8.01,9.01",
+    "title": "8-K 2.02,8.01,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwy-20261208.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 9, 2026",
+    "title": "Chewy, Inc. Q3 Income Advances ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/chewy-inc-q3-income-advances"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Chewy vs. Coupang: Which Stock Is a Better Buy for 2027?",
+    "publisher": "The Motley Fool",
+    "url": "https://www.nasdaq.com/articles/chewy-vs-coupang-which-stock-better-buy-2027"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 07:11AM",
+    "title": "Chewy: Fiscal Q3 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/chewy-fiscal-q3-earnings-snapshot-121141263.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 07:05AM",
+    "title": "Chewy Announces Third Quarter 2026 Financial Results",
+    "url": "https://finviz.com/news/431618/chewy-announces-third-quarter-2026-financial-results"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 04:59AM",
+    "title": "Broadcom headlines Wednesday's earnings",
+    "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom/card/broadcom-headlines-wednesday-s-earnings-7AnlQSUypTW2pplolbP0?mod=mw_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 02:48PM",
+    "title": "Earnings Preview: Chewy Stock's Post-Earnings History Leans Bearish",
+    "url": "https://finviz.com/news/430810/earnings-preview-chewy-stocks-post-earnings-history-leans-bearish"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "adcom",
+   "earnings",
+   "8-K item 2.02 (earnings)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ }
+}

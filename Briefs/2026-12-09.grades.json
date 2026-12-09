@@ -1,0 +1,62 @@
+{
+ "MOD": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.38x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-09 07:46",
+  "label": "v1"
+ },
+ "MBX": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.29x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-09 07:46",
+  "label": "v1"
+ },
+ "CHWY": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.07x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-09 07:46",
+  "label": "v1"
+ },
+ "DNTH": {
+  "tier": "B",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.06x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-09 07:46",
+  "label": "v1"
+ },
+ "AVAV": {
+  "tier": "A",
+  "grade": 2,
+  "verdict": "NO TRADE",
+  "why": [
+   "volume: 0.05x ADV (premarket)"
+  ],
+  "snapshot_et": "2026-12-09 07:46",
+  "label": "v1"
+ },
+ "NAVN": {
+  "tier": "A",
+  "grade": 1,
+  "verdict": "NO TRADE",
+  "why": [
+   "Gate 4 fail (dollar-vol<10M(proj))"
+  ],
+  "snapshot_et": "2026-12-09 07:46",
+  "label": "v1"
+ }
+}
