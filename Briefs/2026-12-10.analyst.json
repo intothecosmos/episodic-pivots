@@ -1,5 +1,7 @@
 {
-  "LAES": {"tier": "B", "grade": 3, "verdict": "WATCH", "why": "TI 10-yr purchase/license/development agreements, up to ~$50M over 7 yrs; non-exclusive, no minimum volume, TI may terminate for convenience; Gate 3 fail premarket (0.14x ADV); regime red"},
-  "VNDA": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Cash takeover target: Bausch Health unsolicited $7/sh cash offer (Bloomberg) — not an EP; Gate 4 fail; Quimilza PDUFA Dec 12 inside window"},
-  "ACIU": {"tier": "A", "grade": 1, "verdict": "NO TRADE", "why": "Kiniksa NLRP3 license: $56.4M upfront, up to ~$750M milestones; Gate 4 fail — $0.4M projected dollar volume, $2.27 price"}
+  "VNDA": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Cash takeover target: Bausch Health non-binding $7.00/sh all-cash proposal made public Dec 10 (submitted Nov 30) — not an EP, upside capped at bid; gap 39.6%; Quimilza GPP PDUFA Dec 12 inside window; regime red. Machine Tier A?/4★ was a keyword false-positive."},
+  "LAES": {"tier": "B", "grade": 3, "verdict": "WATCH", "why": "TI 10-yr purchase/license/development agreements, up to ~$50M over 7 yrs; non-exclusive, no minimum volume, TI may terminate for convenience; Gate 3 fail at 09:12 (0.25x ADV premarket); Gate 4 pass ($72M proj); regime red — trade only if ≥1x ADV by 9:45, half size"},
+  "ACIU": {"tier": "A", "grade": 1, "verdict": "NO TRADE", "why": "Kiniksa NLRP3 license: CHF 48M (~$56.4M) upfront, up to ~$750M milestones; Gate 4 fail — $9.6M projected dollar volume vs $10M floor (vol 5.4x ADV strong); overhead 86.6%; regime red"},
+  "VRA": {"tier": "B", "grade": 1, "verdict": "NO TRADE", "why": "FQ3 earnings beat: rev $65.5M, adj EPS -$0.05, FY27 rev guide raised to $270-275M; Gate 4 fail — $3.2M projected dollar volume, 0.3x ADV; chart ran +68% in 3m; regime red"},
+  "MATW": {"tier": "B", "grade": 1, "verdict": "NO TRADE", "why": "Tesla DBE litigation settled (8-K 1.01): payment in full for delivered equipment + undisclosed amounts, IP license to Tesla; no dollar figure; Gate 4 fail — $3.3M projected dollar volume, 0.1x ADV (premarket under-reads this name); regime red"}
 }

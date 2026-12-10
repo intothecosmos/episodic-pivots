@@ -4,14 +4,41 @@
   "filings": [],
   "headlines": [
    {
+    "src": "Nasdaq",
+    "date": "Dec 10, 2026",
+    "title": "Bausch Health Proposes Acquisition Of Vanda Pharma For $7/Shr In All-Cash Deal ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/bausch-health-proposes-acquisition-vanda-pharma-7-shr-all-cash-deal"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-10-26 08:39AM",
+    "title": "Bausch Health Submits Bid to Buy Vanda Pharmaceuticals",
+    "url": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987?mod=wsj_FV"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-10-26 08:09AM",
+    "title": "Vanda Pharmaceuticals stock jumps 40% on Bausch Health takeover approach",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/vanda-pharmaceuticals-stock-jumps-40-130910359.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-10-26 08:00AM",
+    "title": "Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction",
+    "url": "https://finviz.com/news/432199/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-700-per-share-in-an-all-cash-transaction"
+   },
+   {
     "src": "finviz",
     "date": "Dec-07-26 05:36AM",
     "title": "FDA Decision Watch: Vanda Awaits Regulatory Decision On GPP Treatment  Why Investors Are Also Tracking AnaptysBio And First Tracks Bio",
     "url": "https://finance.yahoo.com/healthcare/articles/fda-decision-watch-vanda-awaits-103614446.html"
    }
   ],
-  "pre_tier": "unknown",
-  "pre_tier_hits": [],
+  "pre_tier": "A?",
+  "pre_tier_hits": [
+   "acquisition of .* for \\$"
+  ],
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
@@ -66,6 +93,111 @@
   "sec_status": "ok",
   "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
  },
+ "VRA": {
+  "ticker": "VRA",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-10",
+    "form": "8-K",
+    "items": "2.02,9.01",
+    "title": "8-K 2.02,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026078294/vra-20261210.htm"
+   },
+   {
+    "src": "SEC",
+    "date": "2026-12-08",
+    "form": "8-K",
+    "items": "5.02,9.01",
+    "title": "8-K 5.02,9.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/1495320/000162828026077821/vra-20261203.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Vera Bradley, Inc. Announces Election of Molly Langenstein to Board of Directors",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/vera-bradley-inc-announces-election-molly-langenstein-board-directors"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-10-26 08:07AM",
+    "title": "Vera Bradley: Fiscal Q3 Earnings Snapshot",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/vera-bradley-fiscal-q3-earnings-130750062.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-10-26 08:00AM",
+    "title": "Vera Bradley Announces Third Quarter Fiscal Year 2027 Results",
+    "url": "https://finviz.com/news/432212/vera-bradley-announces-third-quarter-fiscal-year-2027-results"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-08-26 08:00AM",
+    "title": "Vera Bradley Appoints Longtime Retail Executive Molly Langenstein to Board of Directors",
+    "url": "https://finviz.com/news/431073/vera-bradley-appoints-longtime-retail-executive-molly-langenstein-to-board-of-directors"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "earnings",
+   "8-K item 2.02 (earnings)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "MATW": {
+  "ticker": "MATW",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-10",
+    "form": "8-K",
+    "items": "1.01",
+    "title": "8-K 1.01",
+    "url": "https://www.sec.gov/Archives/edgar/data/63296/000006329626000158/matw-20261209.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 10, 2026",
+    "title": "Matthews International Corporation Enters into Intellectual Property Transfer, License, and Settlement Agreement with Tesla, Inc.",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/matthews-international-corporation-enters-intellectual-property-transfer-license-and"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "Should You Buy MATW for Its Recovery Despite an Earnings Premium?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/should-you-buy-matw-its-recovery-despite-earnings-premium"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "MATW Drops 13.8% in 1 Week as Recovery Risks Persist: Time To Buy?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/matw-drops-138-1-week-recovery-risks-persist-time-buy"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 8, 2026",
+    "title": "MATW Raises Its Dividend Again: Can Cash Flow Sustain the Payout?",
+    "publisher": "Zacks",
+    "url": "https://www.nasdaq.com/articles/matw-raises-its-dividend-again-can-cash-flow-sustain-payout"
+   }
+  ],
+  "pre_tier": "B?",
+  "pre_tier_hits": [
+   "earnings",
+   "8-K item 1.01 (material agreement)"
+  ],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
  "ACIU": {
   "ticker": "ACIU",
   "filings": [
@@ -79,6 +211,13 @@
    }
   ],
   "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 10, 2026",
+    "title": "AC Immune SA Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/ac-immune-sa-announces-exclusive-global-licensing-agreement-kiniksa-pharmaceuticals-nlrp3"
+   },
    {
     "src": "finviz",
     "date": "Dec-10-26 07:30AM",
