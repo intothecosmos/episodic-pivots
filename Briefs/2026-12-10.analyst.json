@@ -1,0 +1,5 @@
+{
+  "LAES": {"tier": "B", "grade": 3, "verdict": "WATCH", "why": "TI 10-yr purchase/license/development agreements, up to ~$50M over 7 yrs; non-exclusive, no minimum volume, TI may terminate for convenience; Gate 3 fail premarket (0.14x ADV); regime red"},
+  "VNDA": {"tier": "C", "grade": 1, "verdict": "NO TRADE", "why": "Cash takeover target: Bausch Health unsolicited $7/sh cash offer (Bloomberg) — not an EP; Gate 4 fail; Quimilza PDUFA Dec 12 inside window"},
+  "ACIU": {"tier": "A", "grade": 1, "verdict": "NO TRADE", "why": "Kiniksa NLRP3 license: $56.4M upfront, up to ~$750M milestones; Gate 4 fail — $0.4M projected dollar volume, $2.27 price"}
+}

@@ -1,0 +1,94 @@
+{
+ "VNDA": {
+  "ticker": "VNDA",
+  "filings": [],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Dec-07-26 05:36AM",
+    "title": "FDA Decision Watch: Vanda Awaits Regulatory Decision On GPP Treatment  Why Investors Are Also Tracking AnaptysBio And First Tracks Bio",
+    "url": "https://finance.yahoo.com/healthcare/articles/fda-decision-watch-vanda-awaits-103614446.html"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "LAES": {
+  "ticker": "LAES",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-09",
+    "form": "6-K",
+    "items": "",
+    "title": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128070/ea0314731-6k_sealsq.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "Nasdaq",
+    "date": "Dec 10, 2026",
+    "title": "SEALSQ Inks Long Term Purchase, License And Development Agreements With Texas Instruments ",
+    "publisher": "RTTNews",
+    "url": "https://www.nasdaq.com/articles/sealsq-inks-long-term-purchase-license-and-development-agreements-texas-instruments"
+   },
+   {
+    "src": "Nasdaq",
+    "date": "Dec 9, 2026",
+    "title": "SEALSQ Signs Long-Term Purchase, License and Development Agreements with Texas Instruments",
+    "publisher": "Fintel",
+    "url": "https://www.nasdaq.com/articles/sealsq-signs-long-term-purchase-license-and-development-agreements-texas-instruments"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 10:26PM",
+    "title": "Why Is LAES Stock Surging 14% Overnight?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-laes-stock-surging-14-032641315.html"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 05:13PM",
+    "title": "SEALSQ Signs Long-Term Purchase, License and Development Agreements  with Texas Instruments",
+    "url": "https://finviz.com/news/432003/sealsq-signs-long-term-purchase-license-and-development-agreements-with-texas-instruments"
+   },
+   {
+    "src": "finviz",
+    "date": "Dec-09-26 04:05PM",
+    "title": "SEALSQ's Wecan Group Named to the RegTech100 for 2027 as Financial Institutions Face New Urgency to Migrate to Post-Quantum Cryptography",
+    "url": "https://finviz.com/news/431914/sealsqs-wecan-group-named-to-the-regtech100-for-2027-as-financial-institutions-face-new-urgency-to-migrate-to-post-quantum-cryptography"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ },
+ "ACIU": {
+  "ticker": "ACIU",
+  "filings": [
+   {
+    "src": "SEC",
+    "date": "2026-12-10",
+    "form": "6-K",
+    "items": "",
+    "title": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1651625/000095010326019074/dp258407_6k.htm"
+   }
+  ],
+  "headlines": [
+   {
+    "src": "finviz",
+    "date": "Dec-10-26 07:30AM",
+    "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio",
+    "url": "https://finviz.com/news/432179/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio"
+   }
+  ],
+  "pre_tier": "unknown",
+  "pre_tier_hits": [],
+  "sec_status": "ok",
+  "pre_tier_note": "heuristic keyword match \u2014 confirm by reading the PR/filing"
+ }
+}
