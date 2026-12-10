@@ -468,6 +468,16 @@ sync when a prompt changes. Target state after step 5: push ON only for 09:10; 0
     657.69 — QQQ below both MAs; VIX 21.83; up4 191 / down4 337 of 3,818, up4_ratio_10d 0.556, 44.9% above SMA20, 43.2% above
     SMA50, highs 128 / lows 188; 4 hits); `market.py --verify` ALL MATCH 09-29→12-08 · committed `auto: v2.1 nightly data
     2026-12-08` (41 files). Disable/email not re-attempted (per 11-15).
+  - 2026-12-09 21:00 ET run 41 · housekeeping only (prompt still unchanged — `list_triggers` `updated_at` 2026-10-30, task
+    `enabled: true`, next fire 12-10 21:00; Gmail listed on the task but no send tool found by ToolSearch, `add_repo` absent;
+    repo arrived on `main` at origin's tip, pull clean) · `pip install tradingview-screener` still 404 (other deps installed
+    separately) · `intraday.py --update` 37 events touched — 6 new live events archived for 2026-12-09 (= the day's 6 hits:
+    AVAV, CHWY, DNTH, MBX, MOD, NAVN; 1/6 sessions each) and the 11-20→12-08 cohorts refetched (live 487/487, 204 complete,
+    472×1m/15×5m; pre14 485/487; hist 2350/2476 unchanged; archive 31.9 MB / 5,664 files) · `market.csv` last date
+    2026-12-09 (426 rows; gate0 red, 39th red session, QQQ 653.69 / SMA10 655.35 / SMA20 656.64 — QQQ below both MAs, the
+    SMA10–SMA20 gap down to 1.29; VIX 20.73; up4 449 / down4 158 of 3,822, up4_ratio_10d 0.584, 50.8% above SMA20, 45.2%
+    above SMA50, highs 123 / lows 130; 6 hits); `market.py --verify` ALL MATCH 09-29→12-09 · committed `auto: v2.1 nightly
+    data 2026-12-09` (45 files). Disable/email not re-attempted (per 11-15).
 - 2026-11-12 21:00–21:20 ET, nightly run 14 (safety stop → BLOCKED at step 3). State on arrival: the task had
   fired every night since 10-30 (`last_fired_at` 02:00 UTC daily) yet origin/main held no `auto: v2.1`
   commit after step 2 (10-31 01:08 UTC) and this log had no entry after run 1; `market.csv` ended 10-30 and
